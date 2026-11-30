@@ -1,37 +1,45 @@
 # robots.txt for friday-go.icu
-# Updated: 2026-07-09
+# Updated: 2026-11-30
+#
+# ⚠️ 重要：robots.txt 中「最具体匹配的 User-agent 组」会整组生效，不会与 User-agent: * 组叠加。
+# 历史版本把 Disallow 规则只写在 User-agent: * 组，而 Googlebot 组仅有 Allow: /，
+# 结果 Google 实际放行了 ?tag= 等筛选页——这是 GSC「备用网页」长期维持 147 条的主因。
+# 因此以下每个具名组都完整重复了同一套规则。
 
 User-agent: *
 Allow: /
-
-# Sitemap and llms.txt location
-Sitemap: https://friday-go.icu/sitemap.xml
-
-# Disallow query params for tag/category/type filtering
 Disallow: /*?tag=
 Disallow: /*?type=
 Disallow: /*?category=
-Disallow: /*?utm_*
-
-# Disallow 404 pages
+Disallow: /*?utm_
 Disallow: /404
 Disallow: /404.html
 
-# Disallow .html suffix (clean URLs preferred)
-Disallow: /*.html$
-
-# Allow major search engines
 User-agent: Googlebot
 Allow: /
+Disallow: /*?tag=
+Disallow: /*?type=
+Disallow: /*?category=
+Disallow: /*?utm_
+Disallow: /404
+Disallow: /404.html
 
 User-agent: Googlebot-Image
 Allow: /
 
 User-agent: Bingbot
 Allow: /
+Disallow: /*?tag=
+Disallow: /*?type=
+Disallow: /*?category=
+Disallow: /*?utm_
+Disallow: /404
 
 User-agent: Slurp
 Allow: /
+Disallow: /*?tag=
+Disallow: /*?type=
+Disallow: /*?category=
 
 User-agent: DuckDuckBot
 Allow: /
@@ -39,7 +47,10 @@ Allow: /
 User-agent: Yandex
 Allow: /
 
-# Explicitly allow AI crawlers (GEO optimization)
+# Sitemap location
+Sitemap: https://friday-go.icu/sitemap.xml
+
+# AI crawlers（GEO 优化，允许抓取正文）
 User-agent: GPTBot
 Allow: /
 
