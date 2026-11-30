@@ -21,6 +21,8 @@ tags:
   - javascript
 ---
 
+# PHP Coze 扩展包 - 完整使用指南与集成实战
+
 ## 背景
 
 最近在做项目的时候，想用 Coze 的 API，结果翻遍了官方文档，发现只有 Python、Node.js、Go 的 SDK，就是没有 PHP 的！

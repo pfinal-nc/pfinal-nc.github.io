@@ -20,6 +20,8 @@ description: "Docker 官方推出 docker-agent CLI 插件：像写 Dockerfile �
 recommend: AI工程
 ---
 
+# Docker Agent 实战：用 YAML 和 OCI Registry 构建、分发、运行你的 AI Agent 团队
+
 > 容器改变了软件分发，Docker 现在想把同一套打法复制到 AI Agent 上：Agent 就是一个 YAML 文件，可以进 Git、过 Code Review、推到 OCI Registry，然后在任何机器上 `docker agent run` 一键运行。2026 年 10 月，Docker Agent（前身 cagent）更新到 v1.149，支持从 GitHub 仓库直接加载 Skills，并加入了独立的 Evaluator 后端——本文带你从零跑通这条"Agent 即制品"的工作流。
 
 ## 一、Docker Agent 是什么：一句话定位

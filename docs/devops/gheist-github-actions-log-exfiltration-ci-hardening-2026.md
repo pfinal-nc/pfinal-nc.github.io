@@ -21,6 +21,8 @@ keywords:
   - 凭证轮换
 ---
 
+# Gheist 复盘：GitHub Actions 日志变外泄通道，CI 凭证加固实战
+
 > TL;DR：Gheist 不需要往你的机器里放马，也不需要自己的服务器。它只用一枚偷来的 token 建个新分支、提交一个 12 行的 workflow，让 secrets 以 base32 形式打印进 Actions 日志，几秒后用 API 把日志拉走、把 run 删掉。13,500 个分支、850+ 账号被波及，公开仓库被 GitHub 的审批拦截挡住，**私有仓库则没有这层保护**——而生产凭证几乎都在私有仓库里。
 
 ## 一、事件：一条 workflow 就是一个外泄通道

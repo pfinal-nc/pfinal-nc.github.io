@@ -17,6 +17,8 @@ author: PFinal南丞
 recommend: true
 ---
 
+# Go 1.27 SIMD 加速 ChaCha20 加密实战：7.5 倍性能提升的密码学革命
+
 ## Go 1.27 SIMD 加速 ChaCha20 加密实战：7.5 倍性能提升的密码学革命
 
 Go 1.27 带来了多项令人兴奋的特性，其中最引人注目的实验性功能之一是 SIMD（Single Instruction, Multiple Data）支持。一名工程师利用 Go 1.27 的 `simd/archsimd` 包实现了 SIMD 加速的 ChaCha20 加密，在 AMD EPYC Zen5 + AVX512 环境下测得 7.5 倍加速，甚至略快于等效的 Rust 实现。这不是一个 benchmark 玩具——这是一个让密码学界开始认真审视 Go 的数字。

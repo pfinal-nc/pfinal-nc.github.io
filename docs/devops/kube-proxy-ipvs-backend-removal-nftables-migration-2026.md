@@ -21,6 +21,8 @@ keywords:
   - KEP-5495
 ---
 
+# kube-proxy IPVS 后端 1.40 移除：迁移 nftables 实战清单
+
 > TL;DR：`ipvs` 后端自 **Kubernetes 1.35 起正式弃用**（kube-proxy 启动会打 warning），**1.40 移除**。仍在跑的集群现在就该排期：1.36+ 且内核 ≥5.13 直接切 `nftables`；条件不够就退回 `iptables`——但**回退必须重启节点，不是只重启 kube-proxy**。本文给你先辨认模式、再切换、最后验证的完整清单。
 
 ## 一、时间线：两个版本窗口，一次架构清理

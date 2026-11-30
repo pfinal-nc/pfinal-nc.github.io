@@ -20,6 +20,8 @@ description: "历经两年、11 个子任务，Go 终于把 HTTP/2 实现从 gol
 recommend: 后端开发
 ---
 
+# HTTP/2 正式进 Go 标准库：x/net/http2 的双实现架构与迁移实战
+
 > 从 2014 年起，Go 的 HTTP/2 实现一直"寄养"在 golang.org/x/net/http2 里——标准库内部靠代码生成的 `h2_bundle.go` 引用它，对外却要求需要细粒度配置的用户自己 import 这个外部模块。2026 年 8 月，Go 1.27 发布，这场历时两年、拆分为 11 个子任务的迁移正式收官：**HTTP/2 的真源（source of truth）移入 `net/http/internal/http2`，x/net/http2 转型为兼容外壳，其 Transport/Server 等 API 正式废弃**。本文讲清楚三件事：为什么要迁、架构怎么变、你的代码要不要改。
 
 ## 一、为什么要把 HTTP/2 搬回标准库
