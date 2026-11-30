@@ -49,6 +49,7 @@ Allow: /
 
 # Sitemap location
 Sitemap: https://friday-go.icu/sitemap.xml
+Sitemap: https://friday-go.icu/sitemap_index.xml
 
 # AI crawlers（GEO 优化，允许抓取正文）
 User-agent: GPTBot
