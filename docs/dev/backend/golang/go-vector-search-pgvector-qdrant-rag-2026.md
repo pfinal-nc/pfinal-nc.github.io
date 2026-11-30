@@ -22,6 +22,8 @@ keywords:
   - 混合检索
 ---
 
+# Go 向量检索实战：pgvector、VectorChord、Qdrant 三方对比与 RAG 接入
+
 > TL;DR：768 维、top-10 的精确扫描，在 2 核机器上 1 万条还能跑 107 QPS，到 10 万条就掉到 11 QPS，50 万条只剩 2.2 QPS——**数据量翻 10 倍，延迟涨 10 倍，这就是必须上 ANN 索引的全部理由**。本文给你两套 Go 侧可跑的接入代码（pgx + pgvector/VectorChord，net/http + Qdrant REST），以及参数怎么调、坑在哪。
 
 ## 一、背景：RAG 正在从"检索文档"转向"检索记忆"

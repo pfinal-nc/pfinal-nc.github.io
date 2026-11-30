@@ -22,6 +22,8 @@ keywords:
   - 生产可观测性
 ---
 
+# Go 1.27 goroutineleak：8 类阻塞场景判定与 gopsutil 看门狗
+
 前两个月站内已经聊过两次 `goroutineleak`：一次在 [Go 1.27 发布解读](/dev/backend/golang/go-1-27-release-highlights-2026) 里作为"正式可用"的新特性列出，一次在 [RC1 深度解析](/dev/backend/golang/go-1-27-rc1-deep-dive-2026) 里点到它"通过 GC 可达性分析找出永远醒不过来的 goroutine"。
 
 那两篇讲的是它存在；这篇讲的是它到底能判、不能判什么。我把 Go 1.27.4 装到测试机上，用同一份代码把 8 类常见阻塞场景跑了一遍，又测了采集成本和稳定性，最后接了一个能直接落地的看门狗。结论先说：它比 `goroutine` profile 精确得多，但**第一次查询很可能不完整，且对"全局可达"的阻塞完全失明**——这两点不知道，你会用它得出错误的结论。

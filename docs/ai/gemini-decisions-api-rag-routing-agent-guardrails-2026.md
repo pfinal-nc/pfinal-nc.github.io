@@ -21,6 +21,8 @@ keywords:
   - LLM 成本优化
 ---
 
+# Gemini Decisions API 实战：打分替代生成，重构 RAG 路由与 Agent 护栏
+
 > TL;DR：2026-11-11，Google 发布 **Gemini Decisions API**（模型 `gemini-decision-1`）。它不生成文字，而是对一段共享的多模态输入，一次前向就给出最多 **1000 个问题**的概率答案——是非题、选择题、有序评分三种。端到端 150–250 ms、输入 $0.10/1M tokens、**输出零计费**。对 RAG 路由、Agent 工具选择、内容护栏这类"闭集判断"，它比让 LLM 逐 token 吐 JSON 便宜且稳。
 
 ## 一、为什么"分类"不该让 LLM 写字

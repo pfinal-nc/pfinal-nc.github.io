@@ -23,6 +23,8 @@ recommend: 安全
 description: "Go Security Best Practices 2026: 发现 Go 开发中的 10 个关键安全陷阱，包括 SQL 注入、XSS、CSRF 防护，学习真正有效的修复方案。"
 ---
 
+# Go Security Best Practices 2026 - 10个安全陷阱及修复方案
+
 ## 引言：Go安全，你真的了解吗？
 
 最近在帮几个团队做代码审查，发现了一个挺让人头疼的问题：虽然Go语言本身在安全方面做得不错，但很多开发者还是会在一些基础的安全问题上栽跟头。
