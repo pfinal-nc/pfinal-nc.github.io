@@ -227,6 +227,12 @@ const redirectPages = [
   { from: 'zh/数据库/PostgreSQL-10个鲜为人知的强大功能/index', to: '/dev/system/database/PostgreSQL-10个鲜为人知的强大功能' },
   { from: 'database/MySQL-Configuration-File-Analysis', to: '/dev/system/database/MySQL-Configuration-Analysis' },
   { from: 'database/MySQL-Configuration-File-Analysis/index', to: '/dev/system/database/MySQL-Configuration-Analysis' },
+
+  // 11.5 补漏（69 条样本复查后剩余可匹配项）
+  { from: 'golang/From-Trace-to-Insight-A-Closed-Loop-Observability-Practice-for-Go-Projects', to: '/thinking/method/从 trace 到洞察：Go 项目的可观测性闭环实践' },
+  { from: 'golang/From-Trace-to-Insight-A-Closed-Loop-Observability-Practice-for-Go-Projects/index', to: '/thinking/method/从 trace 到洞察：Go 项目的可观测性闭环实践' },
+  { from: 'zh/golang/golang Web应用完整安全指南', to: '/security/engineering/golang%20Web应用完整安全指南' },
+  { from: 'zh/golang/golang Web应用完整安全指南/index', to: '/security/engineering/golang%20Web应用完整安全指南' },
 ]
 
 function createRedirect(fromPath, toPath) {
