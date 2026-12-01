@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 3.5: GORM 与 sqlx"
 description: "ORM 选型、性能对比、最佳实践"
 date: 2026-05-26

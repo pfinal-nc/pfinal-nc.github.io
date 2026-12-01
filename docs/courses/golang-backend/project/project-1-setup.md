@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Project 1: 项目搭建"
 description: "目录结构、依赖管理、配置加载、Gin 初始化"
 date: 2026-05-26

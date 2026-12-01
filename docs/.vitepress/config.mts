@@ -132,8 +132,9 @@ export default defineConfig({
     // 单一语言站点不需要 hreflang。
     // canonical 标签在 transformPageData 中动态添加，不在这里设置全局的
     ['meta', { name: 'author', content: 'PFinal南丞' }],
-    ['meta', { name: 'robots', content: 'index,follow' }],
-    ['meta', { name: 'googlebot', content: 'index,follow' }],
+    // 注意：robots / googlebot 已移到 transformPageData 统一注入，
+    // 以便支持 frontmatter.noindex 的按页覆盖（薄内容页面主动 noindex）。
+    // 写死在这里会导致每页出现两个 robots 标签，取值冲突。
     ['meta', { name: 'keywords', content: 'PFinalClub, 后端开发, Go语言, PHP, Python, 系统架构, 安全技术, AI工程, DevOps' }],
     ['meta', { property: 'og:title', content: 'PFinalClub' }],
     ['meta', { property: 'og:description', content: 'PFinalClub 专注后端开发实战：Go/PHP/Python 源码解析、系统架构设计、安全攻防技术、AI工程化落地。每篇都有代码，每篇都能跑。' }],
@@ -280,6 +281,19 @@ export default defineConfig({
       'link',
       { rel: 'canonical', href: canonicalUrl }
     ]);
+
+    // robots 指令统一注入（2026-12-01）
+    // 背景：courses/ 课程章节页与 dev/backend/rxjs/operators 操作符页正文普遍不足 1200 字，
+    // 属典型薄内容，Google 会长期判为「已抓取-尚未编入索引」，并拖累整站质量评分。
+    // 对这类页面主动 noindex，比让 Google 反复抓取后判定更干净；页面仍保留在站内可导航。
+    // 404 页同样走 noindex，避免被当作有效页面。
+    const isNoindex =
+      pageData.frontmatter.noindex === true ||
+      rawPath === '404.md' ||
+      currentPath === '404';
+    const robotsValue = isNoindex ? 'noindex,follow' : 'index,follow';
+    pageData.frontmatter.head.push(['meta', { name: 'robots', content: robotsValue }]);
+    pageData.frontmatter.head.push(['meta', { name: 'googlebot', content: robotsValue }]);
 
     // 为有封面的页面添加 og:image（提升社交分享与 SEO）
     // 如果文章没有 cover/image 字段，则根据路径自动选择分类默认封面图

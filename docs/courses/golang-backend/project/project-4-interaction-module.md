@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Project 4: 互动模块"
 description: "评论、点赞、收藏"
 date: 2026-05-26

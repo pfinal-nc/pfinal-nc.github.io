@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Project 5: 统计模块"
 description: "阅读量、PV/UV、数据可视化"
 date: 2026-05-26

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "RxJS Scheduler 实战 2026：async / animationFrame / queue 选型"
 date: 2025-03-09 00:00:00
 author: PFinal南丞

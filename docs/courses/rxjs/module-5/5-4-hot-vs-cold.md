@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 5.4: 热 Observable vs 冷 Observable"
 description: "区别、转换、应用场景"
 date: 2026-05-26

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 3.2: PostgreSQL 实战"
 description: "高级特性、JSONB、全文检索、性能调优"
 date: 2026-05-26

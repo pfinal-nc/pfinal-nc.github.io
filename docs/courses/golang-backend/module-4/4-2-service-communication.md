@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 4.2: 服务通信"
 description: "gRPC、REST、消息队列的选择与实践"
 date: 2026-05-26

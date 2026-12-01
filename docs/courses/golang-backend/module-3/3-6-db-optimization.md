@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 3.6: 数据库优化实战"
 description: "慢查询分析、执行计划、索引优化、分库分表"
 date: 2026-05-26

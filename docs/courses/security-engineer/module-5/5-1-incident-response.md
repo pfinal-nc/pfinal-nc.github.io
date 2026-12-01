@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 5.1: 应急响应流程"
 description: "准备、检测、遏制、根除、恢复"
 date: 2026-05-26

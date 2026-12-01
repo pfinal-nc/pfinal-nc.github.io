@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Project 2: 用户模块"
 description: "注册、登录、JWT、权限管理"
 date: 2026-05-26

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 5.3: 指标监控"
 description: "Prometheus、Grafana、告警规则"
 date: 2026-05-26

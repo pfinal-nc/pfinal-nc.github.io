@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 4.5: 服务治理"
 description: "熔断、降级、限流、重试、超时控制"
 date: 2026-05-26

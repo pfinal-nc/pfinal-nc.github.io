@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 4.3: 服务发现与注册"
 description: "Consul、etcd、Kubernetes Service"
 date: 2026-05-26

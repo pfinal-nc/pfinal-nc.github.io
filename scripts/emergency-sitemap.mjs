@@ -161,9 +161,26 @@ const indexPaths = [
   'Tools/online-tools'
 ]
 
+// 判断页面是否被 frontmatter 标记为 noindex（2026-12-01 新增）
+// 这类页面是主动排除的薄内容（课程章节页、RxJS 操作符页等），
+// 不能出现在 sitemap 里，否则等于一边说"别收录"一边把 URL 推给 Google，信号自相矛盾。
+function isNoindex(filePath) {
+  try {
+    const content = fs.readFileSync(filePath, 'utf-8')
+    const m = content.match(/^---\r?\n([\s\S]*?)\r?\n---/)
+    if (!m) return false
+    return /^noindex:\s*true\s*$/m.test(m[1])
+  } catch {
+    return false
+  }
+}
+
 for (const file of allFiles) {
   // 清理 URL 路径
   let urlPath = file.urlPath
+
+  // 跳过 noindex 页面
+  if (isNoindex(file.filePath)) continue
 
   // 目录级 index.md（如 dev/backend/golang/index.md）→ 分类 hub 页。
   // URL 需带尾斜杠，与 VitePress 生成的 canonical URL（如 /dev/backend/golang/）保持一致。

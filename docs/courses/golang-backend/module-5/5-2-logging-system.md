@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 5.2: 日志系统设计"
 description: "结构化日志、日志收集（Loki/ELK）"
 date: 2026-05-26

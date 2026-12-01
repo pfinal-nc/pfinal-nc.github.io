@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 4.1: 应用打包与分发"
 description: "Windows MSI、macOS DMG、Linux AppImage"
 date: 2026-05-26

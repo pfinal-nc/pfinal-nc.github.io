@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: Observer 观察者 - RxJS 核心概念
 date: 2025-03-09 00:00:00
 author: PFinal南丞

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Type-Ahead 搜索实战 - RxJS 实战案例"
 date: 2025-03-09 00:00:00
 author: PFinal南丞

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 4.7: API 网关"
 description: "Kong、Traefik、自研网关的设计与实践"
 date: 2026-05-26

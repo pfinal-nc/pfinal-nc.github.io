@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 1.1: 安全基线"
 description: "最小化安装、用户权限、文件权限"
 date: 2026-05-26

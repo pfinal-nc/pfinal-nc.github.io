@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 3.3: Redis 缓存设计"
 description: "数据结构、持久化、集群、缓存策略实战"
 date: 2026-05-26
