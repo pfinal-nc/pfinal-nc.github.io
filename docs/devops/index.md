@@ -33,6 +33,7 @@ keywords:
 | 10 | 🧪 Agent Sandbox | [Kubernetes Agent Sandbox 深度实战：用 Sandbox CRD 给 AI Agent 造一个「轻量单容器虚拟机」](/devops/kubernetes-agent-sandbox-crd-2026) | 2026-09-10 |
 | 11 | 📐 KYAML 配置方言 | [KYAML 实战：Kubernetes 终于受不了 YAML 了，KEP-5295 新配置方言全解析](/devops/kyaml-kubernetes-yaml-dialect-kep-5295-2026) | 2026-09-14 |
 | 12 | ☸️ K8s 1.38 升级自检 | [Kubernetes v1.38 升级前自检：5 项破坏性变更与 Go 扫描](/devops/kubernetes-v1-38-breaking-changes-preflight-go-scanner-2026) | 2026-11-28 |
+| 13 | ⛵ Helm 4 迁移 | [Helm 3 进入 EOL 倒计时：Helm 4 迁移清单与 Go 体检器实测](/devops/helm-4-migration-v3-eol-checklist-go-preflight-2026) | 2026-12-02 |
 
 ## 🔍 可观测性
 
@@ -77,13 +78,13 @@ keywords:
 
 ## 📊 系列文章统计
 
-- **容器化与编排**：12 篇（Docker + K8s 1.36 + KubeCon 2026 + Docker AI Governance + Rust 异步运行时 + Kagent Agent 编排 + K8s 1.37 预览 + K8s 1.37 GA + ChainDrop npm 蠕虫 + Agent Sandbox + KYAML + K8s 1.38 升级自检）
+- **容器化与编排**：13 篇（Docker + K8s 1.36 + KubeCon 2026 + Docker AI Governance + Rust 异步运行时 + Kagent Agent 编排 + K8s 1.37 预览 + K8s 1.37 GA + ChainDrop npm 蠕虫 + Agent Sandbox + KYAML + K8s 1.38 升级自检 + Helm 4 迁移）
 - **可观测性**：3 篇（eBPF + OTel Go 1.32 + OTel CNCF 毕业）
 - **WASM 演进**：2 篇（服务端 WASI + K8s SpinKube 集成）
 - **FinOps 云成本**：1 篇（Go + OpenCost）
 - **平台工程与网络**：5 篇（Backstage IDP + Tailscale DERP + Topcoat Rust 全栈框架 + kube-proxy IPVS 退场迁移 + Terraform 预演与 AWS Emulator）
 - **CI/CD 供应链安全**：1 篇（Gheist Actions 日志外泄）
-- **累计 22 篇**，更新频率：每周 1-2 篇
+- **累计 23 篇**，更新频率：每周 1-2 篇
 
 ---
 
