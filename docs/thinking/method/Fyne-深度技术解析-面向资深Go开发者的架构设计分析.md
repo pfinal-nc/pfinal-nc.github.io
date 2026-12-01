@@ -1,8 +1,8 @@
 ---
-title: "Fyne 深度技术解析 2026 - Go 原生 GUI 框架架构与实战指南"
+title: "Fyne vs Wails 2026：Go 桌面 GUI 框架对比与选型指南"
 date: 2025-01-27 00:00:00
 author: PFinal南丞
-description: Fyne 深度技术解析 2026：Go 原生 GUI 框架的架构设计、渲染引擎、Widget 系统完整剖析。含与 Wails 的对比分析、主题定制、跨平台适配实战代码。
+description: Fyne 和 Wails 到底选哪个？从架构设计、渲染引擎、Widget 系统、包体积到启动与渲染性能逐项对比两个 Go 桌面 GUI 框架，并给出真实项目选型建议与跨平台实战代码。
 tags:
   - golang
   - gui
@@ -10,6 +10,8 @@ tags:
   - 架构设计
   - 跨平台
 keywords:
+  - Fyne vs Wails
+  - Go桌面应用
   - Fyne框架
   - golang
   - 架构设计
@@ -19,7 +21,7 @@ keywords:
   - 主题系统
 recommend: 思维方法
 ---
-# Fyne 深度技术解析 2025 - Go 原生 GUI 框架架构与实战指南
+# Fyne vs Wails 2026：Go 桌面 GUI 框架对比与选型指南
 
 作为一个经常使用 Wails 来开发小工具的熟练工,看到很多人推荐 Fyne,之前有简单的使用过 Fyne,没有仔细的学习过,于是学习了一下 Fyne 到底好在哪，以及它和 Wails 这种 Web 技术栈的方案有什么不同,做一个记录。
 

@@ -233,6 +233,55 @@ const redirectPages = [
   { from: 'golang/From-Trace-to-Insight-A-Closed-Loop-Observability-Practice-for-Go-Projects/index', to: '/thinking/method/从 trace 到洞察：Go 项目的可观测性闭环实践' },
   { from: 'zh/golang/golang Web应用完整安全指南', to: '/security/engineering/golang%20Web应用完整安全指南' },
   { from: 'zh/golang/golang Web应用完整安全指南/index', to: '/security/engineering/golang%20Web应用完整安全指南' },
+
+  // 12. 2026-12-01 清理 GSC「未找到 (404)」报告中的 79 条记录
+  //     79 条逐条实测：19 条已恢复 200，60 条仍 404。
+  //     60 条中区分三类：
+  //       A 真实路径迁移（文件同名，只是目录/大小写/.html 变了）→ 补跳转，本节 12.1/12.2/12.3
+  //       B 垃圾探测 URL（如 /lazq、/uimzf、/oazfqzfe/...bzs、/wqk?bgn=）→ 保持 404，不做跳转
+  //       C 从未存在过的路径（PHP基础入门、Go语言零基础入门、Go调试技巧 等，git 全历史无记录）
+  //         → 保持 404。给不存在的主题造跳转会被判软 404，比 404 更有害，明确不做。
+  // 12.1 旧 /工具/ 中文目录 → 新树（4 条）
+  { from: '工具/MCP 提示语管理工具.html', to: '/data/automation/MCP%20提示语管理工具' },
+  { from: '工具/Qwen Code 30个使用小技巧', to: '/thinking/notes/Qwen%20Code%2030个使用小技巧' },
+  { from: '工具/Qwen Code 30个使用小技巧/index', to: '/thinking/notes/Qwen%20Code%2030个使用小技巧' },
+  { from: '工具/Arc 浏览器更符合开发者', to: '/Tools/Arc%20浏览器更符合开发者' },
+  { from: '工具/Arc 浏览器更符合开发者/index', to: '/Tools/Arc%20浏览器更符合开发者' },
+  { from: '工具/测试驱动开发 以测试为引擎的软件工程实践', to: '/thinking/method/测试驱动开发%20以测试为引擎的软件工程实践' },
+  { from: '工具/测试驱动开发 以测试为引擎的软件工程实践/index', to: '/thinking/method/测试驱动开发%20以测试为引擎的软件工程实践' },
+
+  // 12.2 大小写错位与 .html 变体（4 条）
+  { from: 'tools/Docker部署Go项目实践指南', to: '/Tools/Docker部署Go项目实践指南' },
+  { from: 'tools/Docker部署Go项目实践指南/index', to: '/Tools/Docker部署Go项目实践指南' },
+  { from: 'tools/Git高级命令教程', to: '/Tools/Git高级命令教程' },
+  { from: 'tools/Git高级命令教程/index', to: '/Tools/Git高级命令教程' },
+  { from: 'Tools/Qwen Code 30个使用小技巧', to: '/thinking/notes/Qwen%20Code%2030个使用小技巧' },
+  { from: 'Tools/Qwen Code 30个使用小技巧/index', to: '/thinking/notes/Qwen%20Code%2030个使用小技巧' },
+  { from: 'Tools/Git基本操作', to: '/Tools/Git%20基本操作' },
+  { from: 'Tools/Git基本操作/index', to: '/Tools/Git%20基本操作' },
+
+  // 12.3 真实文章旧 slug（改了文件名或英文→中文）→ 补跳转（6 条）
+  { from: 'golang/Stop-The-World-其实没停下-Go-GC-的微暂停真相', to: '/dev/backend/golang/Stop-The-World-其实没停下-Go-GC-的微暂停真相' },
+  { from: 'golang/Stop-The-World-其实没停下-Go-GC-的微暂停真相/index', to: '/dev/backend/golang/Stop-The-World-其实没停下-Go-GC-的微暂停真相' },
+  { from: 'dev/backend/golang/go-errgroup-structured-concurrency-2026', to: '/dev/backend/golang/go-errgroup-structured-concurrency' },
+  { from: 'dev/backend/golang/go-errgroup-structured-concurrency-2026/index', to: '/dev/backend/golang/go-errgroup-structured-concurrency' },
+  { from: 'dev/backend/golang/rust-vs-go-2026', to: '/dev/backend/golang/rust-vs-go-2026-performance-comparison' },
+  { from: 'dev/backend/golang/rust-vs-go-2026/index', to: '/dev/backend/golang/rust-vs-go-2026-performance-comparison' },
+  { from: 'wails-tutorial-series/02-first-app', to: '/dev/backend/golang/wails/02-first-app' },
+  { from: 'wails-tutorial-series/02-first-app/index', to: '/dev/backend/golang/wails/02-first-app' },
+
+  // 12.4 /zh/ 语言版本路径残留（4 条，与已存在的非 zh 版本同源）
+  { from: 'zh/golang/Go-Build-Remote-Storage-MCP-Server-Practice', to: '/ai/mcp-server-practice' },
+  { from: 'zh/golang/Go-Build-Remote-Storage-MCP-Server-Practice/index', to: '/ai/mcp-server-practice' },
+  { from: 'zh/golang/Cleaner-Go-Code-in-2025-Compact-Error-Handling', to: '/dev/backend/golang/2025年更清洁的Go代码：紧凑的错误管理' },
+  { from: 'zh/golang/Cleaner-Go-Code-in-2025-Compact-Error-Handling/index', to: '/dev/backend/golang/2025年更清洁的Go代码：紧凑的错误管理' },
+  { from: 'zh/php/ThinkPHP-20-Years-of-Chinese-Web-Development', to: '/dev/backend/php/ThinkPHP近20年-中国Web开发的时代印记' },
+  { from: 'zh/php/ThinkPHP-20-Years-of-Chinese-Web-Development/index', to: '/dev/backend/php/ThinkPHP近20年-中国Web开发的时代印记' },
+  { from: 'zh/python/Python-Faker-Common-Functions', to: '/dev/backend/python/Python-Faker库常用函数' },
+  { from: 'zh/python/Python-Faker-Common-Functions/index', to: '/dev/backend/python/Python-Faker库常用函数' },
+
+  // 12.5 目录级残留（1 条）
+  { from: 'zh/database', to: '/dev/system/database' },
 ]
 
 function createRedirect(fromPath, toPath) {
