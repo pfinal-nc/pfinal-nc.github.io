@@ -139,7 +139,7 @@ export default defineConfig({
     ['meta', { property: 'og:title', content: 'PFinalClub' }],
     ['meta', { property: 'og:description', content: 'PFinalClub 专注后端开发实战：Go/PHP/Python 源码解析、系统架构设计、安全攻防技术、AI工程化落地。每篇都有代码，每篇都能跑。' }],
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:url', content: 'https://friday-go.icu' }],
+    ['meta', { property: 'og:url', content: 'https://friday-go.icu/' }], // 必须与首页 canonical 一致（带尾斜杠）
     ['meta', { property: 'og:site_name', content: 'PFinalClub' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
     ['meta', { name: 'twitter:title', content: 'PFinalClub' }],
