@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Project 3: 文章模块"
 description: "CRUD、标签分类、全文搜索"
 date: 2026-05-26

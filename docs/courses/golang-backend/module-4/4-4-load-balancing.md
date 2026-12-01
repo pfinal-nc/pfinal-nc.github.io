@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 4.4: 负载均衡"
 description: "客户端负载均衡 vs 服务端负载均衡"
 date: 2026-05-26

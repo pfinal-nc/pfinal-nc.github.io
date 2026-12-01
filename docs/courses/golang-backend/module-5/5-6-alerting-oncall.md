@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 5.6: 告警与值班"
 description: "告警分级、降噪、On-call 流程"
 date: 2026-05-26

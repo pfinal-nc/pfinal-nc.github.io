@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 5.4: 分布式追踪"
 description: "OpenTelemetry、Jaeger、SkyWalking"
 date: 2026-05-26

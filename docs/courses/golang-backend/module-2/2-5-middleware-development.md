@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 2.5: 中间件开发"
 description: "日志、CORS、限流、熔断、链路追踪中间件的实现"
 date: 2026-05-26

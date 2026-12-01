@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 5.5: Go 可观测性实战"
 description: "埋点、上下文传播、性能分析"
 date: 2026-05-26

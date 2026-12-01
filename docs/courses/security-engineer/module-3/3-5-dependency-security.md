@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 3.5: 依赖安全"
 description: "漏洞扫描、版本锁定、SBOM"
 date: 2026-05-26

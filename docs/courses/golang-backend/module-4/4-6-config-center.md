@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 4.6: 配置中心"
 description: "环境变量、ConfigMap、Apollo、Viper 实践"
 date: 2026-05-26

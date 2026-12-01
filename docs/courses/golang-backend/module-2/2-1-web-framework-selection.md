@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 2.1: Web 框架选型"
 description: "Gin vs Echo vs Fiber vs Chi，选择最适合你的 Go Web 框架"
 date: 2026-05-26

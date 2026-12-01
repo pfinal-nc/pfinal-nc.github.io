@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 2.1: OWASP Top 10"
 description: "2025 年十大 Web 安全风险详解"
 date: 2026-05-26

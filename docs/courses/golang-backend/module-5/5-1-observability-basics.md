@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 5.1: 可观测性基础"
 description: "日志、指标、Trace 三大支柱概述"
 date: 2026-05-26

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 4.2: 性能优化"
 description: "启动优化、内存管理、资源压缩"
 date: 2026-05-26

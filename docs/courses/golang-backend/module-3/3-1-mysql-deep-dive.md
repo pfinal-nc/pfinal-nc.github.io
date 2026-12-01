@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 3.1: MySQL 基础与进阶"
 description: "数据类型、索引、事务、锁机制完整指南"
 date: 2026-05-26

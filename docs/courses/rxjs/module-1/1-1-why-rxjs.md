@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 1.1: 为什么需要 RxJS"
 description: "异步编程演进、回调地狱、Promise 局限"
 date: 2026-05-26

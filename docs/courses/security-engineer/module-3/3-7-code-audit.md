@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 3.7: 代码审计"
 description: "静态分析、模糊测试、漏洞扫描"
 date: 2026-05-26

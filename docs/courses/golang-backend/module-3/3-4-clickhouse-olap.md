@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 3.4: ClickHouse OLAP"
 description: "列式存储、物化视图、查询优化"
 date: 2026-05-26

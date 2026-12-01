@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 3.4: 安全随机数"
 description: "crypto/rand vs math/rand 的正确使用"
 date: 2026-05-26

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 1.2: SSH 安全加固"
 description: "密钥认证、暴力破解防护、fail2ban"
 date: 2026-05-26

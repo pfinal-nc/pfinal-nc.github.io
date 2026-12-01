@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 2.3: RESTful API 设计"
 description: "资源命名、HTTP 方法、状态码、版本控制的最佳实践"
 date: 2026-05-26

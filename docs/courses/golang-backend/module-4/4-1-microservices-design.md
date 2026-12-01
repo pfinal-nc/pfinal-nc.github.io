@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lesson 4.1: 微服务架构设计"
 description: "单体 vs 微服务、拆分原则、DDD 入门"
 date: 2026-05-26

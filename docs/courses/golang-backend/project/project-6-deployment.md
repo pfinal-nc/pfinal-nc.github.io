@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Project 6: 部署上线"
 description: "Docker 镜像、K8s 部署、CI/CD"
 date: 2026-05-26
