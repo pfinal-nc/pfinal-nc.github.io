@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-11-30T02:16:25.131Z</updated>
+    <updated>2026-12-01T01:08:21.116Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,74 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[Cisco Expressway CVE-2026-76466：Go 盘点集群口暴露与入侵痕迹]]></title>
+        <id>https://friday-go.icu/security/engineering/cisco-expressway-cve-2026-76466-cluster-port-exposure-go-audit-2026</id>
+        <link href="https://friday-go.icu/security/engineering/cisco-expressway-cve-2026-76466-cluster-port-exposure-go-audit-2026"/>
+        <updated>2026-12-01T07:30:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-76466 只打集群部署的 Cisco Expressway，根因是编译进模块的固定身份。本文用 Go 写三段式离线盘点器：版本窗口判定、iptables 首匹配语义下的 4371/4372 可达性求值、按 F6 公开 IOC 的单趟日志扫描，附 24 个断言与 209MB 压测数据。]]></summary>
+        <content type="html"><![CDATA[CVE-2026-76466 只打集群部署的 Cisco Expressway，根因是编译进模块的固定身份。本文用 Go 写三段式离线盘点器：版本窗口判定、iptables 首匹配语义下的 4371/4372 可达性求值、按 F6 公开 IOC 的单趟日志扫描，附 24 个断言与 209MB 压测数据。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="security"/>
+        <category label="cve"/>
+        <category label="golang"/>
+        <category label="network"/>
+        <category label="audit"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude Ship Approvals 实测：Go 复刻 approvals.yml 审批门]]></title>
+        <id>https://friday-go.icu/ai/claude-ship-approvals-yml-policy-gate-go-2026</id>
+        <link href="https://friday-go.icu/ai/claude-ship-approvals-yml-policy-gate-go-2026"/>
+        <updated>2026-11-29T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Anthropic 11 月 23 日发布 Claude Ship，Claude 可以在 approvals.yml 允许的范围内自己批准 PR。本文拆解这份策略的事实模型，用 Go 从零复刻一个离线审批门，并用 24 条真实提交与 1000 文件级 PR 实测判定矩阵与性能。]]></summary>
+        <content type="html"><![CDATA[Anthropic 11 月 23 日发布 Claude Ship，Claude 可以在 approvals.yml 允许的范围内自己批准 PR。本文拆解这份策略的事实模型，用 Go 从零复刻一个离线审批门，并用 24 条真实提交与 1000 文件级 PR 实测判定矩阵与性能。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="ai"/>
+        <category label="agent"/>
+        <category label="golang"/>
+        <category label="code-review"/>
+        <category label="governance"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Go 1.27 json/v2 迁移实测：Unmarshal 快 20%，7 个行为变更会打断线上]]></title>
+        <id>https://friday-go.icu/dev/backend/golang/go-1-27-encoding-json-v2-migration-benchmark-2026</id>
+        <link href="https://friday-go.icu/dev/backend/golang/go-1-27-encoding-json-v2-migration-benchmark-2026"/>
+        <updated>2026-11-29T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Go 1.27 的 encoding/json/v2 已 GA，v1 内核也换成 v2 引擎。本文用三档真实 payload 实测 v1/v2 的 marshal、unmarshal 与并行吞吐，逐条对照 12 个行为差异，给出 DefaultOptionsV1 逐项开关与 jsonsplit 灰度方案。]]></summary>
+        <content type="html"><![CDATA[Go 1.27 的 encoding/json/v2 已 GA，v1 内核也换成 v2 引擎。本文用三档真实 payload 实测 v1/v2 的 marshal、unmarshal 与并行吞吐，逐条对照 12 个行为差异，给出 DefaultOptionsV1 逐项开关与 jsonsplit 灰度方案。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="golang"/>
+        <category label="json"/>
+        <category label="performance"/>
+        <category label="migration"/>
+        <category label="go1-27"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kubernetes v1.38 升级前自检：5 项破坏性变更与 Go 扫描]]></title>
+        <id>https://friday-go.icu/devops/kubernetes-v1-38-breaking-changes-preflight-go-scanner-2026</id>
+        <link href="https://friday-go.icu/devops/kubernetes-v1-38-breaking-changes-preflight-go-scanner-2026"/>
+        <updated>2026-11-28T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Kubernetes v1.38 定于 12 月 16 日发布，官方 Sneak Peek 里有几条会直接打断升级：kubelet 拒收 cgroupDriver、运行时必须先于 kubelet 就绪、webhook 收不到授权评审请求。本文逐条拆解，并用 Go 写一个静态扫描器把清单里的雷先排掉。]]></summary>
+        <content type="html"><![CDATA[Kubernetes v1.38 定于 12 月 16 日发布，官方 Sneak Peek 里有几条会直接打断升级：kubelet 拒收 cgroupDriver、运行时必须先于 kubelet 就绪、webhook 收不到授权评审请求。本文逐条拆解，并用 Go 写一个静态扫描器把清单里的雷先排掉。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="kubernetes"/>
+        <category label="devops"/>
+        <category label="golang"/>
+        <category label="cgroup"/>
+        <category label="upgrade"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[NFS2root CVE-2026-99362：Go 盘点 nfsd 暴露面与 2049 加固]]></title>
         <id>https://friday-go.icu/security/engineering/nfs2root-cve-2026-99362-nfsd-exposure-inventory-hardening-2026</id>
@@ -700,54 +768,6 @@
         <updated>2026-10-10T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[梳理安全事件应急响应的标准流程与处置要点。]]></summary>
         <content type="html"><![CDATA[梳理安全事件应急响应的标准流程与处置要点。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wails 桌面课程 Module 4：打包分发与性能优化]]></title>
-        <id>https://friday-go.icu/courses/wails-desktop/module-4</id>
-        <link href="https://friday-go.icu/courses/wails-desktop/module-4"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[涵盖 Wails 应用打包分发流程与桌面端性能优化实践，2 篇完成 Go 桌面应用上线前准备。]]></summary>
-        <content type="html"><![CDATA[涵盖 Wails 应用打包分发流程与桌面端性能优化实践，2 篇完成 Go 桌面应用上线前准备。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[数据库后端]]></title>
-        <id>https://friday-go.icu/dev/backend/database</id>
-        <link href="https://friday-go.icu/dev/backend/database"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[收录 PostgreSQL 17 + pgvector RAG 实战，以及重试导致重复下单等分布式数据一致性问题分析。]]></summary>
-        <content type="html"><![CDATA[收录 PostgreSQL 17 + pgvector RAG 实战，以及重试导致重复下单等分布式数据一致性问题分析。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Rust]]></title>
-        <id>https://friday-go.icu/dev/backend/rust</id>
-        <link href="https://friday-go.icu/dev/backend/rust"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[涵盖 Rust 异步编程与 Tokio、所有权系统、Tauri 桌面应用、1.98 新标准库与 2026 Edition 等 10 篇 Rust 系统编程文章。]]></summary>
-        <content type="html"><![CDATA[涵盖 Rust 异步编程与 Tokio、所有权系统、Tauri 桌面应用、1.98 新标准库与 2026 Edition 等 10 篇 Rust 系统编程文章。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[测试]]></title>
-        <id>https://friday-go.icu/dev/backend/test</id>
-        <link href="https://friday-go.icu/dev/backend/test"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[收录 Go 单元测试最佳实践（Table-Driven、Mock、覆盖率）与 Testcontainers 集成测试实战两篇文章。]]></summary>
-        <content type="html"><![CDATA[收录 Go 单元测试最佳实践（Table-Driven、Mock、覆盖率）与 Testcontainers 集成测试实战两篇文章。]]></content>
         <author>
             <name>PFinal南丞</name>
             <uri>https://friday-go.icu</uri>
