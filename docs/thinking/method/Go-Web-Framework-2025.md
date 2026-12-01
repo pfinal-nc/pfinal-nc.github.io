@@ -1,6 +1,6 @@
 ---
-title: "Golang Web 框架选型 2026：Gin / Echo / Fiber / Chi 性能对比与选择指南"
-description: "Golang Web 框架怎么选？从性能基准、功能特性、生态成熟度三个维度深度对比 Gin、Echo、Fiber、Chi，附真实压测数据与选型决策表，帮你为项目挑对框架。"
+title: "Gin / Echo / Fiber / Chi 详解：Go 四大 Web 框架入门与代码示例"
+description: "Gin、Echo、Fiber、Chi 四大 Go Web 框架逐个详解：路由、中间件、参数绑定、错误处理与完整代码示例，看完再决定用哪个。"
 keywords:
   - Go Web 框架
   - Gin
@@ -16,7 +16,7 @@ tags:
   - comparison
 recommend: 思维方法
 ---
-# Go Web 框架选型深度解析：Gin / Echo / Fiber / Chi 对比与选择指南
+# Gin / Echo / Fiber / Chi 详解：Go 四大 Web 框架入门与代码示例
 
 > 2025 年，Go Web 框架生态更加成熟。本文从实战角度对比主流框架，帮你做出正确选择。
 
@@ -369,6 +369,7 @@ c.JSON(fiber.Map{"key": "value"})
 
 ## 相关阅读
 
+- [2026年Go Web框架深度评测：10大主流框架性能对比与选型指南](/thinking/method/2025年最佳Go-Web框架深度解析：资深开发者的选择指南)
 - [Go 零拷贝读取器实战与原理解析](/dev/backend/golang/Go 零拷贝读取器实战与原理解析)
 - [Go 并发模式进阶：高级并发编程技巧](/dev/backend/golang/go-concurrency-patterns-advanced)
 - [Go 内存管理与垃圾回收：深入理解 GC 机制](/dev/backend/golang/go-memory-management-gc)

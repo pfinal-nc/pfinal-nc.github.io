@@ -753,3 +753,7 @@ FastAPI 是一个现代、高性能的 Web 框架，具有以下优势：
 ---
 
 *最后更新：2026年3月11日*
+
+## 相关阅读
+
+- [FastAPI 现代化 Web 开发：异步开发与自动 API 文档生成实战](/dev/backend/python/FastAPI现代化Web开发 - 异步开发、自动API文档生成)
