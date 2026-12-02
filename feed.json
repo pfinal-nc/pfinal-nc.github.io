@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/devops/helm-4-migration-v3-eol-checklist-go-preflight-2026",
+            "content_html": "Helm 3 最后功能版本停在 2026-09-09，安全补丁只到 2027-02。用 v4.3.2 真机实测 server-side apply 的粘滞语义、--wait 策略变更、post-renderer 改插件、flag 改名等 6 个破坏点，并给出零依赖 Go 体检器扫描 CI 脚本。",
+            "url": "https://friday-go.icu/devops/helm-4-migration-v3-eol-checklist-go-preflight-2026",
+            "title": "Helm 3 进入 EOL 倒计时：Helm 4 迁移清单与 Go 体检器实测",
+            "summary": "Helm 3 最后功能版本停在 2026-09-09，安全补丁只到 2027-02。用 v4.3.2 真机实测 server-side apply 的粘滞语义、--wait 策略变更、post-renderer 改插件、flag 改名等 6 个破坏点，并给出零依赖 Go 体检器扫描 CI 脚本。",
+            "date_modified": "2026-12-02T07:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "devops",
+                "kubernetes",
+                "helm",
+                "golang",
+                "cicd"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/security/engineering/cisco-expressway-cve-2026-76466-cluster-port-exposure-go-audit-2026",
             "content_html": "CVE-2026-76466 只打集群部署的 Cisco Expressway，根因是编译进模块的固定身份。本文用 Go 写三段式离线盘点器：版本窗口判定、iptables 首匹配语义下的 4371/4372 可达性求值、按 F6 公开 IOC 的单趟日志扫描，附 24 个断言与 209MB 压测数据。",
             "url": "https://friday-go.icu/security/engineering/cisco-expressway-cve-2026-76466-cluster-port-exposure-go-audit-2026",
@@ -834,19 +853,6 @@
             "url": "https://friday-go.icu/courses/security-engineer/module-4",
             "title": "安全工程师课程 Module 4：渗透测试方法论",
             "summary": "讲解渗透测试的标准流程与方法论，建立系统化的安全测试思路。",
-            "date_modified": "2026-10-10T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": []
-        },
-        {
-            "id": "https://friday-go.icu/courses/security-engineer/module-5",
-            "content_html": "梳理安全事件应急响应的标准流程与处置要点。",
-            "url": "https://friday-go.icu/courses/security-engineer/module-5",
-            "title": "安全工程师课程 Module 5：应急响应流程",
-            "summary": "梳理安全事件应急响应的标准流程与处置要点。",
             "date_modified": "2026-10-10T00:00:00.000Z",
             "author": {
                 "name": "PFinal南丞",

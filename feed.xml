@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Tue, 01 Dec 2026 04:00:44 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 01:10:39 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,19 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Helm 3 进入 EOL 倒计时：Helm 4 迁移清单与 Go 体检器实测]]></title>
+            <link>https://friday-go.icu/devops/helm-4-migration-v3-eol-checklist-go-preflight-2026</link>
+            <guid>https://friday-go.icu/devops/helm-4-migration-v3-eol-checklist-go-preflight-2026</guid>
+            <pubDate>Wed, 02 Dec 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[Helm 3 最后功能版本停在 2026-09-09，安全补丁只到 2027-02。用 v4.3.2 真机实测 server-side apply 的粘滞语义、--wait 策略变更、post-renderer 改插件、flag 改名等 6 个破坏点，并给出零依赖 Go 体检器扫描 CI 脚本。]]></description>
+            <content:encoded><![CDATA[Helm 3 最后功能版本停在 2026-09-09，安全补丁只到 2027-02。用 v4.3.2 真机实测 server-side apply 的粘滞语义、--wait 策略变更、post-renderer 改插件、flag 改名等 6 个破坏点，并给出零依赖 Go 体检器扫描 CI 脚本。]]></content:encoded>
+            <category>devops</category>
+            <category>kubernetes</category>
+            <category>helm</category>
+            <category>golang</category>
+            <category>cicd</category>
+        </item>
         <item>
             <title><![CDATA[Cisco Expressway CVE-2026-76466：Go 盘点集群口暴露与入侵痕迹]]></title>
             <link>https://friday-go.icu/security/engineering/cisco-expressway-cve-2026-76466-cluster-port-exposure-go-audit-2026</link>
@@ -564,14 +577,6 @@
             <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[讲解渗透测试的标准流程与方法论，建立系统化的安全测试思路。]]></description>
             <content:encoded><![CDATA[讲解渗透测试的标准流程与方法论，建立系统化的安全测试思路。]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[安全工程师课程 Module 5：应急响应流程]]></title>
-            <link>https://friday-go.icu/courses/security-engineer/module-5</link>
-            <guid>https://friday-go.icu/courses/security-engineer/module-5</guid>
-            <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[梳理安全事件应急响应的标准流程与处置要点。]]></description>
-            <content:encoded><![CDATA[梳理安全事件应急响应的标准流程与处置要点。]]></content:encoded>
         </item>
     </channel>
 </rss>

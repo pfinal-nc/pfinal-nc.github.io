@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-01T04:00:44.776Z</updated>
+    <updated>2026-12-02T01:10:39.623Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,23 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[Helm 3 进入 EOL 倒计时：Helm 4 迁移清单与 Go 体检器实测]]></title>
+        <id>https://friday-go.icu/devops/helm-4-migration-v3-eol-checklist-go-preflight-2026</id>
+        <link href="https://friday-go.icu/devops/helm-4-migration-v3-eol-checklist-go-preflight-2026"/>
+        <updated>2026-12-02T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Helm 3 最后功能版本停在 2026-09-09，安全补丁只到 2027-02。用 v4.3.2 真机实测 server-side apply 的粘滞语义、--wait 策略变更、post-renderer 改插件、flag 改名等 6 个破坏点，并给出零依赖 Go 体检器扫描 CI 脚本。]]></summary>
+        <content type="html"><![CDATA[Helm 3 最后功能版本停在 2026-09-09，安全补丁只到 2027-02。用 v4.3.2 真机实测 server-side apply 的粘滞语义、--wait 策略变更、post-renderer 改插件、flag 改名等 6 个破坏点，并给出零依赖 Go 体检器扫描 CI 脚本。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="devops"/>
+        <category label="kubernetes"/>
+        <category label="helm"/>
+        <category label="golang"/>
+        <category label="cicd"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Cisco Expressway CVE-2026-76466：Go 盘点集群口暴露与入侵痕迹]]></title>
         <id>https://friday-go.icu/security/engineering/cisco-expressway-cve-2026-76466-cluster-port-exposure-go-audit-2026</id>
@@ -756,18 +773,6 @@
         <updated>2026-10-10T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[讲解渗透测试的标准流程与方法论，建立系统化的安全测试思路。]]></summary>
         <content type="html"><![CDATA[讲解渗透测试的标准流程与方法论，建立系统化的安全测试思路。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[安全工程师课程 Module 5：应急响应流程]]></title>
-        <id>https://friday-go.icu/courses/security-engineer/module-5</id>
-        <link href="https://friday-go.icu/courses/security-engineer/module-5"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[梳理安全事件应急响应的标准流程与处置要点。]]></summary>
-        <content type="html"><![CDATA[梳理安全事件应急响应的标准流程与处置要点。]]></content>
         <author>
             <name>PFinal南丞</name>
             <uri>https://friday-go.icu</uri>
