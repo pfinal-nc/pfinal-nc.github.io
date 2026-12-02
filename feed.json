@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/dev/backend/golang/tinygo-0-45-reflect-wasm-mcu-benchmark-2026",
+            "content_html": "TinyGo 0.45 补上 StructOf、MapOf、MakeFunc 等反射能力，依赖反射的库终于能在 MCU 与 WASM 上跑。本文用 0.44/0.45 双版本对照、wasmtime 实测与 pprof 采样，量化速度与体积代价，并给出 -print-bounds、wasmprof 的完整用法。",
+            "url": "https://friday-go.icu/dev/backend/golang/tinygo-0-45-reflect-wasm-mcu-benchmark-2026",
+            "title": "TinyGo 0.45 实测：reflect 补齐后 Go 跑 WASM 与 MCU 的代价",
+            "summary": "TinyGo 0.45 补上 StructOf、MapOf、MakeFunc 等反射能力，依赖反射的库终于能在 MCU 与 WASM 上跑。本文用 0.44/0.45 双版本对照、wasmtime 实测与 pprof 采样，量化速度与体积代价，并给出 -print-bounds、wasmprof 的完整用法。",
+            "date_modified": "2026-12-03T07:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "golang",
+                "tinygo",
+                "wasm",
+                "reflect",
+                "performance"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/devops/helm-4-migration-v3-eol-checklist-go-preflight-2026",
             "content_html": "Helm 3 最后功能版本停在 2026-09-09，安全补丁只到 2027-02。用 v4.3.2 真机实测 server-side apply 的粘滞语义、--wait 策略变更、post-renderer 改插件、flag 改名等 6 个破坏点，并给出零依赖 Go 体检器扫描 CI 脚本。",
             "url": "https://friday-go.icu/devops/helm-4-migration-v3-eol-checklist-go-preflight-2026",
@@ -840,19 +859,6 @@
             "url": "https://friday-go.icu/courses/security-engineer/module-3",
             "title": "安全工程师课程 Module 3：随机数、依赖安全与代码审计",
             "summary": "涵盖安全随机数、依赖组件安全与代码审计方法，3 篇提升应用安全审查能力。",
-            "date_modified": "2026-10-10T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": []
-        },
-        {
-            "id": "https://friday-go.icu/courses/security-engineer/module-4",
-            "content_html": "讲解渗透测试的标准流程与方法论，建立系统化的安全测试思路。",
-            "url": "https://friday-go.icu/courses/security-engineer/module-4",
-            "title": "安全工程师课程 Module 4：渗透测试方法论",
-            "summary": "讲解渗透测试的标准流程与方法论，建立系统化的安全测试思路。",
             "date_modified": "2026-10-10T00:00:00.000Z",
             "author": {
                 "name": "PFinal南丞",

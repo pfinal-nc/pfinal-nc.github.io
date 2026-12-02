@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Wed, 02 Dec 2026 01:10:39 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 23:28:51 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,19 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[TinyGo 0.45 实测：reflect 补齐后 Go 跑 WASM 与 MCU 的代价]]></title>
+            <link>https://friday-go.icu/dev/backend/golang/tinygo-0-45-reflect-wasm-mcu-benchmark-2026</link>
+            <guid>https://friday-go.icu/dev/backend/golang/tinygo-0-45-reflect-wasm-mcu-benchmark-2026</guid>
+            <pubDate>Thu, 03 Dec 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[TinyGo 0.45 补上 StructOf、MapOf、MakeFunc 等反射能力，依赖反射的库终于能在 MCU 与 WASM 上跑。本文用 0.44/0.45 双版本对照、wasmtime 实测与 pprof 采样，量化速度与体积代价，并给出 -print-bounds、wasmprof 的完整用法。]]></description>
+            <content:encoded><![CDATA[TinyGo 0.45 补上 StructOf、MapOf、MakeFunc 等反射能力，依赖反射的库终于能在 MCU 与 WASM 上跑。本文用 0.44/0.45 双版本对照、wasmtime 实测与 pprof 采样，量化速度与体积代价，并给出 -print-bounds、wasmprof 的完整用法。]]></content:encoded>
+            <category>golang</category>
+            <category>tinygo</category>
+            <category>wasm</category>
+            <category>reflect</category>
+            <category>performance</category>
+        </item>
         <item>
             <title><![CDATA[Helm 3 进入 EOL 倒计时：Helm 4 迁移清单与 Go 体检器实测]]></title>
             <link>https://friday-go.icu/devops/helm-4-migration-v3-eol-checklist-go-preflight-2026</link>
@@ -569,14 +582,6 @@
             <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[涵盖安全随机数、依赖组件安全与代码审计方法，3 篇提升应用安全审查能力。]]></description>
             <content:encoded><![CDATA[涵盖安全随机数、依赖组件安全与代码审计方法，3 篇提升应用安全审查能力。]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[安全工程师课程 Module 4：渗透测试方法论]]></title>
-            <link>https://friday-go.icu/courses/security-engineer/module-4</link>
-            <guid>https://friday-go.icu/courses/security-engineer/module-4</guid>
-            <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[讲解渗透测试的标准流程与方法论，建立系统化的安全测试思路。]]></description>
-            <content:encoded><![CDATA[讲解渗透测试的标准流程与方法论，建立系统化的安全测试思路。]]></content:encoded>
         </item>
     </channel>
 </rss>

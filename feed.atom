@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-02T01:10:39.623Z</updated>
+    <updated>2026-12-02T23:28:51.077Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,23 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[TinyGo 0.45 实测：reflect 补齐后 Go 跑 WASM 与 MCU 的代价]]></title>
+        <id>https://friday-go.icu/dev/backend/golang/tinygo-0-45-reflect-wasm-mcu-benchmark-2026</id>
+        <link href="https://friday-go.icu/dev/backend/golang/tinygo-0-45-reflect-wasm-mcu-benchmark-2026"/>
+        <updated>2026-12-03T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[TinyGo 0.45 补上 StructOf、MapOf、MakeFunc 等反射能力，依赖反射的库终于能在 MCU 与 WASM 上跑。本文用 0.44/0.45 双版本对照、wasmtime 实测与 pprof 采样，量化速度与体积代价，并给出 -print-bounds、wasmprof 的完整用法。]]></summary>
+        <content type="html"><![CDATA[TinyGo 0.45 补上 StructOf、MapOf、MakeFunc 等反射能力，依赖反射的库终于能在 MCU 与 WASM 上跑。本文用 0.44/0.45 双版本对照、wasmtime 实测与 pprof 采样，量化速度与体积代价，并给出 -print-bounds、wasmprof 的完整用法。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="golang"/>
+        <category label="tinygo"/>
+        <category label="wasm"/>
+        <category label="reflect"/>
+        <category label="performance"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Helm 3 进入 EOL 倒计时：Helm 4 迁移清单与 Go 体检器实测]]></title>
         <id>https://friday-go.icu/devops/helm-4-migration-v3-eol-checklist-go-preflight-2026</id>
@@ -761,18 +778,6 @@
         <updated>2026-10-10T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[涵盖安全随机数、依赖组件安全与代码审计方法，3 篇提升应用安全审查能力。]]></summary>
         <content type="html"><![CDATA[涵盖安全随机数、依赖组件安全与代码审计方法，3 篇提升应用安全审查能力。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[安全工程师课程 Module 4：渗透测试方法论]]></title>
-        <id>https://friday-go.icu/courses/security-engineer/module-4</id>
-        <link href="https://friday-go.icu/courses/security-engineer/module-4"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[讲解渗透测试的标准流程与方法论，建立系统化的安全测试思路。]]></summary>
-        <content type="html"><![CDATA[讲解渗透测试的标准流程与方法论，建立系统化的安全测试思路。]]></content>
         <author>
             <name>PFinal南丞</name>
             <uri>https://friday-go.icu</uri>
