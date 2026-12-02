@@ -219,6 +219,7 @@ tags:
 
 > 按发布时间倒序，包含此前未列入导航的文章。
 
+- [TinyGo 0.45 实测：reflect 补齐后 Go 跑 WASM 与 MCU 的代价](/dev/backend/golang/tinygo-0-45-reflect-wasm-mcu-benchmark-2026) — 2026-12-03
 - [Go 1.27 json/v2 迁移实测：Unmarshal 快 20%，7 个行为变更会打断线上](/dev/backend/golang/go-1-27-encoding-json-v2-migration-benchmark-2026) — 2026-11-29
 - [gopsutil 读错容器内存：cgroup v2 指标校准实战](/dev/backend/golang/gopsutil-cgroup-v2-container-metrics-calibration-2026) — 2026-11-25
 - [Go 1.27 goroutineleak 实测：8 类阻塞场景判定与 gopsutil 看门狗](/dev/backend/golang/go-1-27-goroutineleak-leak-detection-matrix-2026) — 2026-11-21
