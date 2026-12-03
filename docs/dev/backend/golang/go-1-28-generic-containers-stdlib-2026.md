@@ -20,7 +20,7 @@ keywords:
   - binary method problem
   - F-bounded polymorphism
 category: dev/backend/golang
-description: 2026-07-28，Go Collections working group 7 位核心贡献者在 GitHub issue #80590 抛出泛型容器伞形提案，目标 Go 1.28。本文基于 issue 原文与社区解读，逐一拆解 6 个新子提案（hash.Map/hash.Set/set.Set/ordered.Map/heap/v2/mapset）、binary method problem 与 F-bounded polymorphism 抽象接口设计、set.Set 透明表示为 map[T]struct{} 的工程取舍、heap/v2 重命名与索引追踪机制，以及 #80194 insertion-ordered hash map 与 Stack 的 future 计划。所有提案目前均为 Open 状态，尚未接受。
+description: "Go 1.28 泛型容器伞形提案 #80590 并非已发布特性，而是汇总一组相互关联子提案的 umbrella proposal，各子提案仍分别走标准评审流程。本文解读提案背景、Go Collections working group 的职责，梳理六个子提案的方向、binary method problem 等核心争议与工程取舍，帮助 Go 开发者跟踪标准库泛型集合类型的演进路径。"
 recommend: 后端工程
 ---
 # Go 1.28 泛型容器伞形提案 #80590 深度解读：6 个子提案、binary method problem 与工程取舍

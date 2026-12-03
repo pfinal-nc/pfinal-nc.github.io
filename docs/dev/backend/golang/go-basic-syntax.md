@@ -2,7 +2,7 @@
 title: "Go 基础语法速通：从零开始掌握 Go 语言"
 date: 2026-04-21 09:00:00
 author: PFinal南丞
-description: "全面覆盖 Go 语言基础语法，包括变量声明、控制流程、函数、指针等核心概念，附带大量实战示例，帮助你快速上手 Go 语言开发。"
+description: "Go（Golang）是 Google 推出的静态强类型编译型语言，语法简洁、并发能力强、编译速度快，是现代后端开发的主流选择。本文从零讲解 Go 的变量与常量、基础数据类型、类型转换、if-else 与 for 循环等基础语法，并衔接数组、切片、Map、结构体、接口与 WaitGroup、Mutex 等并发主题，为 Gin 框架与 Web、数据库实战打下基础。"
 keywords:
   - Go 基础语法
   - Golang 入门

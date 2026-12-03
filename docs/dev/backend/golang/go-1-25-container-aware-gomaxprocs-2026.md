@@ -1,6 +1,6 @@
 ---
 title: "Go 1.25 实战 2026：容器感知调度 + DWARF5 + JSON v2 完整迁移指南"
-description: "Go 1.25（2025-08 发布）三大新特性实战：GOMAXPROCS 容器感知、DWARF5 调试信息压缩、encoding/json/v2 性能翻倍"
+description: "Go 1.25 带来三项生产级升级：GOMAXPROCS 默认跟随容器 CPU 限制，解决 Kubernetes 中因忽略 cgroup 配额导致的 goroutine 过度调度与 CPU throttling；DWARF5 调试信息压缩约 25–30%；encoding/json/v2 性能较 v1 翻倍。本文结合痛点分析与代码示例，给出从旧版本迁移到 Go 1.25 的实战步骤与注意事项。"
 date: 2026-06-22
 category: dev
 tags: [go, golang, 1.25, json, dwtarf]

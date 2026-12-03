@@ -1,6 +1,6 @@
 ---
 title: "基于 Wails 和 Vue.js 打造跨平台桌面应用"
-description: "详细介绍如何使用 Wails 框架结合 Vue.js 开发跨平台桌面应用，包括项目搭建、组件开发、后端通信等完整流程。"
+description: "Wails 允许用 Go 加 Vue.js 构建轻量、高性能的跨平台桌面应用，Go 处理底层业务逻辑，Vue 负责界面开发。本文从项目初始化与 Wails CLI 模板系统讲起，依次覆盖后端业务方法添加、前端主应用与系统信息、文件管理组件开发，以及开发模式、构建发布与构建配置，帮助开发者用 Go+Vue 组合高效完成桌面端应用。"
 keywords:
   - Wails
   - Vue.js

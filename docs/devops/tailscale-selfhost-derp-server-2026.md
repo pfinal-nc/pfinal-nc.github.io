@@ -1,6 +1,6 @@
 ---
 title: "Tailscale 自建 DERP 中继服务器实战 2026"
-description: "Tailscale 国内自建 DERP 中继服务器完整部署，1 核 1G 云主机 + Docker + 反向代理，延迟从 250ms 降到 20ms"
+description: "Tailscale 默认 DERP 中继服务器位于境外，国内 P2P 打洞成功率有限，访问延迟常在 200–300ms。本文给出在 1 核 1G 云主机上用 Docker 自建国内 DERP 的完整部署方案，将节点 P50 延迟降至约 20ms，并对比 Headscale 自建方案，说明连接策略、收益测算与配置要点，帮助国内用户优化 Tailscale 组网的连接质量。"
 date: 2026-06-23
 category: devops
 tags: [tailscale, derp, wireguard, vpn, 自建]

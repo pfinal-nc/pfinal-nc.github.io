@@ -1,6 +1,6 @@
 ---
 title: "Go 主流安全库实战指南 2026：7 大组件覆盖认证/加密/审计/漏洞防护"
-description: "Go 7 大主流安全库实战对比：jwt-go / casbin / crypto 最佳实践、OWASP 推荐组合、生产级配置示例与企业级集成"
+description: "Go 生态拥有丰富的安全库，覆盖密码学、密码哈希、JWT 认证与输入验证等环节。本文介绍标准库 crypto、bcrypt 密码哈希、golang-jwt/jwt 认证令牌与 go-playground/validator 输入验证等主流组件的定位与最佳实践，并按类别汇总推荐库与用途，帮助 Go 开发者选择合适的安全组件，让应用在认证、加密与审计方面更加可靠。"
 keywords:
   - Go 安全库
   - 密码学

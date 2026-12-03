@@ -1,6 +1,6 @@
 ---
 title: "Gin / Echo / Fiber / Chi 详解：Go 四大 Web 框架入门与代码示例"
-description: "Gin、Echo、Fiber、Chi 四大 Go Web 框架逐个详解：路由、中间件、参数绑定、错误处理与完整代码示例，看完再决定用哪个。"
+description: "2025 年 Go Web 框架生态趋于成熟，Gin、Echo、Fiber、Chi 各有侧重。本文从实战角度对比主流框架的星标规模、性能、功能丰富度与学习曲线，说明各自适用场景：Gin 适合通用 Web 开发，Echo 面向企业级应用，Fiber 主打高性能 API，Chi 强调轻量与组合能力，并辅以代码示例，帮助开发者结合项目需求选择合适框架。"
 keywords:
   - Go Web 框架
   - Gin

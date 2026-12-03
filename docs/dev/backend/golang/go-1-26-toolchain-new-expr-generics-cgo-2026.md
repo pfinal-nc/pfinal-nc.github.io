@@ -14,7 +14,7 @@ keywords:
   - Green Tea GC
   - Go 1.26 工具链
 category: dev/backend/golang
-description: "Go 1.26 正式版深度实战：new(expr) 语法糖消除强制转型、自引用泛型约束解锁递归数据结构、cgo 基线开销降 30%、Green Tea GC 默认启用，含生产可运行代码与性能基准。"
+description: "Go 1.26 延续半年一更的节奏，聚焦日常编码体验、运行时性能与工具链完善：表达式操作数语法糖、自引用泛型约束、Green Tea GC 默认开启、cgo 基线开销下降约 30%。本文从语言层、类型系统、运行时与工具链五个层面拆解关键变化，配合生产可用的代码示例与升级方式，帮助开发者量化各项改进在真实业务中的收益。"
 recommend: 后端工程
 ---
 # Go 1.26 工具链深度实战：new(expr) 语法糖 + 自引用泛型约束 + cgo 性能跃升

@@ -14,7 +14,7 @@ keywords:
   - 连接池
   - 消息广播
 category: dev/backend/golang
-description: "深入 Go WebSocket 高并发实时通信架构设计：Hub-Client 模式、连接池管理、消息广播优化、背压控制与生产级监控，支持万级并发连接。"
+description: "即时聊天、实时行情、协作编辑与在线游戏都依赖 WebSocket 构建低延迟双向通道，Go 的 goroutine 轻量并发模型与高效网络库天然适合实现这类服务。本文从 WebSocket 协议原理出发，对比 HTTP 长轮询的差异，逐步讲解架构设计、内存控制、背压处理与优雅关闭，最终构建支持万级并发连接的生产级 WebSocket 服务。"
 recommend: 后端工程
 ---
 # Go WebSocket 高并发实时通信实战：从原理到万级连接的生产架构

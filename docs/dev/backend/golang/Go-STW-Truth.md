@@ -1,6 +1,6 @@
 ---
 title: "Stop-The-World 其实没停下：Go GC 的微暂停真相"
-description: "深入剖析 Go 垃圾回收器的 STW（Stop-The-World）机制，揭示微暂停的真相，以及如何优化 GC 暂停时间。"
+description: "Go 1.8 之后 GC 暂停时间已降到亚毫秒级别，但 Stop-The-World 是否真的消失仍值得追问。本文梳理 STW 的基本概念与 Go GC 的版本演进，从早期串行标记的数百毫秒，到并发标记、并发清除再到软内存限制的停顿优化，结合三色标记法分析微暂停的真实成因，帮助开发者理解 Go 垃圾回收在并发场景下的暂停表现。"
 keywords:
   - Go STW
   - Stop-The-World

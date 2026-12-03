@@ -14,7 +14,7 @@ keywords:
   - Go 数据处理
   - 函数式迭代
 category: dev/backend/golang
-description: "Go 1.24 正式稳定 range over func 与 iter 包，本文通过 7 种生产级迭代器模式，展示如何构建零分配、可组合的数据管道，彻底终结手写 for 循环的历史。"
+description: "Go 1.24 将 iter 与 range over func 迭代器协议正式稳定，是 Go 十年来重要的语法演进：零分配、可组合，并与 range 关键字深度集成，重新定义数据处理范式。本文讲解 iter 包核心类型与停止迭代机制，给出切片迭代、数据库结果集、Filter+Map 管道、文件行读取与分页 API 等 7 种生产级模式，并说明迭代器在大数据量下的恒定内存优势。"
 recommend: 后端工程
 ---
 # Go 1.24 range over func 迭代器：7 种生产级模式完全指南

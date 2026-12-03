@@ -2,7 +2,7 @@
 title: "Loki 日志系统实战 2026：Grafana 可观测性栈部署与 LogQL 查询完全指南"
 date: 2026-04-22 00:00:00
 author: PFinal南丞
-description: "Loki 日志系统实战 2026 完全指南：从 Promtail 日志采集到 Grafana 可视化看板，掌握 LogQL 查询语法、标签索引优化、生产级部署最佳实践，构建轻量级可观测性日志平台。"
+description: "Loki 是 Grafana Labs 开发的水平可扩展日志聚合系统，与 ELK 相比只索引标签、存储成本约为其十分之一，资源占用更低并原生集成 Grafana。本文对比 Loki 与 ELK 的索引方式、查询语言与适用场景，讲解其架构，给出 Docker Compose 快速部署、Loki 与 Promtail 配置以及 LogQL 查询实战，帮助团队搭建轻量、低成本的日志体系。"
 keywords:
   - Loki
   - Grafana

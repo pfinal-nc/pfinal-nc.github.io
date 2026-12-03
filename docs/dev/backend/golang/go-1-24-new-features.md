@@ -2,7 +2,7 @@
 title: "Go 1.24 新特性深度解析：weak 包、iter 改进与性能提升实战"
 date: 2026-04-21 09:30:00
 author: PFinal南丞
-description: "Go 1.24 带来了 weak 包、iter 包改进、map 优化等新特性。本文深入解析这些特性，并提供实际应用场景和性能对比。"
+description: "Go 1.24 于 2025 年 2 月发布，带来 weak 包弱引用、iter 包改进、map 与 swiss table 优化等核心更新。本文深入解析 weak 包在内存管理与缓存实现中的用法，讲解迭代器改进带来的性能提升，并梳理 map 内部优化与其他重要更新，配合实际案例说明如何在项目中应用这些特性，给出升级建议与兼容性注意事项。"
 keywords:
   - Go 1.24
   - weak 包

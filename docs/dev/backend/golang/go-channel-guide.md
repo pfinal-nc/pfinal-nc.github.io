@@ -1,6 +1,6 @@
 ---
 title: "Go Channel 通道详解 2026：从基础到高级的 15 个并发模式实战"
-description: "Go Channel 通道完全指南 2026：涵盖无缓冲/有缓冲/Select/超时控制等 15 种并发模式，附带可运行代码示例和性能对比，从入门到 goroutine 泄漏排查全覆盖。"
+description: "Channel 是 Go 最核心的并发通信机制，依托 CSP 模型实现 Goroutine 间的通信与同步，遵循通过通信共享内存而非共享内存通信的理念。本文讲解 Channel 的类型安全、同步、先进先出与阻塞特性，从基础创建、收发到缓冲、关闭与常见误用，结合 15 个并发模式实战，帮助你写出清晰、健壮的 Go 并发程序。"
 keywords:
   - Go Channel
   - Go 通道

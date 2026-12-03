@@ -2,7 +2,7 @@
 title: "AI 渗透测试 2026：Multi-Agent 自动化攻防框架 + DSPy 编程 + XSS 自动挖掘实战"
 date: 2026-06-05
 tags: [安全, 渗透测试, ai, ctf, multi-agent]
-description: "2026 AI 驱动渗透测试新范式：Multi-Agent 架构设计、DSPy 编程框架应用、XSS 自动化漏洞挖掘实战，CTF AI 辅助解题工程化落地全流程。"
+description: "2026 年 AI 辅助渗透已从辅助写脚本升级为全自动漏洞挖掘与利用。本文从工程实现角度解析 Multi-Agent 自动化攻防框架的核心架构与落地方法，对比传统渗透测试在复杂 Web 应用上的耗时瓶颈，介绍 DSPy 编程思路与 XSS 自动挖掘实战。内容仅适用于 CTF、授权测试与企业安全自检等合法场景，帮助安全团队理解 AI 攻防的能力边界。"
 recommend: 安全工程
 keywords:
   - offensive

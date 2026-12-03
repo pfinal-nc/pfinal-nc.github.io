@@ -16,7 +16,7 @@ keywords:
   - mcp-scan
   - prompt injection
 category: 安全渗透
-description: '深度解析2026年MCP生态安全危机：60天内爆出30+ CVE，涵盖工具投毒、提示注入、供应链攻击等五大攻击模式，附完整Go实战防护方案。'
+description: "2026 年 6 月 MCP 已成为 AI Agent 事实标准协议，GitHub 上相关实现超过 2600 个，但攻击面在防御工具成熟前就已扩张：大量服务器缺少身份验证与输入校验。本文梳理五类攻击模式，拆解最严重的 CVE 漏洞与系统性缺陷根源，并给出 Go 语言的实战防护方案，帮助使用 MCP 构建 Agent 服务的团队识别风险并加固部署。"
 recommend: 安全工程
 ---
 # MCP 安全危机 2026：30 个 CVE、系统性缺陷与实战防护

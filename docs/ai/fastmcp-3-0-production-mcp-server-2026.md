@@ -15,7 +15,7 @@ keywords:
   - Model Context Protocol
   - 工具开发
 category: ai
-description: 从零开始掌握 FastMCP 3.0，使用 Python 构建生产级 MCP Server。涵盖 Streamable HTTP、组件版本控制、细粒度授权、资源管理、性能优化和生产部署完整指南。
+description: "Model Context Protocol 已成为 AI Agent 生态的事实标准，FastMCP 3.0 引入 Streamable HTTP 传输、组件版本控制与细粒度授权等生产级特性，构建的 Server 可在 OpenAI、Google、Microsoft 等多平台运行。本文从零演示如何用 FastMCP 3.0 搭建生产级 MCP Server，涵盖架构设计、核心代码、授权机制、测试部署全流程，帮助开发者落地可跨平台复用的工具服务。"
 recommend: AI工程
 ---
 # FastMCP 3.0 实战：用 Python 构建生产级 MCP Server

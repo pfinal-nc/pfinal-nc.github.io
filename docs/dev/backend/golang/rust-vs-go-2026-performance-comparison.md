@@ -16,7 +16,7 @@ keywords:
   - benchmark
   - 系统编程
 category: dev
-description: 全面对比 Rust 和 Go 在 2026 年的性能基准、内存效率、并发模型、开发者体验和生态系统，附带真实基准测试数据、Discord/Cloudflare 案例和清晰选型决策指南。
+description: "2026 年后端选型中 Rust 与 Go 各有生态：Rust 作为系统级语言被微软、Google、Amazon 采用，Go 则是云原生生态的基石。本文基于最新基准数据与 Discord、Cloudflare 等真实案例，对比两者的性能差距、适用场景与学习招聘成本，并用可运行代码横向验证，给出不偏袒的选型结论，帮助团队在性能、开发效率与维护成本之间做决策。"
 recommend: 后端工程
 ---
 # Rust vs Go 2026：性能基准、内存安全与后端选型实战

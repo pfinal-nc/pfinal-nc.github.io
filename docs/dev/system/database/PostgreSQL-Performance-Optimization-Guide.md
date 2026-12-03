@@ -13,8 +13,7 @@ tags:
   - 数据库调优
   - sql优化
   - postgresql配置
-description: >-
-  深入探讨PostgreSQL性能优化的各个方面，包括配置优化、SQL调优、索引策略、查询计划分析等，通过实战案例展示如何将PostgreSQL性能提升5-10倍。
+description: "PostgreSQL 性能优化是一项系统工程，涉及硬件选择、操作系统、数据库配置、Schema 设计、索引策略与 SQL 编写等多个环节。本文围绕提升查询响应、增加吞吐量、降低 CPU/内存/IO 占用与提升稳定性等目标，讲解硬件与 OS 优化思路，并贯穿配置调优与 SQL 优化方法，帮助开发者系统性挖掘 PostgreSQL 的性能潜力。"
 keywords:
   - PostgreSQL性能优化
   - PostgreSQL配置调优

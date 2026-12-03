@@ -1,6 +1,6 @@
 ---
 title: "Svelte 5 Runes 迁移实战 2026：大型代码库渐进式升级 7 步法"
-description: "Svelte 5 Runes API 完整迁移指南：$state / $derived / $effect 替代旧响应式系统，$bindable、$props 实战，混合新旧组件"
+description: "Svelte 5 引入 Runes 响应式系统，由编译时显式控制 reactivity，并完全兼容 Svelte 4 语法，可逐文件渐进式迁移。本文对比旧响应式系统在跨函数边界、嵌套对象追踪上的局限，讲解 $state、$derived、$effect、$props 等 Runes 的定位与用法，并给出大型代码库 7 步迁移法，帮助前端团队平滑升级到 Svelte 5。"
 date: 2026-06-23
 category: dev
 tags: [svelte, runes, 前端, 迁移]

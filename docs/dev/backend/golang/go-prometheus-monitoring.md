@@ -2,7 +2,7 @@
 title: "Go + Prometheus 监控实战 2026：Counter/Gauge/Histogram 完整接入与 Grafana 可视化"
 date: 2026-04-22 00:00:00
 author: PFinal南丞
-description: "2026 年 Go 服务接入 Prometheus 完整指南：4 种指标类型、自定义 Exporter、HTTP 埋点、Grafana 看板配置与生产告警最佳实践。"
+description: "Prometheus 是广泛用于云原生应用的开源监控告警工具包。本文讲解 Prometheus 中指标、目标、导出器与告警等基础概念，对比 Counter、Gauge、Histogram 等指标类型的语义与适用场景，并演示如何在 Go 应用中接入 Prometheus 暴露指标、配置抓取规则以及对接 Grafana 完成可视化，帮助开发者为后端服务建立完整的监控体系。"
 keywords:
   - golang
   - Prometheus
