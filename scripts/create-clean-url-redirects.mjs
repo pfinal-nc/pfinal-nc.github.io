@@ -282,6 +282,23 @@ const redirectPages = [
 
   // 12.5 目录级残留（1 条）
   { from: 'zh/database', to: '/dev/system/database' },
+
+  // 13. 2026-12-03 对照 GSC「备用网页」147 条清单实测补漏
+  //     清单里 114 条 ?tag= 参数页已由 robots 拦截、20 条 /index 变体 canonical 已归并目录，
+  //     无需改动；本节只补仍返回 404 的旧路径（git 全历史确认同源迁移，非虚构主题）。
+  // 13.1 wails 中文旧 slug → 现存英文 slug（两篇）
+  { from: 'dev/backend/golang/提升Wails应用性能：探索Go-Cache的高效内存缓存方案', to: '/dev/backend/golang/Wails-Go-Cache-Performance' },
+  { from: 'dev/backend/golang/基于wails和Tailwindcss的应用开发', to: '/dev/backend/golang/Wails-Tailwind-Development' },
+  // 13.2 wails-tutorial-series 旧目录（/zh/ 前缀、/dev/backend/ 前缀变体）
+  { from: 'zh/wails-tutorial-series/02-first-app', to: '/dev/backend/golang/wails/02-first-app' },
+  { from: 'zh/wails-tutorial-series/02-first-app/index', to: '/dev/backend/golang/wails/02-first-app' },
+  { from: 'zh/wails-tutorial-series', to: '/dev/backend/golang/wails/' },
+  { from: 'dev/backend/wails-tutorial-series', to: '/dev/backend/golang/wails/' },
+  // 13.3 MCP Server VSCode 旧英文 slug → 现存中文文章（空格编码为 %20）
+  { from: 'golang/Quick-Start-to-MCP-Server-Development-in-VSCode', to: '/dev/backend/golang/VS%20Code%20中%20MCP%20服务器的开发者快速入门' },
+  // 13.4 旧单层目录 / 语言根目录残留
+  { from: 'python', to: '/dev/backend/python' },
+  { from: 'zh', to: '/' },
 ]
 
 function createRedirect(fromPath, toPath) {
