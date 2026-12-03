@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-03T02:12:29.483Z</updated>
+    <updated>2026-12-03T06:43:22.567Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -615,8 +615,8 @@
         <id>https://friday-go.icu/security/offensive/atlassian-cve-2026-21589-file-read-2026</id>
         <link href="https://friday-go.icu/security/offensive/atlassian-cve-2026-21589-file-read-2026"/>
         <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[解析 Atlassian 全线 Data Center 产品任意文件读取漏洞 CVE-2026-21589：利用条件、受限前提下的真实风险、PoC 公开后的在野利用时间线、修复版本对照表与自查脚本。]]></summary>
-        <content type="html"><![CDATA[解析 Atlassian 全线 Data Center 产品任意文件读取漏洞 CVE-2026-21589：利用条件、受限前提下的真实风险、PoC 公开后的在野利用时间线、修复版本对照表与自查脚本。]]></content>
+        <summary type="html"><![CDATA[Atlassian CVE-2026-21589（CVSS 9.3）影响 Bitbucket、Confluence、Jira 等全线 Data Center 产品：未认证攻击者可读取应用 web 根目录下任意文件。漏洞披露后数小时内蜜罐即观测到真实攻击流量。本文拆解漏洞成因、受影响产品范围与 PoC 利用路径，并梳理 PoC 公开后 24 小时内的在野利用情况与应急修复要点。]]></summary>
+        <content type="html"><![CDATA[Atlassian CVE-2026-21589（CVSS 9.3）影响 Bitbucket、Confluence、Jira 等全线 Data Center 产品：未认证攻击者可读取应用 web 根目录下任意文件。漏洞披露后数小时内蜜罐即观测到真实攻击流量。本文拆解漏洞成因、受影响产品范围与 PoC 利用路径，并梳理 PoC 公开后 24 小时内的在野利用情况与应急修复要点。]]></content>
         <author>
             <name>PFinal南丞</name>
             <uri>https://friday-go.icu</uri>
@@ -643,8 +643,8 @@
         <id>https://friday-go.icu/security/offensive/nextjs-cve-2026-94545-og-image-rce-2026</id>
         <link href="https://friday-go.icu/security/offensive/nextjs-cve-2026-94545-og-image-rce-2026"/>
         <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[深度解析 Next.js OG 图片生成接口 RCE 漏洞 CVE-2026-94545：上游转义缺失 + 下游解析器内存缺陷拼接的满分攻击链、复现思路、审计脚本与修复方案。]]></summary>
-        <content type="html"><![CDATA[深度解析 Next.js OG 图片生成接口 RCE 漏洞 CVE-2026-94545：上游转义缺失 + 下游解析器内存缺陷拼接的满分攻击链、复现思路、审计脚本与修复方案。]]></content>
+        <summary type="html"><![CDATA[Next.js CVE-2026-94545（CVSS 9.5 Critical）存在于 OG 社交分享图生成接口，未认证攻击者可触发远程代码执行。单个组成漏洞仅为中等严重度，组合后却形成从外部 HTTP 请求直达内存破坏的完整攻击链。本文剖析漏洞成因、影响版本与运行条件，拆解 ROP 链构造过程与利用步骤，并给出升级修复与防护建议。]]></summary>
+        <content type="html"><![CDATA[Next.js CVE-2026-94545（CVSS 9.5 Critical）存在于 OG 社交分享图生成接口，未认证攻击者可触发远程代码执行。单个组成漏洞仅为中等严重度，组合后却形成从外部 HTTP 请求直达内存破坏的完整攻击链。本文剖析漏洞成因、影响版本与运行条件，拆解 ROP 链构造过程与利用步骤，并给出升级修复与防护建议。]]></content>
         <author>
             <name>PFinal南丞</name>
             <uri>https://friday-go.icu</uri>
