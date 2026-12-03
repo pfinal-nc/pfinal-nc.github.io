@@ -293,7 +293,9 @@ const redirectPages = [
   { from: 'zh/wails-tutorial-series/02-first-app', to: '/dev/backend/golang/wails/02-first-app' },
   { from: 'zh/wails-tutorial-series/02-first-app/index', to: '/dev/backend/golang/wails/02-first-app' },
   { from: 'zh/wails-tutorial-series', to: '/dev/backend/golang/wails/' },
+  { from: 'zh/wails-tutorial-series/index', to: '/dev/backend/golang/wails/' },
   { from: 'dev/backend/wails-tutorial-series', to: '/dev/backend/golang/wails/' },
+  { from: 'dev/backend/wails-tutorial-series/index', to: '/dev/backend/golang/wails/' },
   // 13.3 MCP Server VSCode 旧英文 slug → 现存中文文章（空格编码为 %20）
   { from: 'golang/Quick-Start-to-MCP-Server-Development-in-VSCode', to: '/dev/backend/golang/VS%20Code%20中%20MCP%20服务器的开发者快速入门' },
   // 13.4 旧单层目录 / 语言根目录残留
