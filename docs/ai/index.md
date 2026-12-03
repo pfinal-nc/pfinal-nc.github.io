@@ -106,6 +106,7 @@ keywords:
 | 6 | 🛠️ 工具横评 | [2026 AI 编程工具横评：Agent 时代的新工作流](/ai/ai-coding-tools-2026-comparison) | 2026 |
 | 7 | 🔄 Agentic RAG | [Agentic RAG 架构 2026：从 Naive RAG 到自我纠错检索循环的自适应演进](/ai/agentic-rag-architecture-2026) | 2026-07-01 |
 | 8 | 🗄️ 向量库选型 | [Vector Database 选型 2026：Qdrant vs Milvus vs Weaviate vs pgvector 实测对比](/ai/vector-database-selection-2026) | 2025-12-25 |
+| 9 | 🧭 模型路由 | [vLLM Semantic Router v0.5 实测：schema 迁移与决策统一](/ai/vllm-semantic-router-0-5-schema-migration-2026) | 2026-12-04 |
 
 ---
 ## 🔌 模型接入实战
@@ -134,10 +135,10 @@ keywords:
 ## 📊 系列文章统计
 
 - **AI Agent 全栈**：64 篇（2026 年新增 62 篇，最新为 11-30 的 Claude Ship approvals.yml 审批门（Go 离线复刻实测）、11-26 的 agent 轨迹编译与工作流回放（Go 实测）、11-22 的 agent 工具规模化（deferred tool search + BM25 实测）、11-18 的 coding agent 凭证隔离与命令代理、11-17 的 Go 向量检索（归 Golang 目录）；含 AG-UI 前端集成、OpenCode 架构、Agent Skills、MCP 路线图、OpenClaw 实战、Harness Engineering、Codex CLI、MCP Spec RC、Safari MCP、AI 漏洞挖掘范式、GitHub Spec Kit、LangGraph 1.0、GPT-5.6 出口管制、Grok 4.5 编码 Agent、ACL 推理漂移评测、Context Engineering、X MCP Server、Claude Sonnet 5、Bun Rust 重写、Kimi K3、AI Agent 记忆投毒、MCP Apps/Tasks 扩展、Codex 0.145、Karpathy Opus 5、Copilot MCP 治理、MCP 记忆生态）
-- **RAG / LLM 应用**：8 篇
+- **RAG / LLM 应用**：9 篇
 - **模型接入实战**：3 篇（Claude Sonnet 4.6 + Gemini 3.5 Flash + Gemini Decisions API）
 - **LLM 评测与协议演进**：4 篇（RULER/MRCR 长上下文 + HSCodeComp 推理漂移 + Go Agent Eval 框架 + OWASP LLM 安全红队）
-- **累计 79 篇**，更新频率：每周 2-3 篇热点文章同步（最近一次更新：2026-11-30）
+- **累计 80 篇**，更新频率：每周 2-3 篇热点文章同步（最近一次更新：2026-12-04）
 
 ---
 
