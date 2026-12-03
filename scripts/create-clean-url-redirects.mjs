@@ -301,6 +301,63 @@ const redirectPages = [
   // 13.4 旧单层目录 / 语言根目录残留
   { from: 'python', to: '/dev/backend/python' },
   { from: 'zh', to: '/' },
+
+  // 14. 2026-12-03 对照 GSC「已抓取-尚未编入索引」517 条清单实测补漏
+  //     清单内 86 条 ?tag= 参数页已由 robots 拦截；309 条本地真实文章中 251 篇厚文待 Google 重抓、
+  //     30 篇薄内容已 noindex（快照未刷新）。本节只补仍返回 404、且本地确认存在同源新文的旧路径。
+  //     每条均已 curl 复核：旧路径 404、目标新文 200；无同源新文的旧 slug（测试文、截断片段、
+  //     K8s Operator / go-react-chat 等历史外链）保持 404，不做软跳转。
+  // 14.1 wails 系列：旧中文/英文 slug → 现存 wails 新树（同一篇）
+  { from: 'dev/backend/golang/wails/基于wails和Tailwindcss的应用开发', to: '/dev/backend/golang/Wails-Tailwind-Development' },
+  { from: 'dev/backend/golang/wails/基于wails和Tailwindcss的应用开发/index', to: '/dev/backend/golang/Wails-Tailwind-Development' },
+  { from: 'dev/backend/golang/使用-Go-systray-构建智能系统托盘应用-Wails-v2-集成实战', to: '/dev/backend/golang/wails/使用-Go-systray-构建智能系统托盘应用-Wails-v2-集成实战' },
+  { from: 'dev/backend/golang/使用-Go-systray-构建智能系统托盘应用-Wails-v2-集成实战/index', to: '/dev/backend/golang/wails/使用-Go-systray-构建智能系统托盘应用-Wails-v2-集成实战' },
+  { from: 'dev/backend/golang/基于Wails和Vue.js打造跨平台桌面应用', to: '/dev/backend/golang/Wails-Vue-Desktop-App' },
+  { from: 'dev/backend/golang/基于Wails和Vue.js打造跨平台桌面应用/index', to: '/dev/backend/golang/Wails-Vue-Desktop-App' },
+  { from: 'dev/backend/golang/基于Wails的Mac桌面应用开发', to: '/dev/backend/golang/wails/基于Wails的Mac桌面应用开发' },
+  { from: 'dev/backend/golang/基于Wails的Mac桌面应用开发/index', to: '/dev/backend/golang/wails/基于Wails的Mac桌面应用开发' },
+  { from: 'thinking/method/Fyne与Wails深度对比-选择最适合你的Go桌面应用框架', to: '/dev/backend/golang/wails/Fyne与Wails深度对比-选择最适合你的Go桌面应用框架' },
+  { from: 'thinking/method/Fyne与Wails深度对比-选择最适合你的Go桌面应用框架/index', to: '/dev/backend/golang/wails/Fyne与Wails深度对比-选择最适合你的Go桌面应用框架' },
+  // 14.2 wails-tutorial-series 旧目录的 02/03/04 章节 → wails 新树对应章节
+  { from: 'dev/backend/wails-tutorial-series/02-first-app', to: '/dev/backend/golang/wails/02-first-app' },
+  { from: 'dev/backend/wails-tutorial-series/02-first-app/index', to: '/dev/backend/golang/wails/02-first-app' },
+  { from: 'dev/backend/wails-tutorial-series/03-core-concepts', to: '/dev/backend/golang/wails/03-core-concepts' },
+  { from: 'dev/backend/wails-tutorial-series/03-core-concepts/index', to: '/dev/backend/golang/wails/03-core-concepts' },
+  { from: 'dev/backend/wails-tutorial-series/04-frontend-development', to: '/dev/backend/golang/wails/04-frontend-development' },
+  { from: 'dev/backend/wails-tutorial-series/04-frontend-development/index', to: '/dev/backend/golang/wails/04-frontend-development' },
+  // 14.3 PHP 旧 slug → 新树 PHP 目录（同一篇）
+  { from: 'php/PHP-8.5-NoDiscard-Attribute-Guide', to: '/dev/backend/php/PHP-8.5-NoDiscard-属性详解' },
+  { from: 'php/PHP-8.5-NoDiscard-Attribute-Guide/index', to: '/dev/backend/php/PHP-8.5-NoDiscard-属性详解' },
+  { from: 'dev/backend/php/Coze', to: '/dev/backend/php/Coze%20扩展包%20PHP%20版本' },
+  { from: 'dev/backend/php/Coze/index', to: '/dev/backend/php/Coze%20扩展包%20PHP%20版本' },
+  // 14.4 Python 旧 slug → 新树 Python / data/automation（同一篇）
+  { from: 'dev/backend/python/FastAPI现代化Web开发', to: '/dev/backend/python/FastAPI现代化Web开发%20-%20异步开发、自动API文档生成' },
+  { from: 'dev/backend/python/FastAPI现代化Web开发/index', to: '/dev/backend/python/FastAPI现代化Web开发%20-%20异步开发、自动API文档生成' },
+  { from: 'dev/backend/python/Flask轻量级应用构建', to: '/dev/backend/python/Flask轻量级应用构建%20-%20扩展开发、蓝图设计' },
+  { from: 'dev/backend/python/Flask轻量级应用构建/index', to: '/dev/backend/python/Flask轻量级应用构建%20-%20扩展开发、蓝图设计' },
+  { from: 'python/Python-Faker-Common-Functions', to: '/dev/backend/python/Python-Faker库常用函数' },
+  { from: 'python/Python-Faker-Common-Functions/index', to: '/dev/backend/python/Python-Faker库常用函数' },
+  { from: 'python/Python-Coroutines', to: '/data/automation/Python协程' },
+  { from: 'python/Python-Coroutines/index', to: '/data/automation/Python协程' },
+  { from: 'python/Python协程', to: '/data/automation/Python协程' },
+  { from: 'python/Python协程/index', to: '/data/automation/Python协程' },
+  { from: 'python/Common-Encryption-Decryption-Algorithm-Feature-Collection', to: '/data/automation/爬虫常见的加密解密算法特征收集' },
+  { from: 'python/Common-Encryption-Decryption-Algorithm-Feature-Collection/index', to: '/data/automation/爬虫常见的加密解密算法特征收集' },
+  { from: 'python/Common-Encryption-Decryption-Algorithms-for-Crawlers', to: '/data/automation/爬虫常见的加密解密算法特征收集' },
+  { from: 'python/Common-Encryption-Decryption-Algorithms-for-Crawlers/index', to: '/data/automation/爬虫常见的加密解密算法特征收集' },
+  // 14.5 Go 安全库旧英文 slug → security/engineering（同一篇）
+  { from: 'golang/Guide-to-Mainstream-Go-Security-Libraries', to: '/security/engineering/Go-Security-Libraries' },
+  { from: 'golang/Guide-to-Mainstream-Go-Security-Libraries/index', to: '/security/engineering/Go-Security-Libraries' },
+  // 14.6 旧 /zh/golang/、/zh/工具/ 中文 slug → 新树同名文章（同一篇）
+  { from: 'zh/golang/golang提升效率的小工具', to: '/dev/backend/golang/golang提升效率的小工具' },
+  { from: 'zh/golang/golang提升效率的小工具/index', to: '/dev/backend/golang/golang提升效率的小工具' },
+  { from: 'zh/golang/加快开发速度的十大必备Go库', to: '/dev/backend/golang/加快开发速度的十大必备Go库' },
+  { from: 'zh/golang/加快开发速度的十大必备Go库/index', to: '/dev/backend/golang/加快开发速度的十大必备Go库' },
+  { from: 'zh/工具/PHPStorm快捷键', to: '/Tools/PHPStorm快捷键' },
+  { from: 'zh/工具/PHPStorm快捷键/index', to: '/Tools/PHPStorm快捷键' },
+  // 14.7 旧 /zh/python/ 目录前缀变体 → Python 新树
+  { from: 'zh/python', to: '/dev/backend/python' },
+  { from: 'zh/python/index', to: '/dev/backend/python' },
 ]
 
 function createRedirect(fromPath, toPath) {
