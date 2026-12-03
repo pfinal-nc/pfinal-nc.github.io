@@ -2,7 +2,7 @@
 title: "GitHub Actions CI/CD 实战指南 2026：工作流 + 矩阵构建 + 缓存优化 + 多环境部署"
 date: 2026-04-22 00:00:00
 author: PFinal南丞
-description: "2026 版 GitHub Actions 实战：从工作流触发、矩阵构建到缓存优化与多环境部署的完整 CI/CD 指南。"
+description: "GitHub Actions 是 GitHub 提供的 CI/CD 平台，可在仓库中直接创建自动化构建、测试与部署工作流。本文讲解 Workflow、Event 等核心概念，说明工作流 YAML 的组织方式与代码推送、Pull Request、Release、定时触发等事件类型，并演示从配置工作流到矩阵构建、缓存优化与多环境部署的完整实战，帮助开发者落地软件交付自动化。"
 keywords:
   - GitHub Actions
   - CI/CD

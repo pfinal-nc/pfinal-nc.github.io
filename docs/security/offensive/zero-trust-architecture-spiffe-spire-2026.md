@@ -1,6 +1,6 @@
 ---
 title: "零信任架构实战 2026：从 BeyondCorp 到 SPIFFE/SPIRE 的 Go 实现"
-description: "零信任核心三要素：身份、设备、上下文。BeyondCorp + SPIFFE/SPIRE Go SDK 实战，到生产级零信任网络完整方案"
+description: "零信任的核心原则是 never trust, always verify，每次访问都验证身份、设备网络与权限策略。SPIFFE/SPIRE 已成为云原生身份标准，本文从 SPIFFE Workload ID 格式、SVID 签发与 SPIRE Agent 工作机制讲起，串联 mTLS 通信与 OPA 策略决策，用 Go 实现一套完整的零信任网络，帮助开发者理解并落地微服务环境下的服务身份与访问控制。"
 date: 2026-06-22
 category: security
 tags: [零信任, zero-trust, beyondcorp, spiffe, spire]

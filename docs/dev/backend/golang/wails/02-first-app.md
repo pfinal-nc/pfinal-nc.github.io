@@ -2,7 +2,7 @@
 title: Wails 教程系列 - 创建你的第一个应用
 date: 2025-08-22 00:00:00
 author: PFinalClub
-description: 深入理解 Wails 项目创建流程、架构原理和最佳实践，为资深开发者提供全面的技术指导。
+description: "本篇承接 Wails 开发环境搭建，深入讲解如何创建与配置 Wails 应用并理解其底层架构。文章解析 Wails CLI 的命令模板系统，说明项目名称、模板类型、IDE 配置等核心参数的作用与完整参数列表，并演示从初始化模板到组织前后端代码结构的过程，帮助 Go 开发者上手第一个 Wails 桌面应用。"
 recommend: 后端工程
 keywords:
   - Wails项目创建

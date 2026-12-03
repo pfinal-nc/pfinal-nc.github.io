@@ -1,6 +1,6 @@
 ---
 title: "OpenTelemetry Go SDK 1.32 实战 2026"
-description: "OTel Go 1.32 重大更新详解：eBPF 自动注入、metric SDK 默认 2000 cardinality 限制、Datadog 联合发布的 AI 工具链实战"
+description: "OpenTelemetry Go SDK 在 2026 Q2 连续发布 1.31/1.32，其中 metric cardinality 默认限制 2000 属于破坏性变更，需关注 http.route、db.statement 等维度爆炸问题；新版同时纳入 semconv v1.30 GA 与 GenAI 语义约定。本文结合阿里云与 Datadog 联合发布的 eBPF 自动注入方案，讲解如何让 Go 服务零代码接入分布式追踪，并梳理版本迁移注意事项。"
 date: 2026-06-20
 category: devops
 tags: [opentelemetry, observability, go, ebpf, 监控]

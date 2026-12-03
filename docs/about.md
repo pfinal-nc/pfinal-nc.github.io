@@ -2,7 +2,7 @@
 title: "关于PFinalClub - 后端 + DevOps + AI 工程实践技术博客"
 date: 2025-03-13 15:46:00
 author: PFinal南丞
-description: 了解PFinalClub，一个以后端 + DevOps + AI 工程实践为核心的小众高质量博客。发现我们的使命、专业技能和分享知识的承诺。
+description: "PFinalClub 是以后端、DevOps 与 AI 工程实践为核心的小众高质量技术博客，所有文章均为原创，来自作者的实际项目经验与深入研究，拒绝搬运洗稿。站点聚焦 Go、PHP、Python 后端能力，容器化、CI/CD 与可观测性等交付能力，以及 RAG、Function Calling 等 AI 工程化落地实践，分享真实有用、可直接复用到项目中的技术内容。"
 keywords:
   - 关于
   - PFinalClub

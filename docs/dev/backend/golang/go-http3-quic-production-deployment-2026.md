@@ -1,6 +1,6 @@
 ---
 title: "Go HTTP/3 + QUIC 生产部署实战 2026"
-description: "Go 1.24+ http3 标准库 + quic-go 双方案对比：CDN 接入、UDP 防火墙、Alt-Svc 协商、0-RTT、移动弱网优化"
+description: "Go 1.24+ 将 net/http 的 HTTP/3 实现标记为生产可用，quic-go 库同步支持 RFC 9000 完整特性。本文从 HTTP/3 与基于 UDP 的 QUIC 协议核心收益切入，讲解流级别丢包恢复、0-RTT 握手与连接迁移能力，并覆盖库选型、CDN 接入、防火墙配置、0-RTT 优化与移动弱网等生产部署环节，给出完整落地指南。"
 date: 2026-06-21
 category: devops
 tags: [http3, quic, go, 网络, 性能]

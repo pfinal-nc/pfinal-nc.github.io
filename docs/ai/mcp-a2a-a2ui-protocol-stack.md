@@ -14,7 +14,7 @@ keywords:
   - Agent-to-Agent
 category:
   - AI
-description: "深入解析 2026 年多 Agent 系统的三大核心协议：MCP（工具集成）、A2A（Agent 间通信）、A2UI（用户界面）。从原理到实战代码，掌握构建生产级 Agent 应用的完整架构。"
+description: "MCP、A2A、A2UI 三大协议如何构成 2026 年多 Agent 协作系统的完整协议栈：MCP 负责工具集成、A2A 负责 Agent 间协调、A2UI 负责界面层交互。本文解析三协议的通信边界与职责划分，结合多 Agent 餐厅预订系统案例与 Go 实现 MCP Server，对比三种架构模式，并给出渐进式采纳策略与落地踩坑指南，帮助你搭建可互操作的多 Agent 应用。"
 recommend: AI工程
 ---
 # MCP + A2A + A2UI：2026 多 Agent 系统完整协议栈实战

@@ -2,7 +2,7 @@
 title: "Polars vs Pandas vs DuckDB：2026 Python 数据处理引擎终极横评"
 date: 2026-06-10
 author: PFinal南丞
-description: "深度对比 Polars、Pandas 3.0 和 DuckDB 三大数据处理引擎，从架构原理、性能基准、内存效率到生产选型，附完整可运行代码示例和实际场景推荐。"
+description: "Python 数据处理领域的格局在 2026 年发生明显变化：Polars 用 Rust 编写，主打零拷贝、惰性求值与多核并行；DuckDB 以 C++ 实现，提供嵌入式 OLAP 数据库与 SQL 列式存储；Pandas 3.0 引入 Arrow 后端与写时复制以缩小性能差距。本文基于真实数据对比三者的执行模型与适用场景，说明在不同分析需求下究竟该选择哪个引擎。"
 keywords:
   - Python
   - Polars

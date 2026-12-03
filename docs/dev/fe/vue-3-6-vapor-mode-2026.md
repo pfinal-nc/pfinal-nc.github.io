@@ -1,6 +1,6 @@
 ---
 title: "Vue 3.6 Vapor Mode 实战 2026"
-description: "Vue 3.6 引入 Vapor Mode（无虚拟 DOM）+ Alien Signals 响应式重构，零迁移成本性能提升 50%"
+description: "Vue 3.6-beta 于 2025 年 12 月发布，Vapor Mode 不再是实验特性：编译时跳过虚拟 DOM，直接生成操作 DOM 的代码，性能较传统 Vue 3 提升约 50%，且 100% 可选启用。本文分析虚拟 DOM 在节点创建、对比与内存上的代价，讲解 Vapor 跳过 vnode 的编译思路与 Solid、Qwik、Svelte 已验证的同类路线，并说明 Alien Signals 重构后内存占用下降约 25%。"
 date: 2026-06-22
 category: dev
 tags: [vue, vapor, 前端, 性能]

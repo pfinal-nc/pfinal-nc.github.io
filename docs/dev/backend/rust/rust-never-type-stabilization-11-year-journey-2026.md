@@ -8,7 +8,7 @@ tags:
   - 语言特性
 keywords: Rust, never type, never type fallback, Infallible, RFC 1216, PR #155499, Rust 1.100, 类型系统, 错误处理
 category: 编程语言
-description: Rust never type（!）的稳定化 PR #155499 于 2026 年 8 月 24 日合并，历经 11 年长跑即将随 Rust 1.100 正式落地。本文深度解析 ! 的类型系统原理、Infallible 统一、fallback 破坏性变化及迁移策略。
+description: "Rust never type（!）从 RFC 1216 到 2026 年 8 月 PR 合并，稳定化之路走了 11 年。返回类型位置的 never type 表示函数永不正常返回，在 stable Rust 中早已可用；但用在类型位置或作为泛型参数此前一直仅限 nightly。本文回顾提案历程，解释 never type 的语义、在类型系统中的角色与稳定化带来的能力扩展，帮助读者理解这个没有值的类型。"
 ---
 
 # Rust never type 稳定化：一个没有值的类型，为何等了 11 年
