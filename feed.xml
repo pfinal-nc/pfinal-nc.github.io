@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Thu, 03 Dec 2026 06:43:22 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 23:25:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,19 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[vLLM Semantic Router v0.5 实测：schema 迁移与决策统一]]></title>
+            <link>https://friday-go.icu/ai/vllm-semantic-router-0-5-schema-migration-2026</link>
+            <guid>https://friday-go.icu/ai/vllm-semantic-router-0-5-schema-migration-2026</guid>
+            <pubDate>Thu, 03 Dec 2026 23:00:00 GMT</pubDate>
+            <description><![CDATA[vLLM Semantic Router 12 月 2 日发布 v0.5 Ariadne，把信号、守卫、评判收给一个决策模型，配置升到 schema v0.5。本文在 macOS 上装 CLI 实测：结构校验能拦什么、migrate 为何失败、8 组坏配置的真实报错，以及 9 类算法与 11 个插件怎么选。]]></description>
+            <content:encoded><![CDATA[vLLM Semantic Router 12 月 2 日发布 v0.5 Ariadne，把信号、守卫、评判收给一个决策模型，配置升到 schema v0.5。本文在 macOS 上装 CLI 实测：结构校验能拦什么、migrate 为何失败、8 组坏配置的真实报错，以及 9 类算法与 11 个插件怎么选。]]></content:encoded>
+            <category>ai</category>
+            <category>llm</category>
+            <category>routing</category>
+            <category>inference</category>
+            <category>migration</category>
+        </item>
         <item>
             <title><![CDATA[TinyGo 0.45 实测：reflect 补齐后 Go 跑 WASM 与 MCU 的代价]]></title>
             <link>https://friday-go.icu/dev/backend/golang/tinygo-0-45-reflect-wasm-mcu-benchmark-2026</link>
@@ -574,14 +587,6 @@
             <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[系统讲解 OWASP Top 10 常见 Web 安全风险与对应防护要点。]]></description>
             <content:encoded><![CDATA[系统讲解 OWASP Top 10 常见 Web 安全风险与对应防护要点。]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[安全工程师课程 Module 3：随机数、依赖安全与代码审计]]></title>
-            <link>https://friday-go.icu/courses/security-engineer/module-3</link>
-            <guid>https://friday-go.icu/courses/security-engineer/module-3</guid>
-            <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[涵盖安全随机数、依赖组件安全与代码审计方法，3 篇提升应用安全审查能力。]]></description>
-            <content:encoded><![CDATA[涵盖安全随机数、依赖组件安全与代码审计方法，3 篇提升应用安全审查能力。]]></content:encoded>
         </item>
     </channel>
 </rss>

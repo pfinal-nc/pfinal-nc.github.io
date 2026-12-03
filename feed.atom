@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-03T06:43:22.567Z</updated>
+    <updated>2026-12-03T23:25:26.792Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,23 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[vLLM Semantic Router v0.5 实测：schema 迁移与决策统一]]></title>
+        <id>https://friday-go.icu/ai/vllm-semantic-router-0-5-schema-migration-2026</id>
+        <link href="https://friday-go.icu/ai/vllm-semantic-router-0-5-schema-migration-2026"/>
+        <updated>2026-12-03T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[vLLM Semantic Router 12 月 2 日发布 v0.5 Ariadne，把信号、守卫、评判收给一个决策模型，配置升到 schema v0.5。本文在 macOS 上装 CLI 实测：结构校验能拦什么、migrate 为何失败、8 组坏配置的真实报错，以及 9 类算法与 11 个插件怎么选。]]></summary>
+        <content type="html"><![CDATA[vLLM Semantic Router 12 月 2 日发布 v0.5 Ariadne，把信号、守卫、评判收给一个决策模型，配置升到 schema v0.5。本文在 macOS 上装 CLI 实测：结构校验能拦什么、migrate 为何失败、8 组坏配置的真实报错，以及 9 类算法与 11 个插件怎么选。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="ai"/>
+        <category label="llm"/>
+        <category label="routing"/>
+        <category label="inference"/>
+        <category label="migration"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[TinyGo 0.45 实测：reflect 补齐后 Go 跑 WASM 与 MCU 的代价]]></title>
         <id>https://friday-go.icu/dev/backend/golang/tinygo-0-45-reflect-wasm-mcu-benchmark-2026</id>
@@ -766,18 +783,6 @@
         <updated>2026-10-10T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[系统讲解 OWASP Top 10 常见 Web 安全风险与对应防护要点。]]></summary>
         <content type="html"><![CDATA[系统讲解 OWASP Top 10 常见 Web 安全风险与对应防护要点。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[安全工程师课程 Module 3：随机数、依赖安全与代码审计]]></title>
-        <id>https://friday-go.icu/courses/security-engineer/module-3</id>
-        <link href="https://friday-go.icu/courses/security-engineer/module-3"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[涵盖安全随机数、依赖组件安全与代码审计方法，3 篇提升应用安全审查能力。]]></summary>
-        <content type="html"><![CDATA[涵盖安全随机数、依赖组件安全与代码审计方法，3 篇提升应用安全审查能力。]]></content>
         <author>
             <name>PFinal南丞</name>
             <uri>https://friday-go.icu</uri>

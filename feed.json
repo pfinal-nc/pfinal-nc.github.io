@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/ai/vllm-semantic-router-0-5-schema-migration-2026",
+            "content_html": "vLLM Semantic Router 12 月 2 日发布 v0.5 Ariadne，把信号、守卫、评判收给一个决策模型，配置升到 schema v0.5。本文在 macOS 上装 CLI 实测：结构校验能拦什么、migrate 为何失败、8 组坏配置的真实报错，以及 9 类算法与 11 个插件怎么选。",
+            "url": "https://friday-go.icu/ai/vllm-semantic-router-0-5-schema-migration-2026",
+            "title": "vLLM Semantic Router v0.5 实测：schema 迁移与决策统一",
+            "summary": "vLLM Semantic Router 12 月 2 日发布 v0.5 Ariadne，把信号、守卫、评判收给一个决策模型，配置升到 schema v0.5。本文在 macOS 上装 CLI 实测：结构校验能拦什么、migrate 为何失败、8 组坏配置的真实报错，以及 9 类算法与 11 个插件怎么选。",
+            "date_modified": "2026-12-03T23:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "ai",
+                "llm",
+                "routing",
+                "inference",
+                "migration"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/dev/backend/golang/tinygo-0-45-reflect-wasm-mcu-benchmark-2026",
             "content_html": "TinyGo 0.45 补上 StructOf、MapOf、MakeFunc 等反射能力，依赖反射的库终于能在 MCU 与 WASM 上跑。本文用 0.44/0.45 双版本对照、wasmtime 实测与 pprof 采样，量化速度与体积代价，并给出 -print-bounds、wasmprof 的完整用法。",
             "url": "https://friday-go.icu/dev/backend/golang/tinygo-0-45-reflect-wasm-mcu-benchmark-2026",
@@ -846,19 +865,6 @@
             "url": "https://friday-go.icu/courses/security-engineer/module-2",
             "title": "安全工程师课程 Module 2：OWASP Top 10",
             "summary": "系统讲解 OWASP Top 10 常见 Web 安全风险与对应防护要点。",
-            "date_modified": "2026-10-10T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": []
-        },
-        {
-            "id": "https://friday-go.icu/courses/security-engineer/module-3",
-            "content_html": "涵盖安全随机数、依赖组件安全与代码审计方法，3 篇提升应用安全审查能力。",
-            "url": "https://friday-go.icu/courses/security-engineer/module-3",
-            "title": "安全工程师课程 Module 3：随机数、依赖安全与代码审计",
-            "summary": "涵盖安全随机数、依赖组件安全与代码审计方法，3 篇提升应用安全审查能力。",
             "date_modified": "2026-10-10T00:00:00.000Z",
             "author": {
                 "name": "PFinal南丞",
