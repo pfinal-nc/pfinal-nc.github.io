@@ -3,7 +3,7 @@ title: "Python 常用网站搜集 - 使用指南"
 date: 2023-04-03 21:58:33
 tags:
   - python
-description: 搜集python常用的网站资源
+description: "汇总 Python 开发常用的在线资源：国内镜像站与开源镜像、Node/Python 等包管理镜像、工具类网站与实用导航，便于国内开发者加速依赖下载，并快速查找开发工具与参考资料。"
 author: PFinal南丞
 keywords:
   - Python

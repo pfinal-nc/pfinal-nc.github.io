@@ -3,7 +3,7 @@ title: Python Faker 库 - 完整使用指南与常用函数实战
 date: 2023-04-05 22:10:20
 tags:
   - python
-description: Faker库常用函数
+description: "Python Faker 伪数据生成库使用指南：介绍安装配置与语言环境切换，按地理信息、基础信息、计算机与网络信息、浏览器、数字、文本与加密等分类汇总常用 Provider 方法，并演示自定义 Provider 在测试与造数场景中的落地用法。"
 author: PFinal南丞
 keywords:
   - Python Faker库

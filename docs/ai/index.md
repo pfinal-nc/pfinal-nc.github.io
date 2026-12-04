@@ -1,6 +1,6 @@
 ---
 title: AI 人工智能专栏
-description: 聚焦 AI Agent 开发、MCP 协议、RAG 系统、LLM 工程化与可观测性，从原理到生产实战。
+description: "AI 工程化专栏，按协议、开发、部署、可观测、安全的完整链路组织内容：覆盖 AI Agent 开发、MCP/A2A 协议栈、RAG 系统、LLM 应用架构、模型接入、评测与提示词工程，从单 Agent 工具调用到生产级落地，配套可运行代码与实战案例。"
 date: 2026-06-13 08:00:00
 category: AI系列
 tags: [ai, agent, llm, mcp, rag, 系列]

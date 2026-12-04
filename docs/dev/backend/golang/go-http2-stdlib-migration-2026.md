@@ -21,7 +21,7 @@ keywords:
   - HTTP/2 服务器
   - Go 1.28
 category: dev/backend/golang
-description: 拖了两年的 HTTP/2 原生集成工程终于收尾——Damien Neil 标记 issue #67810 完成，golang.org/x/net/http2 走向弃用，Go 1.28 成为标准库承载 HTTP/2 的第一个版本。本文拆解这次迁移的历史背景与动因（backport 困难、配置割裂、无法原子升级）、对现有代码的真实影响面（几乎零改动），以及 h2c、http2.ConfigureServer、优先级信号等边界场景的迁移姿势，并给出升级检查清单。
+description: "拖了两年的 HTTP/2 原生集成工程终于收尾——Damien Neil 标记 issue #67810 完成，golang.org/x/net/http2 走向弃用，Go 1.28 成为标准库承载 HTTP/2 的第一个版本。本文拆解这次迁移的历史背景与动因（backport 困难、配置割裂、无法原子升级）、对现有代码的真实影响面（几乎零改动），以及 h2c、http2.ConfigureServer、优先级信号等边界场景的迁移姿势，并给出升级检查清单。"
 recommend: true
 top: false
 ---

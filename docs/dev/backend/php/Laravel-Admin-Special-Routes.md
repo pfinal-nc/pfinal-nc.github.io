@@ -4,7 +4,7 @@ date: 2022-07-04 15:29:24
 tags:
   - php
   - laravel
-description: Laravel-admin特殊路由操作
+description: "记录 Laravel-admin 后台在数据库分表、不再使用 resource 路由后的特殊路由配置方式：结合分表设计说明后台按钮与编辑路径的调整，以及自定义路由与 laravel-admin 框架按钮路径的对应关系，供同类后台重构场景参考。"
 author: PFinal南丞
 keywords:
   - php

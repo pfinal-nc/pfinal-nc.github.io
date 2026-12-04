@@ -1,6 +1,6 @@
 ---
 title: 后端工程 2026 - Go/PHP/Python 技术导航
-description: 聚合 Go/PHP/Python 等后端工程实践与性能优化文章。
+description: "后端工程技术导航，聚合 Go、PHP、Python、Rust 等语言的源码级解析、工程实践与性能优化文章，涵盖语言特性、并发与数据结构、框架与工具链、零拷贝与性能调优等方向，便于按技术栈快速定位可落地的实战教程。"
 tags:
   - golang
   - php

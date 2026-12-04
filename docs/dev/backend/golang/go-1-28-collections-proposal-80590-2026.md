@@ -1,5 +1,5 @@
 ---
-title: Go 1.28 集合类型提案 #80590 深度解读：十六年终迎 Set/Hash，原生 API 设计与代码实战
+title: "Go 1.28 集合类型提案 #80590 深度解读：十六年终迎 Set/Hash，原生 API 设计与代码实战"
 date: 2026-09-07
 author: PFinal南丞
 tags:
@@ -20,7 +20,7 @@ keywords:
   - F-bounded 多态
   - GopherUK 2026
 category: dev/backend/golang
-description: Go 1.28 提案 #80590 一次性带来 7 项集合类型新增：maphash.Hasher 接口、container/hash.Map/Set、新版 container/heap、container/set.Set、container/mapset、有序 Map。本文基于 GopherUK 2026 Luciano Ramalho 的演讲，从 set 代数、F-bounded 多态、自定义 Hasher 等角度深度解析，并给出可直接运行的实战代码。
+description: "Go 1.28 提案 #80590 一次性带来 7 项集合类型新增：maphash.Hasher 接口、container/hash.Map/Set、新版 container/heap、container/set.Set、container/mapset、有序 Map。本文基于 GopherUK 2026 Luciano Ramalho 的演讲，从 set 代数、F-bounded 多态、自定义 Hasher 等角度深度解析，并给出可直接运行的实战代码。"
 recommend: true
 top: false
 ---

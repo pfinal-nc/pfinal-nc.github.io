@@ -4,7 +4,7 @@ date: 2026-06-25T09:00:00+08:00
 tags: [golang, 性能优化, 数据结构, 源码分析, 工具]
 keywords: [Go, Swiss Table, map, hash, SwissMap, 性能, runtime]
 category: golang
-description: "Go 1.24 引入 Swiss Table 作为 map 底层实现,本文从控制字并行匹配、开放寻址探测、可扩展哈希三大核心机制讲起,结合 sync.Map 的 HashTrieMap 对比,给出生产级调优实战指南。"
+description: "Go 1.24 用 Swiss Table 取代旧的 bucket+overflow 作为 map 底层实现，查找与插入性能最高提升约 50%。本文拆解控制字并行匹配、开放寻址探测、可扩展哈希三大机制，对照旧版 bucket 与 sync.Map HashTrieMap 做基准对比，并给出预设容量、避免大对象 key、并发安全等生产调优要点，以及极小 map、高频增删等场景局限。"
 recommend: 后端工程
 ---
 # Go Swiss Table Map 深度解析：从原理到生产调优实战
