@@ -65,13 +65,12 @@ const breadcrumbs = computed(() => {
 
 // 处理分类链接跳转（支持按标签页跳转）
 function resolveCategoryLink(name: string, currentPath: string): string {
-  // 按路径段做定制化跳转
+  // 按路径段做定制化跳转：指向真实分类 hub，避免生成被 robots 屏蔽的 ?tag= 参数页
   const linkMap: Record<string, string> = {
-    // PHP 分类点击时跳转到标签聚合页
-    php: '/?tag=PHP&type=info'
+    php: '/dev/backend/php/'
     // 未来如果有需要，可以在这里继续添加：
-    // golang: '/?tag=golang&type=info',
-    // python: '/?tag=python&type=info',
+    // golang: '/dev/backend/golang/',
+    // python: '/dev/backend/python/',
   }
 
   return linkMap[name] || currentPath
