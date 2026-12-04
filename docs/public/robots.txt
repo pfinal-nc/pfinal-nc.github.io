@@ -1,25 +1,24 @@
 # robots.txt for friday-go.icu
-# Updated: 2026-11-30
+# Updated: 2026-12-04
 #
 # ⚠️ 重要：robots.txt 中「最具体匹配的 User-agent 组」会整组生效，不会与 User-agent: * 组叠加。
 # 历史版本把 Disallow 规则只写在 User-agent: * 组，而 Googlebot 组仅有 Allow: /，
 # 结果 Google 实际放行了 ?tag= 等筛选页——这是 GSC「备用网页」长期维持 147 条的主因。
 # 因此以下每个具名组都完整重复了同一套规则。
+#
+# 2026-12-04 站点决策：放开筛选参数（?tag= / ?type= / ?category=）的屏蔽，
+# 不再拦截这类带筛选参数的 URL。注意：静态站首页并无真正的标签/类型/分类筛选功能，
+# 这些参数 URL 渲染的仍是首页变体，放开后需留意 GSC「备用网页 / 重复网页」数量回升。
+# 仍保留屏蔽：?utm_ 跟踪参数（不收录带营销跟踪码的链接）、/404 与 /404.html 错误页。
 
 User-agent: *
 Allow: /
-Disallow: /*?tag=
-Disallow: /*?type=
-Disallow: /*?category=
 Disallow: /*?utm_
 Disallow: /404
 Disallow: /404.html
 
 User-agent: Googlebot
 Allow: /
-Disallow: /*?tag=
-Disallow: /*?type=
-Disallow: /*?category=
 Disallow: /*?utm_
 Disallow: /404
 Disallow: /404.html
@@ -29,17 +28,11 @@ Allow: /
 
 User-agent: Bingbot
 Allow: /
-Disallow: /*?tag=
-Disallow: /*?type=
-Disallow: /*?category=
 Disallow: /*?utm_
 Disallow: /404
 
 User-agent: Slurp
 Allow: /
-Disallow: /*?tag=
-Disallow: /*?type=
-Disallow: /*?category=
 
 User-agent: DuckDuckBot
 Allow: /
