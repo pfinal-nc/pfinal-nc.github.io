@@ -1,7 +1,7 @@
 ---
 title: Python 数据分析入门：Pandas 与 NumPy 基础
 date: 2026-03-11 00:00:00
-description: 深入理解 Pandas 和 NumPy 的核心概念，掌握数据分析的基础技能，从数据处理到可视化完整流程
+description: "Python 数据分析入门：对比 NumPy 底层数组计算与 Pandas 友好数据接口的分工与协同，从环境搭建讲起，覆盖数组与 DataFrame 基础操作、数据清洗处理到可视化的完整流程，帮助零基础学习者建立数据分析基础技能。"
 keywords:
   - Python
   - Pandas

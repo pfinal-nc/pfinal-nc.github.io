@@ -5,7 +5,7 @@ author: PFinal南丞
 tag:
   - php
   - Laravel
-description: '手工构建laravel 框架,详细介绍了从项目初始化到添加各个组件的完整过程。'
+description: "记录 Laravel 框架的手工搭建过程：从项目初始化开始，逐步引入路由、控制器、视图、数据库等组件，说明各部分的装配顺序与依赖关系，供需要理解 Laravel 骨架组成、而非使用脚手架新建项目的开发者参考。"
 keywords:
   - Laravel手工构建
   - PHP框架

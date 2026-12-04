@@ -3,7 +3,7 @@ title: 深入理解 Go Channel 批量读取与实际应用
 date: 2024-09-02 11:25:00
 tags:
   - golang
-description: 深入理解 Go Channel：批量读取与实际应用
+description: "梳理 Go Channel 的基本概念与常见类型，讲解如何从 Channel 中读取数据、批量读取与遍历的写法，结合示例代码说明 goroutine 间通信与并发同步的基本模式，作为 Go 并发编程入门参考。"
 keywords:
   - Go Channel
   - 批量读取

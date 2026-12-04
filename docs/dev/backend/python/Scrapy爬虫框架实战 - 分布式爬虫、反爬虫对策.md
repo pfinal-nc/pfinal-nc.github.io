@@ -2,7 +2,7 @@
 title: "Scrapy爬虫框架实战：分布式爬虫与反爬虫对策"
 date: 2026-03-02 03:07:00
 author: PFinal南丞
-description: "深入探讨Scrapy框架的分布式爬虫实现方案，分析Scrapy-Redis架构原理，并提供实战反爬虫对策与性能优化技巧"
+description: "Scrapy 分布式爬虫实战：分析单机采集在大规模数据下的瓶颈，讲解 Scrapy-Redis 架构原理与高可用集群配置，梳理异步调度、队列去重、反爬对策与性能优化技巧，配套实战配置帮助搭建可扩展的分布式采集系统。"
 keywords:
   - Scrapy分布式爬虫
   - Scrapy-Redis

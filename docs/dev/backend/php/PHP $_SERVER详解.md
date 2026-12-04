@@ -5,7 +5,7 @@ tags:
   - php
   - 服务器变量
   - 安全
-description: PHP $_SERVER 超全局变量完全指南，包含所有变量详解、实际应用场景、安全注意事项和最佳实践
+description: "PHP $_SERVER 超全局变量完全指南：分类梳理服务器基本信息、请求相关信息、客户端信息与 HTTP 请求头相关变量，结合实际应用场景说明取值方式，并提示取值可信性、安全校验与最佳实践，帮助安全高效地读取请求环境。"
 author: PFinal南丞
 keywords:
   - php
