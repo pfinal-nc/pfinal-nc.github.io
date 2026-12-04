@@ -1,7 +1,7 @@
 ---
 date: 2026-09-15
 title: 系统与基础 2026 - 数据库/容器/可观测性技术导航
-description: 覆盖数据库、Linux、网络、容器等系统基础与实践文章。
+description: "系统与基础技术导航，收录数据库与存储、Linux 与网络协议、Web 服务器、容器化部署、可观测性与监控等方向的工程实践文章，涵盖 PostgreSQL/MySQL 深度优化、Kubernetes 基础、Prometheus 监控、CI/CD 与 Docker 最佳实践，帮助后端补齐系统运维侧知识。"
 keywords:
   - 系统基础
   - 数据库

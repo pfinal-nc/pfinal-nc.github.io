@@ -7,7 +7,7 @@ tags:
     - 全文搜索
     - jsonb
     - 性能优化
-description: 深入探讨 PostgreSQL 10 个鲜为人知但极其强大的功能，从全文搜索到逻辑复制，让你重新认识这个数据库的威力
+description: "盘点 PostgreSQL 10 个容易被忽视但实用性很强的能力：内置全文搜索替代 Elasticsearch、JSONB 文档存储替代 MongoDB、逻辑复制、窗口函数、CTE 与类型扩展。每项给出痛点背景、SQL 实战案例与调优技巧，帮助评估能否用单一 PostgreSQL 收敛搜索与文档库技术栈，降低集群成本。"
 author: PFinal南丞
 keywords:
   - PostgreSQL高级功能

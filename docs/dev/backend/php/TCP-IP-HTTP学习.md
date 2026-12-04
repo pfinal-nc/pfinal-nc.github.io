@@ -5,7 +5,7 @@ tags:
   - tcp/ip
   - http
   - php
-description: 学习TCP/IP HTTP协议
+description: "梳理 TCP/IP 与 HTTP 协议基础：对照 OSI 七层模型与 TCP/IP 四层模型，介绍应用层、传输层、网络层、数据链路层的职责划分，并回顾 HTTP 请求响应流程、报文结构与常见协议概念，作为后端网络排障与接口理解的入门参考。"
 keywords:
   - TCP/IP
   - HTTP

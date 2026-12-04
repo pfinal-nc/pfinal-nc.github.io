@@ -2,7 +2,7 @@
 title: "RxJS 实战手册 - 目录与指南"
 date: 2025-03-09 00:00:00
 author: PFinal南丞
-description: RxJS 实战手册，帮助前端开发者快速入门并精通 RxJS，内容涵盖从基础概念到高级应用的方方面面。
+description: "RxJS 实战手册目录，从 Observable、Observer、Subscription 等核心概念讲起，系统梳理创建、转换、过滤、组合、错误处理等常用操作符，搭配弹珠图、TypeScript 实战案例与 HTTP 请求、状态管理等真实场景，帮助前端开发者循序渐进掌握响应式编程。"
 keywords:
   - RxJS
   - 响应式编程
