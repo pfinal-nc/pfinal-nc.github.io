@@ -7,7 +7,7 @@ tags:
   - 容器化
   - devops
   - 最佳实践
-description: 全面讲解 Docker 容器化最佳实践，涵盖镜像构建优化、多阶段构建、安全加固、编排部署等生产级应用场景。
+description: "Docker 容器化生产最佳实践：讲解 Dockerfile 编写规范与多阶段构建，以 Go 应用为例演示如何利用缓存层减小镜像体积、分离构建与运行环境，并梳理安全加固与编排部署要点，指导构建精简、可靠的生产级镜像。"
 recommend: DevOps
 keywords:
   - DevOps

@@ -3,7 +3,7 @@ title: 用 Go 构建一个类 `kubectl` 的命令行工具
 date: 2025-07-17 17:15:27
 tags:
   - golang
-description: 打造你的 CLI 神器：用 Go 构建一个类 `kubectl` 的命令行工具
+description: "用 Go 从零构建一个类 kubectl 的命令行工具：梳理 Go 编写 CLI 的优势与核心脚手架库，讲解命令树与插件化架构、命令自动发现与动态注册、参数解析与可扩展设计，配套可运行代码，帮助开发者掌握生产级 Go 命令行工具的组织方式。"
 author: PFinal南丞
 keywords:
   - golang

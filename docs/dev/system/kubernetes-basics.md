@@ -2,7 +2,7 @@
 title: "Kubernetes 基础入门：从容器编排到生产实践"
 date: 2026-04-21 10:00:00
 author: PFinal南丞
-description: "全面讲解 Kubernetes 核心概念、资源对象、部署策略和实战技巧，帮助开发者快速掌握 K8s 容器编排技术"
+description: "Kubernetes 基础入门：从容器编排需求与 K8s 架构概览讲起，讲解 Pod 等核心资源对象、部署与调度策略，结合示例 YAML 说明工作负载的定义与管理，帮助后端开发者快速掌握 K8s 容器编排的核心概念与生产实践入门。"
 keywords:
   - Kubernetes
   - K8s

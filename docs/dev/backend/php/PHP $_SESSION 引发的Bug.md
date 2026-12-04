@@ -6,7 +6,7 @@ tags:
   - 会话管理
   - 调试
   - 最佳实践
-description: 深度分析 PHP $_SESSION 引发的Bug，包括常见问题、解决方案、最佳实践和会话管理优化技巧
+description: "记录一次老系统登录失效的真实 Bug 排查：从错误账号正常、正确账号却登录失败的现象入手，逐步查看登录与首页代码、本地复现并定位会话问题，总结 PHP $_SESSION 常见坑点、解决方案与会话管理最佳实践。"
 author: PFinal南丞
 keywords:
   - php

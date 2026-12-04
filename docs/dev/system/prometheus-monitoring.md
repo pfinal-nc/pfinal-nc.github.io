@@ -2,7 +2,7 @@
 title: "Prometheus 监控实战：构建现代化的监控体系"
 date: 2026-04-22
 author: PFinal南丞
-description: "深入讲解 Prometheus 监控系统的核心概念、架构设计、指标类型以及实战配置，帮助构建完整的应用监控解决方案。"
+description: "Prometheus 监控实战：介绍这套 CNCF 开源监控告警系统的核心特性与架构设计，讲解多维数据模型、指标类型与 PromQL 查询语言，梳理抓取规则、告警配置与应用监控落地方法，帮助构建完整的云原生应用监控体系。"
 keywords:
   - Prometheus
   - 监控
