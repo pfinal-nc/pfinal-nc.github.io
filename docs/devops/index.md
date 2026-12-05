@@ -73,6 +73,7 @@ keywords:
 | # | 主题 | 文章 | 日期 |
 |---|---|---|---|
 | 1 | 🕵️ Gheist Actions 日志外泄 | [Gheist 复盘：GitHub Actions 日志变外泄通道，CI 凭证加固实战](/devops/gheist-github-actions-log-exfiltration-ci-hardening-2026) | 2026-11-16 |
+| 2 | 🚢 Argo CD 3.6 升级 | [Argo CD 3.6 升级实战：服务端 diff 默认化与 OTLP 静默失效排查](/devops/argocd-3-6-server-side-diff-otlp-migration-go-preflight-2026) | 2026-12-06 |
 
 ---
 
@@ -83,8 +84,8 @@ keywords:
 - **WASM 演进**：2 篇（服务端 WASI + K8s SpinKube 集成）
 - **FinOps 云成本**：1 篇（Go + OpenCost）
 - **平台工程与网络**：5 篇（Backstage IDP + Tailscale DERP + Topcoat Rust 全栈框架 + kube-proxy IPVS 退场迁移 + Terraform 预演与 AWS Emulator）
-- **CI/CD 供应链安全**：1 篇（Gheist Actions 日志外泄）
-- **累计 23 篇**，更新频率：每周 1-2 篇
+- **CI/CD 供应链安全**：2 篇（Gheist Actions 日志外泄 + Argo CD 3.6 服务端 diff 与 OTLP 迁移）
+- **累计 24 篇**，更新频率：每周 1-2 篇
 
 ---
 
