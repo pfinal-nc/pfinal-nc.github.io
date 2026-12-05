@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/security/engineering/gskill-download-hijack-asar-tamper-signed-electron-go-audit-2026",
+            "content_html": "12 月 4 日 G.SKILL 官网软件下载链接被替换，攻击者用一条无签名 MSI 投放被改过 app.asar 的 Twake.exe，签名照旧有效。本文拆解 asar 格式与 Authenticode 的信任缺口，用 Go 写解析器与基线比对，附 302 文件 / 59MB 的实测耗时与终端排查命令。",
+            "url": "https://friday-go.icu/security/engineering/gskill-download-hijack-asar-tamper-signed-electron-go-audit-2026",
+            "title": "G.SKILL 官网下载链被劫持：签名 Electron 应用 app.asar 篡改与 Go 巡检",
+            "summary": "12 月 4 日 G.SKILL 官网软件下载链接被替换，攻击者用一条无签名 MSI 投放被改过 app.asar 的 Twake.exe，签名照旧有效。本文拆解 asar 格式与 Authenticode 的信任缺口，用 Go 写解析器与基线比对，附 302 文件 / 59MB 的实测耗时与终端排查命令。",
+            "date_modified": "2026-12-04T23:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "security",
+                "supply-chain",
+                "electron",
+                "go",
+                "incident-response"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/ai/vllm-semantic-router-0-5-schema-migration-2026",
             "content_html": "vLLM Semantic Router 12 月 2 日发布 v0.5 Ariadne，把信号、守卫、评判收给一个决策模型，配置升到 schema v0.5。本文在 macOS 上装 CLI 实测：结构校验能拦什么、migrate 为何失败、8 组坏配置的真实报错，以及 9 类算法与 11 个插件怎么选。",
             "url": "https://friday-go.icu/ai/vllm-semantic-router-0-5-schema-migration-2026",
@@ -852,19 +871,6 @@
             "url": "https://friday-go.icu/courses/security-engineer/module-1",
             "title": "安全工程师课程 Module 1：安全基线与 SSH 加固",
             "summary": "涵盖服务器安全基线检查与 SSH 安全加固实践，2 篇打好主机安全入门基础。",
-            "date_modified": "2026-10-10T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": []
-        },
-        {
-            "id": "https://friday-go.icu/courses/security-engineer/module-2",
-            "content_html": "系统讲解 OWASP Top 10 常见 Web 安全风险与对应防护要点。",
-            "url": "https://friday-go.icu/courses/security-engineer/module-2",
-            "title": "安全工程师课程 Module 2：OWASP Top 10",
-            "summary": "系统讲解 OWASP Top 10 常见 Web 安全风险与对应防护要点。",
             "date_modified": "2026-10-10T00:00:00.000Z",
             "author": {
                 "name": "PFinal南丞",

@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Fri, 04 Dec 2026 03:29:07 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 01:04:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,19 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[G.SKILL 官网下载链被劫持：签名 Electron 应用 app.asar 篡改与 Go 巡检]]></title>
+            <link>https://friday-go.icu/security/engineering/gskill-download-hijack-asar-tamper-signed-electron-go-audit-2026</link>
+            <guid>https://friday-go.icu/security/engineering/gskill-download-hijack-asar-tamper-signed-electron-go-audit-2026</guid>
+            <pubDate>Fri, 04 Dec 2026 23:00:00 GMT</pubDate>
+            <description><![CDATA[12 月 4 日 G.SKILL 官网软件下载链接被替换，攻击者用一条无签名 MSI 投放被改过 app.asar 的 Twake.exe，签名照旧有效。本文拆解 asar 格式与 Authenticode 的信任缺口，用 Go 写解析器与基线比对，附 302 文件 / 59MB 的实测耗时与终端排查命令。]]></description>
+            <content:encoded><![CDATA[12 月 4 日 G.SKILL 官网软件下载链接被替换，攻击者用一条无签名 MSI 投放被改过 app.asar 的 Twake.exe，签名照旧有效。本文拆解 asar 格式与 Authenticode 的信任缺口，用 Go 写解析器与基线比对，附 302 文件 / 59MB 的实测耗时与终端排查命令。]]></content:encoded>
+            <category>security</category>
+            <category>supply-chain</category>
+            <category>electron</category>
+            <category>go</category>
+            <category>incident-response</category>
+        </item>
         <item>
             <title><![CDATA[vLLM Semantic Router v0.5 实测：schema 迁移与决策统一]]></title>
             <link>https://friday-go.icu/ai/vllm-semantic-router-0-5-schema-migration-2026</link>
@@ -579,14 +592,6 @@
             <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[涵盖服务器安全基线检查与 SSH 安全加固实践，2 篇打好主机安全入门基础。]]></description>
             <content:encoded><![CDATA[涵盖服务器安全基线检查与 SSH 安全加固实践，2 篇打好主机安全入门基础。]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[安全工程师课程 Module 2：OWASP Top 10]]></title>
-            <link>https://friday-go.icu/courses/security-engineer/module-2</link>
-            <guid>https://friday-go.icu/courses/security-engineer/module-2</guid>
-            <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[系统讲解 OWASP Top 10 常见 Web 安全风险与对应防护要点。]]></description>
-            <content:encoded><![CDATA[系统讲解 OWASP Top 10 常见 Web 安全风险与对应防护要点。]]></content:encoded>
         </item>
     </channel>
 </rss>
