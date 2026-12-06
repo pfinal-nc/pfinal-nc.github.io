@@ -219,6 +219,7 @@ tags:
 
 > 按发布时间倒序，包含此前未列入导航的文章。
 
+- [Wails v3 迁移实战：v2 进维护期后，Go 桌面应用怎么改](/dev/backend/golang/wails-v3-migration-v2-maintenance-go-desktop-2026) — 2026-12-07
 - [TinyGo 0.45 实测：reflect 补齐后 Go 跑 WASM 与 MCU 的代价](/dev/backend/golang/tinygo-0-45-reflect-wasm-mcu-benchmark-2026) — 2026-12-03
 - [Go 1.27 json/v2 迁移实测：Unmarshal 快 20%，7 个行为变更会打断线上](/dev/backend/golang/go-1-27-encoding-json-v2-migration-benchmark-2026) — 2026-11-29
 - [gopsutil 读错容器内存：cgroup v2 指标校准实战](/dev/backend/golang/gopsutil-cgroup-v2-container-metrics-calibration-2026) — 2026-11-25
