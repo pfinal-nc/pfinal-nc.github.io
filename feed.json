@@ -11,6 +11,44 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/dev/backend/golang/wails-v3-migration-v2-maintenance-go-desktop-2026",
+            "content_html": "Wails v2 进入维护期，缺陷修复只到 2027-04-26。本文实测 v2.17.1 与 v3.1.0 的体积、依赖与冷编译耗时，拆解三段式启动、Service 替代 Bind、绑定路径变更，并给出 Linux 上 GTK4/WebKitGTK 6.0 迁移清单。",
+            "url": "https://friday-go.icu/dev/backend/golang/wails-v3-migration-v2-maintenance-go-desktop-2026",
+            "title": "Wails v2 进维护期：v3.1 迁移实测与体积代价",
+            "summary": "Wails v2 进入维护期，缺陷修复只到 2027-04-26。本文实测 v2.17.1 与 v3.1.0 的体积、依赖与冷编译耗时，拆解三段式启动、Service 替代 Bind、绑定路径变更，并给出 Linux 上 GTK4/WebKitGTK 6.0 迁移清单。",
+            "date_modified": "2026-12-07T07:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "golang",
+                "wails",
+                "desktop",
+                "migration",
+                "cgo"
+            ]
+        },
+        {
+            "id": "https://friday-go.icu/devops/argocd-3-6-server-side-diff-otlp-migration-go-preflight-2026",
+            "content_html": "Argo CD 3.6 让启用 SSA 的应用改走服务端 diff，旧的结构化合并 diff 下线；repo-server 的 OTLP headers 变量改名后旧名静默失效。本文拆解两条机制，附 Go 升级前扫描器与实测数据，含 apiserver 压力估算。",
+            "url": "https://friday-go.icu/devops/argocd-3-6-server-side-diff-otlp-migration-go-preflight-2026",
+            "title": "Argo CD 3.6 升级实战：服务端 diff 默认化与 OTLP 静默失效排查",
+            "summary": "Argo CD 3.6 让启用 SSA 的应用改走服务端 diff，旧的结构化合并 diff 下线；repo-server 的 OTLP headers 变量改名后旧名静默失效。本文拆解两条机制，附 Go 升级前扫描器与实测数据，含 apiserver 压力估算。",
+            "date_modified": "2026-12-06T07:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "argocd",
+                "gitops",
+                "kubernetes",
+                "devops",
+                "opentelemetry"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/security/engineering/gskill-download-hijack-asar-tamper-signed-electron-go-audit-2026",
             "content_html": "12 月 4 日 G.SKILL 官网软件下载链接被替换，攻击者用一条无签名 MSI 投放被改过 app.asar 的 Twake.exe，签名照旧有效。本文拆解 asar 格式与 Authenticode 的信任缺口，用 Go 写解析器与基线比对，附 302 文件 / 59MB 的实测耗时与终端排查命令。",
             "url": "https://friday-go.icu/security/engineering/gskill-download-hijack-asar-tamper-signed-electron-go-audit-2026",
@@ -845,32 +883,6 @@
             "url": "https://friday-go.icu/courses/rxjs/module-1",
             "title": "RxJS 课程 Module 1：为什么需要 RxJS",
             "summary": "介绍响应式编程与 RxJS 的适用场景，理解为什么需要用 Observable 管理异步与事件流。",
-            "date_modified": "2026-10-10T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": []
-        },
-        {
-            "id": "https://friday-go.icu/courses/rxjs/module-5",
-            "content_html": "涵盖错误处理机制，以及热 Observable 与冷 Observable 的区别和相互转换。",
-            "url": "https://friday-go.icu/courses/rxjs/module-5",
-            "title": "RxJS 课程 Module 5：错误处理与冷热流",
-            "summary": "涵盖错误处理机制，以及热 Observable 与冷 Observable 的区别和相互转换。",
-            "date_modified": "2026-10-10T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": []
-        },
-        {
-            "id": "https://friday-go.icu/courses/security-engineer/module-1",
-            "content_html": "涵盖服务器安全基线检查与 SSH 安全加固实践，2 篇打好主机安全入门基础。",
-            "url": "https://friday-go.icu/courses/security-engineer/module-1",
-            "title": "安全工程师课程 Module 1：安全基线与 SSH 加固",
-            "summary": "涵盖服务器安全基线检查与 SSH 安全加固实践，2 篇打好主机安全入门基础。",
             "date_modified": "2026-10-10T00:00:00.000Z",
             "author": {
                 "name": "PFinal南丞",

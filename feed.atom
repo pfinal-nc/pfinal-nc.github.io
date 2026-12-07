@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-05T01:04:15.391Z</updated>
+    <updated>2026-12-07T01:04:43.334Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,40 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[Wails v2 进维护期：v3.1 迁移实测与体积代价]]></title>
+        <id>https://friday-go.icu/dev/backend/golang/wails-v3-migration-v2-maintenance-go-desktop-2026</id>
+        <link href="https://friday-go.icu/dev/backend/golang/wails-v3-migration-v2-maintenance-go-desktop-2026"/>
+        <updated>2026-12-07T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Wails v2 进入维护期，缺陷修复只到 2027-04-26。本文实测 v2.17.1 与 v3.1.0 的体积、依赖与冷编译耗时，拆解三段式启动、Service 替代 Bind、绑定路径变更，并给出 Linux 上 GTK4/WebKitGTK 6.0 迁移清单。]]></summary>
+        <content type="html"><![CDATA[Wails v2 进入维护期，缺陷修复只到 2027-04-26。本文实测 v2.17.1 与 v3.1.0 的体积、依赖与冷编译耗时，拆解三段式启动、Service 替代 Bind、绑定路径变更，并给出 Linux 上 GTK4/WebKitGTK 6.0 迁移清单。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="golang"/>
+        <category label="wails"/>
+        <category label="desktop"/>
+        <category label="migration"/>
+        <category label="cgo"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Argo CD 3.6 升级实战：服务端 diff 默认化与 OTLP 静默失效排查]]></title>
+        <id>https://friday-go.icu/devops/argocd-3-6-server-side-diff-otlp-migration-go-preflight-2026</id>
+        <link href="https://friday-go.icu/devops/argocd-3-6-server-side-diff-otlp-migration-go-preflight-2026"/>
+        <updated>2026-12-06T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Argo CD 3.6 让启用 SSA 的应用改走服务端 diff，旧的结构化合并 diff 下线；repo-server 的 OTLP headers 变量改名后旧名静默失效。本文拆解两条机制，附 Go 升级前扫描器与实测数据，含 apiserver 压力估算。]]></summary>
+        <content type="html"><![CDATA[Argo CD 3.6 让启用 SSA 的应用改走服务端 diff，旧的结构化合并 diff 下线；repo-server 的 OTLP headers 变量改名后旧名静默失效。本文拆解两条机制，附 Go 升级前扫描器与实测数据，含 apiserver 压力估算。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="argocd"/>
+        <category label="gitops"/>
+        <category label="kubernetes"/>
+        <category label="devops"/>
+        <category label="opentelemetry"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[G.SKILL 官网下载链被劫持：签名 Electron 应用 app.asar 篡改与 Go 巡检]]></title>
         <id>https://friday-go.icu/security/engineering/gskill-download-hijack-asar-tamper-signed-electron-go-audit-2026</id>
@@ -764,30 +798,6 @@
         <updated>2026-10-10T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[介绍响应式编程与 RxJS 的适用场景，理解为什么需要用 Observable 管理异步与事件流。]]></summary>
         <content type="html"><![CDATA[介绍响应式编程与 RxJS 的适用场景，理解为什么需要用 Observable 管理异步与事件流。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RxJS 课程 Module 5：错误处理与冷热流]]></title>
-        <id>https://friday-go.icu/courses/rxjs/module-5</id>
-        <link href="https://friday-go.icu/courses/rxjs/module-5"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[涵盖错误处理机制，以及热 Observable 与冷 Observable 的区别和相互转换。]]></summary>
-        <content type="html"><![CDATA[涵盖错误处理机制，以及热 Observable 与冷 Observable 的区别和相互转换。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[安全工程师课程 Module 1：安全基线与 SSH 加固]]></title>
-        <id>https://friday-go.icu/courses/security-engineer/module-1</id>
-        <link href="https://friday-go.icu/courses/security-engineer/module-1"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[涵盖服务器安全基线检查与 SSH 安全加固实践，2 篇打好主机安全入门基础。]]></summary>
-        <content type="html"><![CDATA[涵盖服务器安全基线检查与 SSH 安全加固实践，2 篇打好主机安全入门基础。]]></content>
         <author>
             <name>PFinal南丞</name>
             <uri>https://friday-go.icu</uri>
