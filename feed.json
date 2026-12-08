@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/ai/adk-go-v2-agent-fake-model-rag-tool-benchmark-2026",
+            "content_html": "Google 官方 ADK Go v2 实测：不花 API 额度，用脚本化假模型在 CI 里跑通完整 agent 循环，把 RAG 向量检索挂成工具，并量出延迟、并发与依赖体积的真实代价——566 个链接包、28.8MB 二进制、冷构建 112 秒，附踩坑清单。",
+            "url": "https://friday-go.icu/ai/adk-go-v2-agent-fake-model-rag-tool-benchmark-2026",
+            "title": "ADK Go v2 实战：用假模型跑 agent 循环，RAG 工具与依赖代价实测",
+            "summary": "Google 官方 ADK Go v2 实测：不花 API 额度，用脚本化假模型在 CI 里跑通完整 agent 循环，把 RAG 向量检索挂成工具，并量出延迟、并发与依赖体积的真实代价——566 个链接包、28.8MB 二进制、冷构建 112 秒，附踩坑清单。",
+            "date_modified": "2026-12-08T07:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "golang",
+                "ai",
+                "agent",
+                "adk",
+                "rag"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/dev/backend/golang/wails-v3-migration-v2-maintenance-go-desktop-2026",
             "content_html": "Wails v2 进入维护期，缺陷修复只到 2027-04-26。本文实测 v2.17.1 与 v3.1.0 的体积、依赖与冷编译耗时，拆解三段式启动、Service 替代 Bind、绑定路径变更，并给出 Linux 上 GTK4/WebKitGTK 6.0 迁移清单。",
             "url": "https://friday-go.icu/dev/backend/golang/wails-v3-migration-v2-maintenance-go-desktop-2026",
@@ -870,19 +889,6 @@
             "url": "https://friday-go.icu/courses/golang-backend/project",
             "title": "Go 后端课程：综合实战项目",
             "summary": "从项目搭建、用户模块、文章模块、互动模块、统计模块到部署上线，6 篇完成一个完整 Go 后端项目的端到端实战。",
-            "date_modified": "2026-10-10T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": []
-        },
-        {
-            "id": "https://friday-go.icu/courses/rxjs/module-1",
-            "content_html": "介绍响应式编程与 RxJS 的适用场景，理解为什么需要用 Observable 管理异步与事件流。",
-            "url": "https://friday-go.icu/courses/rxjs/module-1",
-            "title": "RxJS 课程 Module 1：为什么需要 RxJS",
-            "summary": "介绍响应式编程与 RxJS 的适用场景，理解为什么需要用 Observable 管理异步与事件流。",
             "date_modified": "2026-10-10T00:00:00.000Z",
             "author": {
                 "name": "PFinal南丞",

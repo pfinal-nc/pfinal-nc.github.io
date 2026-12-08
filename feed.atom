@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-07T01:04:43.334Z</updated>
+    <updated>2026-12-08T07:04:38.752Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,23 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[ADK Go v2 实战：用假模型跑 agent 循环，RAG 工具与依赖代价实测]]></title>
+        <id>https://friday-go.icu/ai/adk-go-v2-agent-fake-model-rag-tool-benchmark-2026</id>
+        <link href="https://friday-go.icu/ai/adk-go-v2-agent-fake-model-rag-tool-benchmark-2026"/>
+        <updated>2026-12-08T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Google 官方 ADK Go v2 实测：不花 API 额度，用脚本化假模型在 CI 里跑通完整 agent 循环，把 RAG 向量检索挂成工具，并量出延迟、并发与依赖体积的真实代价——566 个链接包、28.8MB 二进制、冷构建 112 秒，附踩坑清单。]]></summary>
+        <content type="html"><![CDATA[Google 官方 ADK Go v2 实测：不花 API 额度，用脚本化假模型在 CI 里跑通完整 agent 循环，把 RAG 向量检索挂成工具，并量出延迟、并发与依赖体积的真实代价——566 个链接包、28.8MB 二进制、冷构建 112 秒，附踩坑清单。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="golang"/>
+        <category label="ai"/>
+        <category label="agent"/>
+        <category label="adk"/>
+        <category label="rag"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Wails v2 进维护期：v3.1 迁移实测与体积代价]]></title>
         <id>https://friday-go.icu/dev/backend/golang/wails-v3-migration-v2-maintenance-go-desktop-2026</id>
@@ -786,18 +803,6 @@
         <updated>2026-10-10T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[从项目搭建、用户模块、文章模块、互动模块、统计模块到部署上线，6 篇完成一个完整 Go 后端项目的端到端实战。]]></summary>
         <content type="html"><![CDATA[从项目搭建、用户模块、文章模块、互动模块、统计模块到部署上线，6 篇完成一个完整 Go 后端项目的端到端实战。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RxJS 课程 Module 1：为什么需要 RxJS]]></title>
-        <id>https://friday-go.icu/courses/rxjs/module-1</id>
-        <link href="https://friday-go.icu/courses/rxjs/module-1"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[介绍响应式编程与 RxJS 的适用场景，理解为什么需要用 Observable 管理异步与事件流。]]></summary>
-        <content type="html"><![CDATA[介绍响应式编程与 RxJS 的适用场景，理解为什么需要用 Observable 管理异步与事件流。]]></content>
         <author>
             <name>PFinal南丞</name>
             <uri>https://friday-go.icu</uri>

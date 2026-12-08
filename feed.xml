@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Mon, 07 Dec 2026 01:04:43 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 07:04:38 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,19 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[ADK Go v2 实战：用假模型跑 agent 循环，RAG 工具与依赖代价实测]]></title>
+            <link>https://friday-go.icu/ai/adk-go-v2-agent-fake-model-rag-tool-benchmark-2026</link>
+            <guid>https://friday-go.icu/ai/adk-go-v2-agent-fake-model-rag-tool-benchmark-2026</guid>
+            <pubDate>Tue, 08 Dec 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[Google 官方 ADK Go v2 实测：不花 API 额度，用脚本化假模型在 CI 里跑通完整 agent 循环，把 RAG 向量检索挂成工具，并量出延迟、并发与依赖体积的真实代价——566 个链接包、28.8MB 二进制、冷构建 112 秒，附踩坑清单。]]></description>
+            <content:encoded><![CDATA[Google 官方 ADK Go v2 实测：不花 API 额度，用脚本化假模型在 CI 里跑通完整 agent 循环，把 RAG 向量检索挂成工具，并量出延迟、并发与依赖体积的真实代价——566 个链接包、28.8MB 二进制、冷构建 112 秒，附踩坑清单。]]></content:encoded>
+            <category>golang</category>
+            <category>ai</category>
+            <category>agent</category>
+            <category>adk</category>
+            <category>rag</category>
+        </item>
         <item>
             <title><![CDATA[Wails v2 进维护期：v3.1 迁移实测与体积代价]]></title>
             <link>https://friday-go.icu/dev/backend/golang/wails-v3-migration-v2-maintenance-go-desktop-2026</link>
@@ -594,14 +607,6 @@
             <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[从项目搭建、用户模块、文章模块、互动模块、统计模块到部署上线，6 篇完成一个完整 Go 后端项目的端到端实战。]]></description>
             <content:encoded><![CDATA[从项目搭建、用户模块、文章模块、互动模块、统计模块到部署上线，6 篇完成一个完整 Go 后端项目的端到端实战。]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[RxJS 课程 Module 1：为什么需要 RxJS]]></title>
-            <link>https://friday-go.icu/courses/rxjs/module-1</link>
-            <guid>https://friday-go.icu/courses/rxjs/module-1</guid>
-            <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[介绍响应式编程与 RxJS 的适用场景，理解为什么需要用 Observable 管理异步与事件流。]]></description>
-            <content:encoded><![CDATA[介绍响应式编程与 RxJS 的适用场景，理解为什么需要用 Observable 管理异步与事件流。]]></content:encoded>
         </item>
     </channel>
 </rss>
