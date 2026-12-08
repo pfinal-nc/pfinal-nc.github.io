@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/security/engineering/teamviewer-cve-2026-125690-client-version-inventory-go-2026",
+            "content_html": "TeamViewer 客户端爆出 CVSS 10.0 的漏洞链（CVE-2026-125690），未认证远程代码执行，公告细节暂不公开。本文拆开满分向量，解释为什么这次「扫端口」完全失效，并用 Go 写一个三平台版本采集器 + 分平台修复表判定，附 20,000 台清单 37ms 跑完的实测数据。",
+            "url": "https://friday-go.icu/security/engineering/teamviewer-cve-2026-125690-client-version-inventory-go-2026",
+            "title": "TeamViewer CVE-2026-125690 复盘：Go 盘点远程桌面客户端版本",
+            "summary": "TeamViewer 客户端爆出 CVSS 10.0 的漏洞链（CVE-2026-125690），未认证远程代码执行，公告细节暂不公开。本文拆开满分向量，解释为什么这次「扫端口」完全失效，并用 Go 写一个三平台版本采集器 + 分平台修复表判定，附 20,000 台清单 37ms 跑完的实测数据。",
+            "date_modified": "2026-12-09T07:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "security",
+                "cve",
+                "golang",
+                "remote-access",
+                "audit"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/ai/adk-go-v2-agent-fake-model-rag-tool-benchmark-2026",
             "content_html": "Google 官方 ADK Go v2 实测：不花 API 额度，用脚本化假模型在 CI 里跑通完整 agent 循环，把 RAG 向量检索挂成工具，并量出延迟、并发与依赖体积的真实代价——566 个链接包、28.8MB 二进制、冷构建 112 秒，附踩坑清单。",
             "url": "https://friday-go.icu/ai/adk-go-v2-agent-fake-model-rag-tool-benchmark-2026",
@@ -876,19 +895,6 @@
             "url": "https://friday-go.icu/courses/golang-backend/module-5",
             "title": "Go 后端课程 Module 5：可观测性与告警",
             "summary": "讲解可观测性基础、日志系统设计、指标监控、分布式追踪、Go 可观测性实战与告警值班，6 篇构建服务线上观测体系。",
-            "date_modified": "2026-10-10T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": []
-        },
-        {
-            "id": "https://friday-go.icu/courses/golang-backend/project",
-            "content_html": "从项目搭建、用户模块、文章模块、互动模块、统计模块到部署上线，6 篇完成一个完整 Go 后端项目的端到端实战。",
-            "url": "https://friday-go.icu/courses/golang-backend/project",
-            "title": "Go 后端课程：综合实战项目",
-            "summary": "从项目搭建、用户模块、文章模块、互动模块、统计模块到部署上线，6 篇完成一个完整 Go 后端项目的端到端实战。",
             "date_modified": "2026-10-10T00:00:00.000Z",
             "author": {
                 "name": "PFinal南丞",

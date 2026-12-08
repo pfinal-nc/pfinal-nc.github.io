@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-08T07:04:38.752Z</updated>
+    <updated>2026-12-08T23:30:31.237Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,23 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[TeamViewer CVE-2026-125690 复盘：Go 盘点远程桌面客户端版本]]></title>
+        <id>https://friday-go.icu/security/engineering/teamviewer-cve-2026-125690-client-version-inventory-go-2026</id>
+        <link href="https://friday-go.icu/security/engineering/teamviewer-cve-2026-125690-client-version-inventory-go-2026"/>
+        <updated>2026-12-09T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[TeamViewer 客户端爆出 CVSS 10.0 的漏洞链（CVE-2026-125690），未认证远程代码执行，公告细节暂不公开。本文拆开满分向量，解释为什么这次「扫端口」完全失效，并用 Go 写一个三平台版本采集器 + 分平台修复表判定，附 20,000 台清单 37ms 跑完的实测数据。]]></summary>
+        <content type="html"><![CDATA[TeamViewer 客户端爆出 CVSS 10.0 的漏洞链（CVE-2026-125690），未认证远程代码执行，公告细节暂不公开。本文拆开满分向量，解释为什么这次「扫端口」完全失效，并用 Go 写一个三平台版本采集器 + 分平台修复表判定，附 20,000 台清单 37ms 跑完的实测数据。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="security"/>
+        <category label="cve"/>
+        <category label="golang"/>
+        <category label="remote-access"/>
+        <category label="audit"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ADK Go v2 实战：用假模型跑 agent 循环，RAG 工具与依赖代价实测]]></title>
         <id>https://friday-go.icu/ai/adk-go-v2-agent-fake-model-rag-tool-benchmark-2026</id>
@@ -791,18 +808,6 @@
         <updated>2026-10-10T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[讲解可观测性基础、日志系统设计、指标监控、分布式追踪、Go 可观测性实战与告警值班，6 篇构建服务线上观测体系。]]></summary>
         <content type="html"><![CDATA[讲解可观测性基础、日志系统设计、指标监控、分布式追踪、Go 可观测性实战与告警值班，6 篇构建服务线上观测体系。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Go 后端课程：综合实战项目]]></title>
-        <id>https://friday-go.icu/courses/golang-backend/project</id>
-        <link href="https://friday-go.icu/courses/golang-backend/project"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[从项目搭建、用户模块、文章模块、互动模块、统计模块到部署上线，6 篇完成一个完整 Go 后端项目的端到端实战。]]></summary>
-        <content type="html"><![CDATA[从项目搭建、用户模块、文章模块、互动模块、统计模块到部署上线，6 篇完成一个完整 Go 后端项目的端到端实战。]]></content>
         <author>
             <name>PFinal南丞</name>
             <uri>https://friday-go.icu</uri>

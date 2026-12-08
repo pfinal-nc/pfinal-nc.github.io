@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Tue, 08 Dec 2026 07:04:38 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 23:30:31 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,19 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[TeamViewer CVE-2026-125690 复盘：Go 盘点远程桌面客户端版本]]></title>
+            <link>https://friday-go.icu/security/engineering/teamviewer-cve-2026-125690-client-version-inventory-go-2026</link>
+            <guid>https://friday-go.icu/security/engineering/teamviewer-cve-2026-125690-client-version-inventory-go-2026</guid>
+            <pubDate>Wed, 09 Dec 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[TeamViewer 客户端爆出 CVSS 10.0 的漏洞链（CVE-2026-125690），未认证远程代码执行，公告细节暂不公开。本文拆开满分向量，解释为什么这次「扫端口」完全失效，并用 Go 写一个三平台版本采集器 + 分平台修复表判定，附 20,000 台清单 37ms 跑完的实测数据。]]></description>
+            <content:encoded><![CDATA[TeamViewer 客户端爆出 CVSS 10.0 的漏洞链（CVE-2026-125690），未认证远程代码执行，公告细节暂不公开。本文拆开满分向量，解释为什么这次「扫端口」完全失效，并用 Go 写一个三平台版本采集器 + 分平台修复表判定，附 20,000 台清单 37ms 跑完的实测数据。]]></content:encoded>
+            <category>security</category>
+            <category>cve</category>
+            <category>golang</category>
+            <category>remote-access</category>
+            <category>audit</category>
+        </item>
         <item>
             <title><![CDATA[ADK Go v2 实战：用假模型跑 agent 循环，RAG 工具与依赖代价实测]]></title>
             <link>https://friday-go.icu/ai/adk-go-v2-agent-fake-model-rag-tool-benchmark-2026</link>
@@ -599,14 +612,6 @@
             <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[讲解可观测性基础、日志系统设计、指标监控、分布式追踪、Go 可观测性实战与告警值班，6 篇构建服务线上观测体系。]]></description>
             <content:encoded><![CDATA[讲解可观测性基础、日志系统设计、指标监控、分布式追踪、Go 可观测性实战与告警值班，6 篇构建服务线上观测体系。]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Go 后端课程：综合实战项目]]></title>
-            <link>https://friday-go.icu/courses/golang-backend/project</link>
-            <guid>https://friday-go.icu/courses/golang-backend/project</guid>
-            <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[从项目搭建、用户模块、文章模块、互动模块、统计模块到部署上线，6 篇完成一个完整 Go 后端项目的端到端实战。]]></description>
-            <content:encoded><![CDATA[从项目搭建、用户模块、文章模块、互动模块、统计模块到部署上线，6 篇完成一个完整 Go 后端项目的端到端实战。]]></content:encoded>
         </item>
     </channel>
 </rss>
