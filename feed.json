@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/dev/backend/golang/go-1-27-5-cve-2026-97050-json-memory-amplification-triage-2026",
+            "content_html": "2026-12-08 Go 1.27.5 / 1.26.12 修了 6 个标准库缺陷，5 个是资源耗尽。在 1.27.2 与 1.27.5 上实测：16KB 恶意 JSON 吃掉 1.53MB（95 倍），multipart 慢 7 倍、多分配 13.9 倍，附 30 毫秒扫 800 文件的 Go 分诊器。",
+            "url": "https://friday-go.icu/dev/backend/golang/go-1-27-5-cve-2026-97050-json-memory-amplification-triage-2026",
+            "title": "Go 1.27.5 安全更新实测：JSON 解码 95 倍内存放大与版本分诊器",
+            "summary": "2026-12-08 Go 1.27.5 / 1.26.12 修了 6 个标准库缺陷，5 个是资源耗尽。在 1.27.2 与 1.27.5 上实测：16KB 恶意 JSON 吃掉 1.53MB（95 倍），multipart 慢 7 倍、多分配 13.9 倍，附 30 毫秒扫 800 文件的 Go 分诊器。",
+            "date_modified": "2026-12-11T07:20:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "golang",
+                "security",
+                "cve",
+                "json",
+                "toolchain"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/devops/kueue-capacitybuffer-karpenter-capacity-aware-admission-go-preflight-2026",
             "content_html": "Kueue v0.21 新增 CapacityBuffer 准入检查，让队列等 Karpenter 把节点起来再放行作业。本文拆开等待流程与状态语义，给出 0.21 + 1.14 的可运行配置、8 条 wiring 规则与 600 份清单的 Go 预检实测，并解释「buffer 有位置」不等于「节点已就绪」。",
             "url": "https://friday-go.icu/devops/kueue-capacitybuffer-karpenter-capacity-aware-admission-go-preflight-2026",
@@ -888,19 +907,6 @@
             "url": "https://friday-go.icu/courses/golang-backend/module-3",
             "title": "Go 后端课程 Module 3：数据库与缓存实战",
             "summary": "讲解 MySQL 进阶、PostgreSQL 实战、Redis 缓存设计、ClickHouse OLAP、GORM/sqlx 及数据库优化，6 篇覆盖后端数据存储全链路。",
-            "date_modified": "2026-10-10T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": []
-        },
-        {
-            "id": "https://friday-go.icu/courses/golang-backend/module-4",
-            "content_html": "涵盖微服务架构设计、服务通信、服务发现注册、负载均衡、服务治理、配置中心与 API 网关，7 篇系统讲解 Go 微服务落地。",
-            "url": "https://friday-go.icu/courses/golang-backend/module-4",
-            "title": "Go 后端课程 Module 4：微服务架构与服务治理",
-            "summary": "涵盖微服务架构设计、服务通信、服务发现注册、负载均衡、服务治理、配置中心与 API 网关，7 篇系统讲解 Go 微服务落地。",
             "date_modified": "2026-10-10T00:00:00.000Z",
             "author": {
                 "name": "PFinal南丞",

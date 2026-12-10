@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-10T08:16:34.096Z</updated>
+    <updated>2026-12-10T23:26:53.992Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,23 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[Go 1.27.5 安全更新实测：JSON 解码 95 倍内存放大与版本分诊器]]></title>
+        <id>https://friday-go.icu/dev/backend/golang/go-1-27-5-cve-2026-97050-json-memory-amplification-triage-2026</id>
+        <link href="https://friday-go.icu/dev/backend/golang/go-1-27-5-cve-2026-97050-json-memory-amplification-triage-2026"/>
+        <updated>2026-12-11T07:20:00.000Z</updated>
+        <summary type="html"><![CDATA[2026-12-08 Go 1.27.5 / 1.26.12 修了 6 个标准库缺陷，5 个是资源耗尽。在 1.27.2 与 1.27.5 上实测：16KB 恶意 JSON 吃掉 1.53MB（95 倍），multipart 慢 7 倍、多分配 13.9 倍，附 30 毫秒扫 800 文件的 Go 分诊器。]]></summary>
+        <content type="html"><![CDATA[2026-12-08 Go 1.27.5 / 1.26.12 修了 6 个标准库缺陷，5 个是资源耗尽。在 1.27.2 与 1.27.5 上实测：16KB 恶意 JSON 吃掉 1.53MB（95 倍），multipart 慢 7 倍、多分配 13.9 倍，附 30 毫秒扫 800 文件的 Go 分诊器。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="golang"/>
+        <category label="security"/>
+        <category label="cve"/>
+        <category label="json"/>
+        <category label="toolchain"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Kueue × Karpenter CapacityBuffer：容量感知准入与 Go 预检器]]></title>
         <id>https://friday-go.icu/devops/kueue-capacitybuffer-karpenter-capacity-aware-admission-go-preflight-2026</id>
@@ -801,18 +818,6 @@
         <updated>2026-10-10T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[讲解 MySQL 进阶、PostgreSQL 实战、Redis 缓存设计、ClickHouse OLAP、GORM/sqlx 及数据库优化，6 篇覆盖后端数据存储全链路。]]></summary>
         <content type="html"><![CDATA[讲解 MySQL 进阶、PostgreSQL 实战、Redis 缓存设计、ClickHouse OLAP、GORM/sqlx 及数据库优化，6 篇覆盖后端数据存储全链路。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Go 后端课程 Module 4：微服务架构与服务治理]]></title>
-        <id>https://friday-go.icu/courses/golang-backend/module-4</id>
-        <link href="https://friday-go.icu/courses/golang-backend/module-4"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[涵盖微服务架构设计、服务通信、服务发现注册、负载均衡、服务治理、配置中心与 API 网关，7 篇系统讲解 Go 微服务落地。]]></summary>
-        <content type="html"><![CDATA[涵盖微服务架构设计、服务通信、服务发现注册、负载均衡、服务治理、配置中心与 API 网关，7 篇系统讲解 Go 微服务落地。]]></content>
         <author>
             <name>PFinal南丞</name>
             <uri>https://friday-go.icu</uri>

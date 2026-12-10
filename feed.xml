@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Thu, 10 Dec 2026 08:16:34 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 23:26:53 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,19 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Go 1.27.5 安全更新实测：JSON 解码 95 倍内存放大与版本分诊器]]></title>
+            <link>https://friday-go.icu/dev/backend/golang/go-1-27-5-cve-2026-97050-json-memory-amplification-triage-2026</link>
+            <guid>https://friday-go.icu/dev/backend/golang/go-1-27-5-cve-2026-97050-json-memory-amplification-triage-2026</guid>
+            <pubDate>Fri, 11 Dec 2026 07:20:00 GMT</pubDate>
+            <description><![CDATA[2026-12-08 Go 1.27.5 / 1.26.12 修了 6 个标准库缺陷，5 个是资源耗尽。在 1.27.2 与 1.27.5 上实测：16KB 恶意 JSON 吃掉 1.53MB（95 倍），multipart 慢 7 倍、多分配 13.9 倍，附 30 毫秒扫 800 文件的 Go 分诊器。]]></description>
+            <content:encoded><![CDATA[2026-12-08 Go 1.27.5 / 1.26.12 修了 6 个标准库缺陷，5 个是资源耗尽。在 1.27.2 与 1.27.5 上实测：16KB 恶意 JSON 吃掉 1.53MB（95 倍），multipart 慢 7 倍、多分配 13.9 倍，附 30 毫秒扫 800 文件的 Go 分诊器。]]></content:encoded>
+            <category>golang</category>
+            <category>security</category>
+            <category>cve</category>
+            <category>json</category>
+            <category>toolchain</category>
+        </item>
         <item>
             <title><![CDATA[Kueue × Karpenter CapacityBuffer：容量感知准入与 Go 预检器]]></title>
             <link>https://friday-go.icu/devops/kueue-capacitybuffer-karpenter-capacity-aware-admission-go-preflight-2026</link>
@@ -609,14 +622,6 @@
             <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[讲解 MySQL 进阶、PostgreSQL 实战、Redis 缓存设计、ClickHouse OLAP、GORM/sqlx 及数据库优化，6 篇覆盖后端数据存储全链路。]]></description>
             <content:encoded><![CDATA[讲解 MySQL 进阶、PostgreSQL 实战、Redis 缓存设计、ClickHouse OLAP、GORM/sqlx 及数据库优化，6 篇覆盖后端数据存储全链路。]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Go 后端课程 Module 4：微服务架构与服务治理]]></title>
-            <link>https://friday-go.icu/courses/golang-backend/module-4</link>
-            <guid>https://friday-go.icu/courses/golang-backend/module-4</guid>
-            <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[涵盖微服务架构设计、服务通信、服务发现注册、负载均衡、服务治理、配置中心与 API 网关，7 篇系统讲解 Go 微服务落地。]]></description>
-            <content:encoded><![CDATA[涵盖微服务架构设计、服务通信、服务发现注册、负载均衡、服务治理、配置中心与 API 网关，7 篇系统讲解 Go 微服务落地。]]></content:encoded>
         </item>
     </channel>
 </rss>
