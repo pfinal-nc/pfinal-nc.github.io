@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/devops/kueue-capacitybuffer-karpenter-capacity-aware-admission-go-preflight-2026",
+            "content_html": "Kueue v0.21 新增 CapacityBuffer 准入检查，让队列等 Karpenter 把节点起来再放行作业。本文拆开等待流程与状态语义，给出 0.21 + 1.14 的可运行配置、8 条 wiring 规则与 600 份清单的 Go 预检实测，并解释「buffer 有位置」不等于「节点已就绪」。",
+            "url": "https://friday-go.icu/devops/kueue-capacitybuffer-karpenter-capacity-aware-admission-go-preflight-2026",
+            "title": "Kueue × Karpenter CapacityBuffer：容量感知准入与 Go 预检器",
+            "summary": "Kueue v0.21 新增 CapacityBuffer 准入检查，让队列等 Karpenter 把节点起来再放行作业。本文拆开等待流程与状态语义，给出 0.21 + 1.14 的可运行配置、8 条 wiring 规则与 600 份清单的 Go 预检实测，并解释「buffer 有位置」不等于「节点已就绪」。",
+            "date_modified": "2026-12-10T07:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "devops",
+                "kubernetes",
+                "kueue",
+                "karpenter",
+                "golang"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/security/engineering/teamviewer-cve-2026-125690-client-version-inventory-go-2026",
             "content_html": "TeamViewer 客户端爆出 CVSS 10.0 的漏洞链（CVE-2026-125690），未认证远程代码执行，公告细节暂不公开。本文拆开满分向量，解释为什么这次「扫端口」完全失效，并用 Go 写一个三平台版本采集器 + 分平台修复表判定，附 20,000 台清单 37ms 跑完的实测数据。",
             "url": "https://friday-go.icu/security/engineering/teamviewer-cve-2026-125690-client-version-inventory-go-2026",
@@ -882,19 +901,6 @@
             "url": "https://friday-go.icu/courses/golang-backend/module-4",
             "title": "Go 后端课程 Module 4：微服务架构与服务治理",
             "summary": "涵盖微服务架构设计、服务通信、服务发现注册、负载均衡、服务治理、配置中心与 API 网关，7 篇系统讲解 Go 微服务落地。",
-            "date_modified": "2026-10-10T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": []
-        },
-        {
-            "id": "https://friday-go.icu/courses/golang-backend/module-5",
-            "content_html": "讲解可观测性基础、日志系统设计、指标监控、分布式追踪、Go 可观测性实战与告警值班，6 篇构建服务线上观测体系。",
-            "url": "https://friday-go.icu/courses/golang-backend/module-5",
-            "title": "Go 后端课程 Module 5：可观测性与告警",
-            "summary": "讲解可观测性基础、日志系统设计、指标监控、分布式追踪、Go 可观测性实战与告警值班，6 篇构建服务线上观测体系。",
             "date_modified": "2026-10-10T00:00:00.000Z",
             "author": {
                 "name": "PFinal南丞",

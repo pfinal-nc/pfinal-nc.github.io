@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-08T23:30:31.237Z</updated>
+    <updated>2026-12-10T06:25:07.283Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,23 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[Kueue × Karpenter CapacityBuffer：容量感知准入与 Go 预检器]]></title>
+        <id>https://friday-go.icu/devops/kueue-capacitybuffer-karpenter-capacity-aware-admission-go-preflight-2026</id>
+        <link href="https://friday-go.icu/devops/kueue-capacitybuffer-karpenter-capacity-aware-admission-go-preflight-2026"/>
+        <updated>2026-12-10T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Kueue v0.21 新增 CapacityBuffer 准入检查，让队列等 Karpenter 把节点起来再放行作业。本文拆开等待流程与状态语义，给出 0.21 + 1.14 的可运行配置、8 条 wiring 规则与 600 份清单的 Go 预检实测，并解释「buffer 有位置」不等于「节点已就绪」。]]></summary>
+        <content type="html"><![CDATA[Kueue v0.21 新增 CapacityBuffer 准入检查，让队列等 Karpenter 把节点起来再放行作业。本文拆开等待流程与状态语义，给出 0.21 + 1.14 的可运行配置、8 条 wiring 规则与 600 份清单的 Go 预检实测，并解释「buffer 有位置」不等于「节点已就绪」。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="devops"/>
+        <category label="kubernetes"/>
+        <category label="kueue"/>
+        <category label="karpenter"/>
+        <category label="golang"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[TeamViewer CVE-2026-125690 复盘：Go 盘点远程桌面客户端版本]]></title>
         <id>https://friday-go.icu/security/engineering/teamviewer-cve-2026-125690-client-version-inventory-go-2026</id>
@@ -796,18 +813,6 @@
         <updated>2026-10-10T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[涵盖微服务架构设计、服务通信、服务发现注册、负载均衡、服务治理、配置中心与 API 网关，7 篇系统讲解 Go 微服务落地。]]></summary>
         <content type="html"><![CDATA[涵盖微服务架构设计、服务通信、服务发现注册、负载均衡、服务治理、配置中心与 API 网关，7 篇系统讲解 Go 微服务落地。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Go 后端课程 Module 5：可观测性与告警]]></title>
-        <id>https://friday-go.icu/courses/golang-backend/module-5</id>
-        <link href="https://friday-go.icu/courses/golang-backend/module-5"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[讲解可观测性基础、日志系统设计、指标监控、分布式追踪、Go 可观测性实战与告警值班，6 篇构建服务线上观测体系。]]></summary>
-        <content type="html"><![CDATA[讲解可观测性基础、日志系统设计、指标监控、分布式追踪、Go 可观测性实战与告警值班，6 篇构建服务线上观测体系。]]></content>
         <author>
             <name>PFinal南丞</name>
             <uri>https://friday-go.icu</uri>
