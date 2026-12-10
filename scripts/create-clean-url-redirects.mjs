@@ -358,6 +358,20 @@ const redirectPages = [
   // 14.7 旧 /zh/python/ 目录前缀变体 → Python 新树
   { from: 'zh/python', to: '/dev/backend/python' },
   { from: 'zh/python/index', to: '/dev/backend/python' },
+
+  // 15. 2026-12-10 新增：从 GSC 90 天页面报告（按展示排序前 80）实测出的 3 条
+  //     "仍有曝光但线上 404" 的 URL。三条对应的真实文章都在线，属于路径迁移，
+  //     符合"同源新文章补 301"的原则（不是为已下线文章做软跳转）。
+  //     三者合计 287 次展示、平均排名 8.8~24.2，此前全部落在 404 页上白扔。
+  //
+  // 15.1 wails 教程系列段落页：旧前缀 dev/backend/wails-tutorial-series 已整体迁移到 golang 树下
+  //      （旧规则只覆盖了根路径 wails-tutorial-series，漏了 dev/backend 这个变体）
+  { from: 'dev/backend/wails-tutorial-series/01-installation', to: '/dev/backend/golang/wails/01-installation' },
+  // 15.2 /zh/ 语言前缀变体：正文只存在于 dev/backend/golang 树下
+  { from: 'zh/golang/Stop-The-World-其实没停下-Go-GC-的微暂停真相', to: '/dev/backend/golang/Stop-The-World-其实没停下-Go-GC-的微暂停真相' },
+  { from: 'zh/golang/Stop-The-World-其实没停下-Go-GC-的微暂停真相/index', to: '/dev/backend/golang/Stop-The-World-其实没停下-Go-GC-的微暂停真相' },
+  // 15.3 GoNavi 评测：文章被移到了根目录 /wails-gonavi-practice，旧的深路径仍被 Google 记着
+  { from: 'dev/backend/golang/wails/wails-gonavi-practice', to: '/wails-gonavi-practice' },
 ]
 
 /**
