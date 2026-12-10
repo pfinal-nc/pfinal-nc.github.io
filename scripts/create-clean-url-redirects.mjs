@@ -1,4 +1,4 @@
-import { existsSync, mkdirSync, writeFileSync } from 'fs'
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'fs'
 import { dirname, join } from 'path'
 import { fileURLToPath } from 'url'
 
@@ -360,6 +360,62 @@ const redirectPages = [
   { from: 'zh/python/index', to: '/dev/backend/python' },
 ]
 
+/**
+ * 从 dist 里读目标页的 <title> 与 <meta name="description">，供软跳转占位页复用。
+ *
+ * 背景：占位页原先的标题固定写成「重定向到 /xxx」，线上长这样：
+ *   <title>重定向到 /dev/backend/php/ThinkPHP近20年-中国Web开发的时代印记
+ * GSC 会把它当成正常页面收录并在 SERP 展示这个残标题，且没有摘要。
+ * 实测 /php/ThinkPHP-20-Years-of-Chinese-Web-Development 28 天拿到 405 次曝光、
+ * 0 次点击——曝光全浪费在这个「重定向到 ...」的标题上。
+ * 这不是排名问题，是文案问题：只要占位页用回目标文章的真实标题和摘要就能改善点击。
+ *
+ * 目标页可能是两种形态：文章页 dist/a/b.html，目录页 dist/a/b/index.html。
+ * 找不到（目标不存在或是首页）就返回 null，调用方回落到旧文案。
+ */
+function readTargetMeta(toPath) {
+  // 规则里的 to 是 URL 形态，空格会写成 %20（如 /Tools/Git%20基本操作）；
+  // 文件系统里是解码后的真实文件名，所以解析磁盘路径前必须先 decodeURIComponent。
+  let rel = toPath.replace(/^\//, '').replace(/\/$/, '')
+  try {
+    rel = decodeURIComponent(rel)
+  } catch {
+    // 非法百分号编码，保持原样继续尝试
+  }
+  const candidates = rel
+    ? [
+        join(distPath, rel + '.html'),
+        join(distPath, rel, 'index.html'),
+      ]
+    : [join(distPath, 'index.html')]
+
+  for (const file of candidates) {
+    if (!existsSync(file)) continue
+    let html = ''
+    try {
+      html = readFileSync(file, 'utf-8')
+    } catch {
+      continue
+    }
+
+    // 标题：去掉 VitePress 自动追加的站点后缀，避免占位页标题过长被截断
+    const rawTitle = (html.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || ''
+    const title = rawTitle
+      .replace(/\s*\|\s*PFinalClub\s*$/, '')
+      .replace(/\s+/g, ' ')
+      .trim()
+
+    // 摘要：属性顺序在不同版本里可能不同，两种写法都试
+    const desc =
+      (html.match(/<meta\s+name="description"\s+content="([^"]*)"/) || [])[1] ||
+      (html.match(/<meta\s+content="([^"]*)"\s+name="description"/) || [])[1] ||
+      ''
+
+    if (title) return { title, description: desc.trim() }
+  }
+  return null
+}
+
 function createRedirect(fromPath, toPath) {
   // 支持两种形式：
   // 1. fromPath 是目录名（如 'wails-tutorial-series'）→ 生成 dist/wails-tutorial-series/index.html
@@ -386,13 +442,22 @@ function createRedirect(fromPath, toPath) {
   //   2) noindex 会阻止 Google 跟随 meta refresh，重定向信号与 canonical 全部失效
   //   3) 旧 URL 永远无法通过重定向传递权重
   // 正确做法：只保留 meta refresh + canonical，Google 会跟随并把它当作重定向处理。
+  //
+  // 2026-12-10：标题与摘要复用目标文章的真实文案（见 readTargetMeta）。
+  // 仍不加 noindex，上面 2026-09-10 的结论不变。
+  const target = readTargetMeta(toPath)
+  const pageTitle = target?.title || `重定向到 ${toPath}`
+  const pageDescBlock = target?.description
+    ? `\n  <meta name="description" content="${target.description}">`
+    : ''
+
   const redirectHTML = `<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
+  <meta charset="utf-8">${pageDescBlock}
   <meta http-equiv="refresh" content="0; url=${toPath}">
   <link rel="canonical" href="${SITE_HOST}${toPath}">
-  <title>重定向到 ${toPath}</title>
+  <title>${pageTitle}</title>
 </head>
 <body>
   <script>window.location.replace("${toPath}");</script>
