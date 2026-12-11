@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Fri, 11 Dec 2026 01:27:29 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 23:30:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,19 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[MCP Skills 扩展实战：skills/list 渐进披露，Go 实测说明书瘦 97%]]></title>
+            <link>https://friday-go.icu/ai/mcp-skills-extension-skills-list-progressive-disclosure-go-2026</link>
+            <guid>https://friday-go.icu/ai/mcp-skills-extension-skills-list-progressive-disclosure-go-2026</guid>
+            <pubDate>Sat, 12 Dec 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[MCP Skills 扩展（SEP-2640）把工作流说明从 tool description 搬到 SKILL.md，用 skills/list 渐进披露、manifest 校验。本文用纯标准库 Go 实现三个方法，实测 40 个工具每轮上下文从 92KB 降到 21.7KB，附五组篡改实验与七个落地坑。]]></description>
+            <content:encoded><![CDATA[MCP Skills 扩展（SEP-2640）把工作流说明从 tool description 搬到 SKILL.md，用 skills/list 渐进披露、manifest 校验。本文用纯标准库 Go 实现三个方法，实测 40 个工具每轮上下文从 92KB 降到 21.7KB，附五组篡改实验与七个落地坑。]]></content:encoded>
+            <category>mcp</category>
+            <category>skills</category>
+            <category>go</category>
+            <category>ai-agent</category>
+            <category>protocol</category>
+        </item>
         <item>
             <title><![CDATA[Go 1.27.5 安全更新实测：JSON 解码 95 倍内存放大与版本分诊器]]></title>
             <link>https://friday-go.icu/dev/backend/golang/go-1-27-5-cve-2026-97050-json-memory-amplification-triage-2026</link>
@@ -614,14 +627,6 @@
             <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[涵盖 Web 框架选型、Gin 框架核心、RESTful API 设计、认证授权、中间件开发与 gRPC 入门，6 篇搭建 Go Web 服务端能力。]]></description>
             <content:encoded><![CDATA[涵盖 Web 框架选型、Gin 框架核心、RESTful API 设计、认证授权、中间件开发与 gRPC 入门，6 篇搭建 Go Web 服务端能力。]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Go 后端课程 Module 3：数据库与缓存实战]]></title>
-            <link>https://friday-go.icu/courses/golang-backend/module-3</link>
-            <guid>https://friday-go.icu/courses/golang-backend/module-3</guid>
-            <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[讲解 MySQL 进阶、PostgreSQL 实战、Redis 缓存设计、ClickHouse OLAP、GORM/sqlx 及数据库优化，6 篇覆盖后端数据存储全链路。]]></description>
-            <content:encoded><![CDATA[讲解 MySQL 进阶、PostgreSQL 实战、Redis 缓存设计、ClickHouse OLAP、GORM/sqlx 及数据库优化，6 篇覆盖后端数据存储全链路。]]></content:encoded>
         </item>
     </channel>
 </rss>

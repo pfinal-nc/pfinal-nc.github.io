@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/ai/mcp-skills-extension-skills-list-progressive-disclosure-go-2026",
+            "content_html": "MCP Skills 扩展（SEP-2640）把工作流说明从 tool description 搬到 SKILL.md，用 skills/list 渐进披露、manifest 校验。本文用纯标准库 Go 实现三个方法，实测 40 个工具每轮上下文从 92KB 降到 21.7KB，附五组篡改实验与七个落地坑。",
+            "url": "https://friday-go.icu/ai/mcp-skills-extension-skills-list-progressive-disclosure-go-2026",
+            "title": "MCP Skills 扩展实战：skills/list 渐进披露，Go 实测说明书瘦 97%",
+            "summary": "MCP Skills 扩展（SEP-2640）把工作流说明从 tool description 搬到 SKILL.md，用 skills/list 渐进披露、manifest 校验。本文用纯标准库 Go 实现三个方法，实测 40 个工具每轮上下文从 92KB 降到 21.7KB，附五组篡改实验与七个落地坑。",
+            "date_modified": "2026-12-12T07:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "mcp",
+                "skills",
+                "go",
+                "ai-agent",
+                "protocol"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/dev/backend/golang/go-1-27-5-cve-2026-97050-json-memory-amplification-triage-2026",
             "content_html": "2026-12-08 Go 1.27.5 / 1.26.12 修了 6 个标准库缺陷，5 个是资源耗尽。在 1.27.2 与 1.27.5 上实测：16KB 恶意 JSON 吃掉 1.53MB（95 倍），multipart 慢 7 倍、多分配 13.9 倍，附 30 毫秒扫 800 文件的 Go 分诊器。",
             "url": "https://friday-go.icu/dev/backend/golang/go-1-27-5-cve-2026-97050-json-memory-amplification-triage-2026",
@@ -894,19 +913,6 @@
             "url": "https://friday-go.icu/courses/golang-backend/module-2",
             "title": "Go 后端课程 Module 2：Web 框架与 API 设计",
             "summary": "涵盖 Web 框架选型、Gin 框架核心、RESTful API 设计、认证授权、中间件开发与 gRPC 入门，6 篇搭建 Go Web 服务端能力。",
-            "date_modified": "2026-10-10T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": []
-        },
-        {
-            "id": "https://friday-go.icu/courses/golang-backend/module-3",
-            "content_html": "讲解 MySQL 进阶、PostgreSQL 实战、Redis 缓存设计、ClickHouse OLAP、GORM/sqlx 及数据库优化，6 篇覆盖后端数据存储全链路。",
-            "url": "https://friday-go.icu/courses/golang-backend/module-3",
-            "title": "Go 后端课程 Module 3：数据库与缓存实战",
-            "summary": "讲解 MySQL 进阶、PostgreSQL 实战、Redis 缓存设计、ClickHouse OLAP、GORM/sqlx 及数据库优化，6 篇覆盖后端数据存储全链路。",
             "date_modified": "2026-10-10T00:00:00.000Z",
             "author": {
                 "name": "PFinal南丞",

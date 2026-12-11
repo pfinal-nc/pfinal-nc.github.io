@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-11T01:27:29.287Z</updated>
+    <updated>2026-12-11T23:30:54.172Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,23 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[MCP Skills 扩展实战：skills/list 渐进披露，Go 实测说明书瘦 97%]]></title>
+        <id>https://friday-go.icu/ai/mcp-skills-extension-skills-list-progressive-disclosure-go-2026</id>
+        <link href="https://friday-go.icu/ai/mcp-skills-extension-skills-list-progressive-disclosure-go-2026"/>
+        <updated>2026-12-12T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[MCP Skills 扩展（SEP-2640）把工作流说明从 tool description 搬到 SKILL.md，用 skills/list 渐进披露、manifest 校验。本文用纯标准库 Go 实现三个方法，实测 40 个工具每轮上下文从 92KB 降到 21.7KB，附五组篡改实验与七个落地坑。]]></summary>
+        <content type="html"><![CDATA[MCP Skills 扩展（SEP-2640）把工作流说明从 tool description 搬到 SKILL.md，用 skills/list 渐进披露、manifest 校验。本文用纯标准库 Go 实现三个方法，实测 40 个工具每轮上下文从 92KB 降到 21.7KB，附五组篡改实验与七个落地坑。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="mcp"/>
+        <category label="skills"/>
+        <category label="go"/>
+        <category label="ai-agent"/>
+        <category label="protocol"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Go 1.27.5 安全更新实测：JSON 解码 95 倍内存放大与版本分诊器]]></title>
         <id>https://friday-go.icu/dev/backend/golang/go-1-27-5-cve-2026-97050-json-memory-amplification-triage-2026</id>
@@ -806,18 +823,6 @@
         <updated>2026-10-10T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[涵盖 Web 框架选型、Gin 框架核心、RESTful API 设计、认证授权、中间件开发与 gRPC 入门，6 篇搭建 Go Web 服务端能力。]]></summary>
         <content type="html"><![CDATA[涵盖 Web 框架选型、Gin 框架核心、RESTful API 设计、认证授权、中间件开发与 gRPC 入门，6 篇搭建 Go Web 服务端能力。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Go 后端课程 Module 3：数据库与缓存实战]]></title>
-        <id>https://friday-go.icu/courses/golang-backend/module-3</id>
-        <link href="https://friday-go.icu/courses/golang-backend/module-3"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[讲解 MySQL 进阶、PostgreSQL 实战、Redis 缓存设计、ClickHouse OLAP、GORM/sqlx 及数据库优化，6 篇覆盖后端数据存储全链路。]]></summary>
-        <content type="html"><![CDATA[讲解 MySQL 进阶、PostgreSQL 实战、Redis 缓存设计、ClickHouse OLAP、GORM/sqlx 及数据库优化，6 篇覆盖后端数据存储全链路。]]></content>
         <author>
             <name>PFinal南丞</name>
             <uri>https://friday-go.icu</uri>
