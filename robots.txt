@@ -41,8 +41,14 @@ User-agent: Yandex
 Allow: /
 
 # Sitemap location
+# 2026-12-11：暂时只声明 sitemap.xml 一条。
+# GSC 从 12/3 起对 sitemap.xml 与 sitemap_index.xml 两条都报「无法抓取 / 已发现网页 0」，
+# 但站点侧实测两条都是 200、content-type 正确、XML 结构合法、Googlebot UA 可取到，
+# 且 12/9 用「网址检查」对 sitemap.xml 实时抓取返回「网页可以编入索引」。
+# 已判定为 Google 侧读取子系统问题，不是仓库故障。
+# 这里去掉 index 声明做对照：排除「两条声明互相干扰」这一变量，观察 48 小时读取时间是否刷新。
+# 若恢复，则保持单条声明；若仍失败，说明与声明条数无关，可把 index 声明加回。
 Sitemap: https://friday-go.icu/sitemap.xml
-Sitemap: https://friday-go.icu/sitemap_index.xml
 
 # AI crawlers（GEO 优化，允许抓取正文）
 User-agent: GPTBot
