@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/security/engineering/vite-cve-2026-140097-dev-server-rce-go-scanner-2026",
+            "content_html": "Vite 的虚拟模块把 URL 里的字符串直接拼进生成的 JS，一个请求就能让 dev server 读任意文件并走到服务端求值。本文按官方 GHSA 复现整条链，实测 6/7/8 三个分支的版本分界、Rolldown 版本陷阱，并用 Go 写一个不依赖版本号的行为探测器。",
+            "url": "https://friday-go.icu/security/engineering/vite-cve-2026-140097-dev-server-rce-go-scanner-2026",
+            "title": "Vite CVE-2026-140097：dev server RCE 与 Go 暴露面扫描",
+            "summary": "Vite 的虚拟模块把 URL 里的字符串直接拼进生成的 JS，一个请求就能让 dev server 读任意文件并走到服务端求值。本文按官方 GHSA 复现整条链，实测 6/7/8 三个分支的版本分界、Rolldown 版本陷阱，并用 Go 写一个不依赖版本号的行为探测器。",
+            "date_modified": "2026-12-13T07:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "vite",
+                "cve",
+                "security",
+                "go",
+                "dev-server"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/ai/mcp-skills-extension-skills-list-progressive-disclosure-go-2026",
             "content_html": "MCP Skills 扩展（SEP-2640）把工作流说明从 tool description 搬到 SKILL.md，用 skills/list 渐进披露、manifest 校验。本文用纯标准库 Go 实现三个方法，实测 40 个工具每轮上下文从 92KB 降到 21.7KB，附五组篡改实验与七个落地坑。",
             "url": "https://friday-go.icu/ai/mcp-skills-extension-skills-list-progressive-disclosure-go-2026",
@@ -900,19 +919,6 @@
             "url": "https://friday-go.icu/courses/golang-backend/module-1",
             "title": "Go 后端课程 Module 1：语言核心与内存管理",
             "summary": "覆盖 Go 内存管理与分配、并发编程核心与模式、GC 机制调优、性能分析及 Go 1.23+ 新特性，6 篇循序渐进打牢 Go 后端语言基础。",
-            "date_modified": "2026-10-10T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": []
-        },
-        {
-            "id": "https://friday-go.icu/courses/golang-backend/module-2",
-            "content_html": "涵盖 Web 框架选型、Gin 框架核心、RESTful API 设计、认证授权、中间件开发与 gRPC 入门，6 篇搭建 Go Web 服务端能力。",
-            "url": "https://friday-go.icu/courses/golang-backend/module-2",
-            "title": "Go 后端课程 Module 2：Web 框架与 API 设计",
-            "summary": "涵盖 Web 框架选型、Gin 框架核心、RESTful API 设计、认证授权、中间件开发与 gRPC 入门，6 篇搭建 Go Web 服务端能力。",
             "date_modified": "2026-10-10T00:00:00.000Z",
             "author": {
                 "name": "PFinal南丞",

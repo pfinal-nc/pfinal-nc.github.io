@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Fri, 11 Dec 2026 23:30:54 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 23:34:13 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,19 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Vite CVE-2026-140097：dev server RCE 与 Go 暴露面扫描]]></title>
+            <link>https://friday-go.icu/security/engineering/vite-cve-2026-140097-dev-server-rce-go-scanner-2026</link>
+            <guid>https://friday-go.icu/security/engineering/vite-cve-2026-140097-dev-server-rce-go-scanner-2026</guid>
+            <pubDate>Sun, 13 Dec 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[Vite 的虚拟模块把 URL 里的字符串直接拼进生成的 JS，一个请求就能让 dev server 读任意文件并走到服务端求值。本文按官方 GHSA 复现整条链，实测 6/7/8 三个分支的版本分界、Rolldown 版本陷阱，并用 Go 写一个不依赖版本号的行为探测器。]]></description>
+            <content:encoded><![CDATA[Vite 的虚拟模块把 URL 里的字符串直接拼进生成的 JS，一个请求就能让 dev server 读任意文件并走到服务端求值。本文按官方 GHSA 复现整条链，实测 6/7/8 三个分支的版本分界、Rolldown 版本陷阱，并用 Go 写一个不依赖版本号的行为探测器。]]></content:encoded>
+            <category>vite</category>
+            <category>cve</category>
+            <category>security</category>
+            <category>go</category>
+            <category>dev-server</category>
+        </item>
         <item>
             <title><![CDATA[MCP Skills 扩展实战：skills/list 渐进披露，Go 实测说明书瘦 97%]]></title>
             <link>https://friday-go.icu/ai/mcp-skills-extension-skills-list-progressive-disclosure-go-2026</link>
@@ -619,14 +632,6 @@
             <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[覆盖 Go 内存管理与分配、并发编程核心与模式、GC 机制调优、性能分析及 Go 1.23+ 新特性，6 篇循序渐进打牢 Go 后端语言基础。]]></description>
             <content:encoded><![CDATA[覆盖 Go 内存管理与分配、并发编程核心与模式、GC 机制调优、性能分析及 Go 1.23+ 新特性，6 篇循序渐进打牢 Go 后端语言基础。]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Go 后端课程 Module 2：Web 框架与 API 设计]]></title>
-            <link>https://friday-go.icu/courses/golang-backend/module-2</link>
-            <guid>https://friday-go.icu/courses/golang-backend/module-2</guid>
-            <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[涵盖 Web 框架选型、Gin 框架核心、RESTful API 设计、认证授权、中间件开发与 gRPC 入门，6 篇搭建 Go Web 服务端能力。]]></description>
-            <content:encoded><![CDATA[涵盖 Web 框架选型、Gin 框架核心、RESTful API 设计、认证授权、中间件开发与 gRPC 入门，6 篇搭建 Go Web 服务端能力。]]></content:encoded>
         </item>
     </channel>
 </rss>

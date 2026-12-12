@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-11T23:30:54.172Z</updated>
+    <updated>2026-12-12T23:34:13.367Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,23 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[Vite CVE-2026-140097：dev server RCE 与 Go 暴露面扫描]]></title>
+        <id>https://friday-go.icu/security/engineering/vite-cve-2026-140097-dev-server-rce-go-scanner-2026</id>
+        <link href="https://friday-go.icu/security/engineering/vite-cve-2026-140097-dev-server-rce-go-scanner-2026"/>
+        <updated>2026-12-13T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Vite 的虚拟模块把 URL 里的字符串直接拼进生成的 JS，一个请求就能让 dev server 读任意文件并走到服务端求值。本文按官方 GHSA 复现整条链，实测 6/7/8 三个分支的版本分界、Rolldown 版本陷阱，并用 Go 写一个不依赖版本号的行为探测器。]]></summary>
+        <content type="html"><![CDATA[Vite 的虚拟模块把 URL 里的字符串直接拼进生成的 JS，一个请求就能让 dev server 读任意文件并走到服务端求值。本文按官方 GHSA 复现整条链，实测 6/7/8 三个分支的版本分界、Rolldown 版本陷阱，并用 Go 写一个不依赖版本号的行为探测器。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="vite"/>
+        <category label="cve"/>
+        <category label="security"/>
+        <category label="go"/>
+        <category label="dev-server"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MCP Skills 扩展实战：skills/list 渐进披露，Go 实测说明书瘦 97%]]></title>
         <id>https://friday-go.icu/ai/mcp-skills-extension-skills-list-progressive-disclosure-go-2026</id>
@@ -811,18 +828,6 @@
         <updated>2026-10-10T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[覆盖 Go 内存管理与分配、并发编程核心与模式、GC 机制调优、性能分析及 Go 1.23+ 新特性，6 篇循序渐进打牢 Go 后端语言基础。]]></summary>
         <content type="html"><![CDATA[覆盖 Go 内存管理与分配、并发编程核心与模式、GC 机制调优、性能分析及 Go 1.23+ 新特性，6 篇循序渐进打牢 Go 后端语言基础。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Go 后端课程 Module 2：Web 框架与 API 设计]]></title>
-        <id>https://friday-go.icu/courses/golang-backend/module-2</id>
-        <link href="https://friday-go.icu/courses/golang-backend/module-2"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[涵盖 Web 框架选型、Gin 框架核心、RESTful API 设计、认证授权、中间件开发与 gRPC 入门，6 篇搭建 Go Web 服务端能力。]]></summary>
-        <content type="html"><![CDATA[涵盖 Web 框架选型、Gin 框架核心、RESTful API 设计、认证授权、中间件开发与 gRPC 入门，6 篇搭建 Go Web 服务端能力。]]></content>
         <author>
             <name>PFinal南丞</name>
             <uri>https://friday-go.icu</uri>
