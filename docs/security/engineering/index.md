@@ -185,6 +185,7 @@ Go 语言因其高性能和简洁语法在后端开发中广受欢迎，但安�
 
 > 按发布时间倒序，包含此前未列入导航的文章。
 
+- [Vite CVE-2026-140097：dev server 暴露面 RCE 与 Go 行为探测](/security/engineering/vite-cve-2026-140097-dev-server-rce-go-scanner-2026) — 2026-12-13
 - [TeamViewer CVE-2026-125690 复盘：满分漏洞链与 Go 三平台客户端版本盘点](/security/engineering/teamviewer-cve-2026-125690-client-version-inventory-go-2026) — 2026-12-09
 - [G.SKILL 官网下载链被劫持：签名 Electron 应用 app.asar 篡改与 Go 巡检](/security/engineering/gskill-download-hijack-asar-tamper-signed-electron-go-audit-2026) — 2026-12-05
 - [Cisco Expressway CVE-2026-76466：Go 盘点集群口暴露与入侵痕迹](/security/engineering/cisco-expressway-cve-2026-76466-cluster-port-exposure-go-audit-2026) — 2026-12-01
