@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Sat, 12 Dec 2026 23:34:13 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 23:33:11 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,19 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[AWS ELB for Envoy GA：bootstrap 白名单与 Go 预检器]]></title>
+            <link>https://friday-go.icu/devops/aws-elb-for-envoy-ga-bootstrap-whitelist-go-preflight-2026</link>
+            <guid>https://friday-go.icu/devops/aws-elb-for-envoy-ga-bootstrap-whitelist-go-preflight-2026</guid>
+            <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[AWS 把 Envoy 做成托管负载均衡，12 月 GA。它只接受 9 个 bootstrap 顶层字段，还拒掉 file/stdout/stderr 三种日志器和动态模块，drain 固定在 60 秒。本文拆三道校验门禁，附 Go 预检器与 15 组夹具实测。]]></description>
+            <content:encoded><![CDATA[AWS 把 Envoy 做成托管负载均衡，12 月 GA。它只接受 9 个 bootstrap 顶层字段，还拒掉 file/stdout/stderr 三种日志器和动态模块，drain 固定在 60 秒。本文拆三道校验门禁，附 Go 预检器与 15 组夹具实测。]]></content:encoded>
+            <category>aws</category>
+            <category>envoy</category>
+            <category>devops</category>
+            <category>go</category>
+            <category>load-balancer</category>
+        </item>
         <item>
             <title><![CDATA[Vite CVE-2026-140097：dev server RCE 与 Go 暴露面扫描]]></title>
             <link>https://friday-go.icu/security/engineering/vite-cve-2026-140097-dev-server-rce-go-scanner-2026</link>
@@ -624,14 +637,6 @@
             <description><![CDATA[Next.js CVE-2026-94545（CVSS 9.5 Critical）存在于 OG 社交分享图生成接口，未认证攻击者可触发远程代码执行。单个组成漏洞仅为中等严重度，组合后却形成从外部 HTTP 请求直达内存破坏的完整攻击链。本文剖析漏洞成因、影响版本与运行条件，拆解 ROP 链构造过程与利用步骤，并给出升级修复与防护建议。]]></description>
             <content:encoded><![CDATA[Next.js CVE-2026-94545（CVSS 9.5 Critical）存在于 OG 社交分享图生成接口，未认证攻击者可触发远程代码执行。单个组成漏洞仅为中等严重度，组合后却形成从外部 HTTP 请求直达内存破坏的完整攻击链。本文剖析漏洞成因、影响版本与运行条件，拆解 ROP 链构造过程与利用步骤，并给出升级修复与防护建议。]]></content:encoded>
             <category>security</category>
-        </item>
-        <item>
-            <title><![CDATA[Go 后端课程 Module 1：语言核心与内存管理]]></title>
-            <link>https://friday-go.icu/courses/golang-backend/module-1</link>
-            <guid>https://friday-go.icu/courses/golang-backend/module-1</guid>
-            <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[覆盖 Go 内存管理与分配、并发编程核心与模式、GC 机制调优、性能分析及 Go 1.23+ 新特性，6 篇循序渐进打牢 Go 后端语言基础。]]></description>
-            <content:encoded><![CDATA[覆盖 Go 内存管理与分配、并发编程核心与模式、GC 机制调优、性能分析及 Go 1.23+ 新特性，6 篇循序渐进打牢 Go 后端语言基础。]]></content:encoded>
         </item>
     </channel>
 </rss>

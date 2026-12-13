@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/devops/aws-elb-for-envoy-ga-bootstrap-whitelist-go-preflight-2026",
+            "content_html": "AWS 把 Envoy 做成托管负载均衡，12 月 GA。它只接受 9 个 bootstrap 顶层字段，还拒掉 file/stdout/stderr 三种日志器和动态模块，drain 固定在 60 秒。本文拆三道校验门禁，附 Go 预检器与 15 组夹具实测。",
+            "url": "https://friday-go.icu/devops/aws-elb-for-envoy-ga-bootstrap-whitelist-go-preflight-2026",
+            "title": "AWS ELB for Envoy GA：bootstrap 白名单与 Go 预检器",
+            "summary": "AWS 把 Envoy 做成托管负载均衡，12 月 GA。它只接受 9 个 bootstrap 顶层字段，还拒掉 file/stdout/stderr 三种日志器和动态模块，drain 固定在 60 秒。本文拆三道校验门禁，附 Go 预检器与 15 组夹具实测。",
+            "date_modified": "2026-12-14T07:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "aws",
+                "envoy",
+                "devops",
+                "go",
+                "load-balancer"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/security/engineering/vite-cve-2026-140097-dev-server-rce-go-scanner-2026",
             "content_html": "Vite 的虚拟模块把 URL 里的字符串直接拼进生成的 JS，一个请求就能让 dev server 读任意文件并走到服务端求值。本文按官方 GHSA 复现整条链，实测 6/7/8 三个分支的版本分界、Rolldown 版本陷阱，并用 Go 写一个不依赖版本号的行为探测器。",
             "url": "https://friday-go.icu/security/engineering/vite-cve-2026-140097-dev-server-rce-go-scanner-2026",
@@ -912,19 +931,6 @@
             "tags": [
                 "security"
             ]
-        },
-        {
-            "id": "https://friday-go.icu/courses/golang-backend/module-1",
-            "content_html": "覆盖 Go 内存管理与分配、并发编程核心与模式、GC 机制调优、性能分析及 Go 1.23+ 新特性，6 篇循序渐进打牢 Go 后端语言基础。",
-            "url": "https://friday-go.icu/courses/golang-backend/module-1",
-            "title": "Go 后端课程 Module 1：语言核心与内存管理",
-            "summary": "覆盖 Go 内存管理与分配、并发编程核心与模式、GC 机制调优、性能分析及 Go 1.23+ 新特性，6 篇循序渐进打牢 Go 后端语言基础。",
-            "date_modified": "2026-10-10T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": []
         }
     ]
 }

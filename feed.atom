@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-12T23:34:13.367Z</updated>
+    <updated>2026-12-13T23:33:11.846Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,23 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[AWS ELB for Envoy GA：bootstrap 白名单与 Go 预检器]]></title>
+        <id>https://friday-go.icu/devops/aws-elb-for-envoy-ga-bootstrap-whitelist-go-preflight-2026</id>
+        <link href="https://friday-go.icu/devops/aws-elb-for-envoy-ga-bootstrap-whitelist-go-preflight-2026"/>
+        <updated>2026-12-14T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[AWS 把 Envoy 做成托管负载均衡，12 月 GA。它只接受 9 个 bootstrap 顶层字段，还拒掉 file/stdout/stderr 三种日志器和动态模块，drain 固定在 60 秒。本文拆三道校验门禁，附 Go 预检器与 15 组夹具实测。]]></summary>
+        <content type="html"><![CDATA[AWS 把 Envoy 做成托管负载均衡，12 月 GA。它只接受 9 个 bootstrap 顶层字段，还拒掉 file/stdout/stderr 三种日志器和动态模块，drain 固定在 60 秒。本文拆三道校验门禁，附 Go 预检器与 15 组夹具实测。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="aws"/>
+        <category label="envoy"/>
+        <category label="devops"/>
+        <category label="go"/>
+        <category label="load-balancer"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Vite CVE-2026-140097：dev server RCE 与 Go 暴露面扫描]]></title>
         <id>https://friday-go.icu/security/engineering/vite-cve-2026-140097-dev-server-rce-go-scanner-2026</id>
@@ -820,17 +837,5 @@
             <uri>https://friday-go.icu</uri>
         </author>
         <category label="security"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Go 后端课程 Module 1：语言核心与内存管理]]></title>
-        <id>https://friday-go.icu/courses/golang-backend/module-1</id>
-        <link href="https://friday-go.icu/courses/golang-backend/module-1"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[覆盖 Go 内存管理与分配、并发编程核心与模式、GC 机制调优、性能分析及 Go 1.23+ 新特性，6 篇循序渐进打牢 Go 后端语言基础。]]></summary>
-        <content type="html"><![CDATA[覆盖 Go 内存管理与分配、并发编程核心与模式、GC 机制调优、性能分析及 Go 1.23+ 新特性，6 篇循序渐进打牢 Go 后端语言基础。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
     </entry>
 </feed>
