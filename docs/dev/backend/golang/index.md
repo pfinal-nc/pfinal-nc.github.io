@@ -219,6 +219,7 @@ tags:
 
 > 按发布时间倒序，包含此前未列入导航的文章。
 
+- [qdrant golang 客户端 v1.20.5：Serverless 接入与重试语义修正实测](/dev/backend/golang/qdrant-go-client-1-20-5-serverless-retry-deadline-2026) — 2026-12-15
 - [Go 1.27.5 安全更新实测：JSON 解码 95 倍内存放大与版本分诊器](/dev/backend/golang/go-1-27-5-cve-2026-97050-json-memory-amplification-triage-2026) — 2026-12-11
 - [Wails v3 迁移实战：v2 进维护期后，Go 桌面应用怎么改](/dev/backend/golang/wails-v3-migration-v2-maintenance-go-desktop-2026) — 2026-12-07
 - [TinyGo 0.45 实测：reflect 补齐后 Go 跑 WASM 与 MCU 的代价](/dev/backend/golang/tinygo-0-45-reflect-wasm-mcu-benchmark-2026) — 2026-12-03
