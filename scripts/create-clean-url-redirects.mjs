@@ -372,6 +372,28 @@ const redirectPages = [
   { from: 'zh/golang/Stop-The-World-其实没停下-Go-GC-的微暂停真相/index', to: '/dev/backend/golang/Stop-The-World-其实没停下-Go-GC-的微暂停真相' },
   // 15.3 GoNavi 评测：文章被移到了根目录 /wails-gonavi-practice，旧的深路径仍被 Google 记着
   { from: 'dev/backend/golang/wails/wails-gonavi-practice', to: '/wails-gonavi-practice' },
+
+  // 16. 2026-12-14 新增：清理 /zh/ 语言前缀与旧顶层目录的残留变体
+  //     依据：对 GSC「未找到(404)」79 条与「网页会自动重定向」31 条逐条 curl 实测
+  //     （明细 reports/not-found-pages-clean-20261214.json / redirected-pages-clean-20261214.json）。
+  //     实测发现：主路径已能命中占位页（200 + canonical 指向新文），只有 /zh/ 前缀
+  //     和旧 .html 结尾的变体仍是 404——同一篇文章的路径变体，符合"同源补 301"原则。
+  //     其余 50 余条 404 属已下线旧课程/垃圾爬虫路径，按纪律保留 404，不在此补跳转。
+  //
+  // 16.1 /zh/工具/Qwen 变体 → thinking/notes 真实文章（与 工具/Qwen 规则同一目标）
+  { from: 'zh/工具/Qwen', to: '/thinking/notes/Qwen%20Code%2030个使用小技巧' },
+  { from: 'zh/工具/Qwen/index', to: '/thinking/notes/Qwen%20Code%2030个使用小技巧' },
+  // 16.2 /zh/工具 目录根 → Tools 目录首页
+  { from: 'zh/工具', to: '/Tools/' },
+  // 16.3 旧英文 MCP 教程 slug 的 /zh/ 变体（正文现存于中文 slug，见 13.3）
+  { from: 'zh/golang/Quick-Start-to-MCP-Server-Development-in-VSCode', to: '/dev/backend/golang/VS%20Code%20中%20MCP%20服务器的开发者快速入门' },
+  { from: 'zh/golang/Quick-Start-to-MCP-Server-Development-in-VSCode/index', to: '/dev/backend/golang/VS%20Code%20中%20MCP%20服务器的开发者快速入门' },
+  // 16.4 早期博客遗留的 .html 结尾 slug → RAG 新文
+  //      注意：生成器统一给 from 追加 ".html"，所以这里 from 不能再写 .html，
+  //      否则会产出 xxx.html.html，GitHub Pages 不会把 /xxx.html 映射过去。
+  { from: 'zh/golang/Golang实现RAG系统-从OpenAI到向量数据库', to: '/ai/rag-system-architecture' },
+  // 16.5 旧 /PHP/ 顶层目录英文长 slug → 现存 PHP Function Calling 文章
+  { from: 'PHP/Making-Local-LLMs-Support-Function-Calling-Like-OpenAI-PHP-Async-Implementation', to: '/dev/backend/php/让%20Qwen3%20和%20Deepseek%20懂%20Function%20Calling-PHP篇-opt' },
 ]
 
 /**
