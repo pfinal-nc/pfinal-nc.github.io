@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-14T02:34:16.018Z</updated>
+    <updated>2026-12-15T05:10:28.347Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,23 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[qdrant golang 客户端 v1.20.5：Serverless 接入与重试语义修正实测]]></title>
+        <id>https://friday-go.icu/dev/backend/golang/qdrant-go-client-1-20-5-serverless-retry-deadline-2026</id>
+        <link href="https://friday-go.icu/dev/backend/golang/qdrant-go-client-1-20-5-serverless-retry-deadline-2026"/>
+        <updated>2026-12-15T07:10:00.000Z</updated>
+        <summary type="html"><![CDATA[qdrant go-client 48 小时内发了 v1.20.4 与 v1.20.5：前者加 Serverless 客户端，后者修重试在 deadline 上的错误归类。我用官方 1.20.3 服务端和假 gRPC 服务复现两处改动，给出连接池、批量写入的真实数字。]]></summary>
+        <content type="html"><![CDATA[qdrant go-client 48 小时内发了 v1.20.4 与 v1.20.5：前者加 Serverless 客户端，后者修重试在 deadline 上的错误归类。我用官方 1.20.3 服务端和假 gRPC 服务复现两处改动，给出连接池、批量写入的真实数字。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="golang"/>
+        <category label="qdrant"/>
+        <category label="vector-database"/>
+        <category label="grpc"/>
+        <category label="serverless"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[AWS ELB for Envoy GA：bootstrap 白名单与 Go 预检器]]></title>
         <id>https://friday-go.icu/devops/aws-elb-for-envoy-ga-bootstrap-whitelist-go-preflight-2026</id>
@@ -824,18 +841,5 @@
         </author>
         <category label="security"/>
         <category label="ai"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Next.js CVE-2026-94545 解剖：一条查询参数打进 ROP 链的 9.5 分 RCE]]></title>
-        <id>https://friday-go.icu/security/offensive/nextjs-cve-2026-94545-og-image-rce-2026</id>
-        <link href="https://friday-go.icu/security/offensive/nextjs-cve-2026-94545-og-image-rce-2026"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Next.js CVE-2026-94545（CVSS 9.5 Critical）存在于 OG 社交分享图生成接口，未认证攻击者可触发远程代码执行。单个组成漏洞仅为中等严重度，组合后却形成从外部 HTTP 请求直达内存破坏的完整攻击链。本文剖析漏洞成因、影响版本与运行条件，拆解 ROP 链构造过程与利用步骤，并给出升级修复与防护建议。]]></summary>
-        <content type="html"><![CDATA[Next.js CVE-2026-94545（CVSS 9.5 Critical）存在于 OG 社交分享图生成接口，未认证攻击者可触发远程代码执行。单个组成漏洞仅为中等严重度，组合后却形成从外部 HTTP 请求直达内存破坏的完整攻击链。本文剖析漏洞成因、影响版本与运行条件，拆解 ROP 链构造过程与利用步骤，并给出升级修复与防护建议。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-        <category label="security"/>
     </entry>
 </feed>
