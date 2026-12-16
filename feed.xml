@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Tue, 15 Dec 2026 05:10:28 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 01:19:23 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,19 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Ollama Go SDK v0.40.22：流截断检测与 RAG 入库防污染实战]]></title>
+            <link>https://friday-go.icu/ai/ollama-go-sdk-0-40-22-stream-truncation-rag-ingestion-2026</link>
+            <guid>https://friday-go.icu/ai/ollama-go-sdk-0-40-22-stream-truncation-rag-ingestion-2026</guid>
+            <pubDate>Wed, 16 Dec 2026 07:10:00 GMT</pubDate>
+            <description><![CDATA[Ollama v0.40.22 修了一个不显眼但要命的问题：HTTP 200 但流里没有 done 的响应，Go SDK 以前当成功返回。我用假服务端造了七种流形态，在两版 SDK 上对照跑，v0.40.21 的 20 次截断全部静默入库，v0.40.22 全部报错。]]></description>
+            <content:encoded><![CDATA[Ollama v0.40.22 修了一个不显眼但要命的问题：HTTP 200 但流里没有 done 的响应，Go SDK 以前当成功返回。我用假服务端造了七种流形态，在两版 SDK 上对照跑，v0.40.21 的 20 次截断全部静默入库，v0.40.22 全部报错。]]></content:encoded>
+            <category>ai</category>
+            <category>ollama</category>
+            <category>go</category>
+            <category>rag</category>
+            <category>llm</category>
+        </item>
         <item>
             <title><![CDATA[qdrant golang 客户端 v1.20.5：Serverless 接入与重试语义修正实测]]></title>
             <link>https://friday-go.icu/dev/backend/golang/qdrant-go-client-1-20-5-serverless-retry-deadline-2026</link>
@@ -631,16 +644,6 @@
             <content:encoded><![CDATA[Atlassian CVE-2026-21589（CVSS 9.3）影响 Bitbucket、Confluence、Jira 等全线 Data Center 产品：未认证攻击者可读取应用 web 根目录下任意文件。漏洞披露后数小时内蜜罐即观测到真实攻击流量。本文拆解漏洞成因、受影响产品范围与 PoC 利用路径，并梳理 PoC 公开后 24 小时内的在野利用情况与应急修复要点。]]></content:encoded>
             <category>security</category>
             <category>devops</category>
-        </item>
-        <item>
-            <title><![CDATA[MCP 协议跳转攻击解析：当智能体开始信任智能体]]></title>
-            <link>https://friday-go.icu/security/offensive/mcp-protocol-hopping-agent-trust-chain-2026</link>
-            <guid>https://friday-go.icu/security/offensive/mcp-protocol-hopping-agent-trust-chain-2026</guid>
-            <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[深度解析 MCP 协议跳转（protocol hopping）攻击：攻击者如何利用智能体间的信任链与协议间授权丢失实现横向移动，附 Go 代码层面的 SSRF 防护实现与零信任加固清单。]]></description>
-            <content:encoded><![CDATA[深度解析 MCP 协议跳转（protocol hopping）攻击：攻击者如何利用智能体间的信任链与协议间授权丢失实现横向移动，附 Go 代码层面的 SSRF 防护实现与零信任加固清单。]]></content:encoded>
-            <category>security</category>
-            <category>ai</category>
         </item>
     </channel>
 </rss>

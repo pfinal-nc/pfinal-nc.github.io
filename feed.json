@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/ai/ollama-go-sdk-0-40-22-stream-truncation-rag-ingestion-2026",
+            "content_html": "Ollama v0.40.22 修了一个不显眼但要命的问题：HTTP 200 但流里没有 done 的响应，Go SDK 以前当成功返回。我用假服务端造了七种流形态，在两版 SDK 上对照跑，v0.40.21 的 20 次截断全部静默入库，v0.40.22 全部报错。",
+            "url": "https://friday-go.icu/ai/ollama-go-sdk-0-40-22-stream-truncation-rag-ingestion-2026",
+            "title": "Ollama Go SDK v0.40.22：流截断检测与 RAG 入库防污染实战",
+            "summary": "Ollama v0.40.22 修了一个不显眼但要命的问题：HTTP 200 但流里没有 done 的响应，Go SDK 以前当成功返回。我用假服务端造了七种流形态，在两版 SDK 上对照跑，v0.40.21 的 20 次截断全部静默入库，v0.40.22 全部报错。",
+            "date_modified": "2026-12-16T07:10:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "ai",
+                "ollama",
+                "go",
+                "rag",
+                "llm"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/dev/backend/golang/qdrant-go-client-1-20-5-serverless-retry-deadline-2026",
             "content_html": "qdrant go-client 48 小时内发了 v1.20.4 与 v1.20.5：前者加 Serverless 客户端，后者修重试在 deadline 上的错误归类。我用官方 1.20.3 服务端和假 gRPC 服务复现两处改动，给出连接池、批量写入的真实数字。",
             "url": "https://friday-go.icu/dev/backend/golang/qdrant-go-client-1-20-5-serverless-retry-deadline-2026",
@@ -918,22 +937,6 @@
             "tags": [
                 "security",
                 "devops"
-            ]
-        },
-        {
-            "id": "https://friday-go.icu/security/offensive/mcp-protocol-hopping-agent-trust-chain-2026",
-            "content_html": "深度解析 MCP 协议跳转（protocol hopping）攻击：攻击者如何利用智能体间的信任链与协议间授权丢失实现横向移动，附 Go 代码层面的 SSRF 防护实现与零信任加固清单。",
-            "url": "https://friday-go.icu/security/offensive/mcp-protocol-hopping-agent-trust-chain-2026",
-            "title": "MCP 协议跳转攻击解析：当智能体开始信任智能体",
-            "summary": "深度解析 MCP 协议跳转（protocol hopping）攻击：攻击者如何利用智能体间的信任链与协议间授权丢失实现横向移动，附 Go 代码层面的 SSRF 防护实现与零信任加固清单。",
-            "date_modified": "2026-10-10T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": [
-                "security",
-                "ai"
             ]
         }
     ]

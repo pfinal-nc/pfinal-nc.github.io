@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-15T05:10:28.347Z</updated>
+    <updated>2026-12-16T01:19:23.242Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,23 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[Ollama Go SDK v0.40.22：流截断检测与 RAG 入库防污染实战]]></title>
+        <id>https://friday-go.icu/ai/ollama-go-sdk-0-40-22-stream-truncation-rag-ingestion-2026</id>
+        <link href="https://friday-go.icu/ai/ollama-go-sdk-0-40-22-stream-truncation-rag-ingestion-2026"/>
+        <updated>2026-12-16T07:10:00.000Z</updated>
+        <summary type="html"><![CDATA[Ollama v0.40.22 修了一个不显眼但要命的问题：HTTP 200 但流里没有 done 的响应，Go SDK 以前当成功返回。我用假服务端造了七种流形态，在两版 SDK 上对照跑，v0.40.21 的 20 次截断全部静默入库，v0.40.22 全部报错。]]></summary>
+        <content type="html"><![CDATA[Ollama v0.40.22 修了一个不显眼但要命的问题：HTTP 200 但流里没有 done 的响应，Go SDK 以前当成功返回。我用假服务端造了七种流形态，在两版 SDK 上对照跑，v0.40.21 的 20 次截断全部静默入库，v0.40.22 全部报错。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="ai"/>
+        <category label="ollama"/>
+        <category label="go"/>
+        <category label="rag"/>
+        <category label="llm"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[qdrant golang 客户端 v1.20.5：Serverless 接入与重试语义修正实测]]></title>
         <id>https://friday-go.icu/dev/backend/golang/qdrant-go-client-1-20-5-serverless-retry-deadline-2026</id>
@@ -827,19 +844,5 @@
         </author>
         <category label="security"/>
         <category label="devops"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[MCP 协议跳转攻击解析：当智能体开始信任智能体]]></title>
-        <id>https://friday-go.icu/security/offensive/mcp-protocol-hopping-agent-trust-chain-2026</id>
-        <link href="https://friday-go.icu/security/offensive/mcp-protocol-hopping-agent-trust-chain-2026"/>
-        <updated>2026-10-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[深度解析 MCP 协议跳转（protocol hopping）攻击：攻击者如何利用智能体间的信任链与协议间授权丢失实现横向移动，附 Go 代码层面的 SSRF 防护实现与零信任加固清单。]]></summary>
-        <content type="html"><![CDATA[深度解析 MCP 协议跳转（protocol hopping）攻击：攻击者如何利用智能体间的信任链与协议间授权丢失实现横向移动，附 Go 代码层面的 SSRF 防护实现与零信任加固清单。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-        <category label="security"/>
-        <category label="ai"/>
     </entry>
 </feed>
