@@ -30,6 +30,25 @@
             ]
         },
         {
+            "id": "https://friday-go.icu/ai/ai-agent-engineering-overview-2026",
+            "content_html": "做 Agent 的大多数失败不在模型，在顺序错了。这页把编排、记忆、工具可靠性、评测、可观测、前端协议这六件事排成一个可执行的先后顺序，并给出每一层该看哪篇深文——Multi-Agent 什么时候该上、Agent 评测为什么比 prompt 调优重要、OTel GenAI 规范怎么落到生产。",
+            "url": "https://friday-go.icu/ai/ai-agent-engineering-overview-2026",
+            "title": "AI Agent 工程化 2026：编排、记忆、评测、可观测、前端协议，先做哪个",
+            "summary": "做 Agent 的大多数失败不在模型，在顺序错了。这页把编排、记忆、工具可靠性、评测、可观测、前端协议这六件事排成一个可执行的先后顺序，并给出每一层该看哪篇深文——Multi-Agent 什么时候该上、Agent 评测为什么比 prompt 调优重要、OTel GenAI 规范怎么落到生产。",
+            "date_modified": "2026-12-16T00:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "agent",
+                "ai",
+                "llm",
+                "eval",
+                "observability"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/ai/mcp-ecosystem-overview-2026",
             "content_html": "MCP 一年从工具调用协议长成了 Agent 基础设施的一层。这页把版本时间线、传输、授权、记忆、多 Agent 协调四层的现状与坑串起来，并给出选型与迁移的判断——2026-07-28 spec 的七大破坏性变更、OAuth 2.1 强制、Streamable HTTP 无状态化、EMA 企业托管授权、记忆三层格局都在这里一次讲清。",
             "url": "https://friday-go.icu/ai/mcp-ecosystem-overview-2026",
@@ -46,6 +65,44 @@
                 "protocol",
                 "oauth",
                 "ai"
+            ]
+        },
+        {
+            "id": "https://friday-go.icu/ai/rag-engineering-overview-2026",
+            "content_html": "站内六篇 RAG 文章的共同结论：检索效果 80% 由切分策略和重排决定，向量库选型只占一成。这页把切分、向量化、检索、重排、评估五个环节串成一条可执行链路，并给出向量库选型表——什么时候 pgvector 就够、什么时候必须上 Qdrant/Milvus，以及 Go 与 Python 两条实现路线怎么选。",
+            "url": "https://friday-go.icu/ai/rag-engineering-overview-2026",
+            "title": "RAG 落地 2026：决定效果的是切分与重排，向量库选型只占一成",
+            "summary": "站内六篇 RAG 文章的共同结论：检索效果 80% 由切分策略和重排决定，向量库选型只占一成。这页把切分、向量化、检索、重排、评估五个环节串成一条可执行链路，并给出向量库选型表——什么时候 pgvector 就够、什么时候必须上 Qdrant/Milvus，以及 Go 与 Python 两条实现路线怎么选。",
+            "date_modified": "2026-12-16T00:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "rag",
+                "ai",
+                "vector-database",
+                "retrieval",
+                "llm"
+            ]
+        },
+        {
+            "id": "https://friday-go.icu/dev/backend/golang/go-1-28-overview-2026",
+            "content_html": "Go 1.28 是目前改动面最大的一次发布：cgo 不再需要 C 工具链、Green Tea GC 默认开启、泛型容器进入标准库、arena 内存管理落地、arm64 NEON 有了完整 SIMD 路径。这页把五个特性的真实影响、升级顺序与风险点串起来，并给出按场景的阅读索引。",
+            "url": "https://friday-go.icu/dev/backend/golang/go-1-28-overview-2026",
+            "title": "Go 1.28 全景：cgo 甩掉 C 工具链、Green Tea GC 转正、泛型容器进标准库",
+            "summary": "Go 1.28 是目前改动面最大的一次发布：cgo 不再需要 C 工具链、Green Tea GC 默认开启、泛型容器进入标准库、arena 内存管理落地、arm64 NEON 有了完整 SIMD 路径。这页把五个特性的真实影响、升级顺序与风险点串起来，并给出按场景的阅读索引。",
+            "date_modified": "2026-12-16T00:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "go",
+                "golang",
+                "gc",
+                "performance",
+                "cgo"
             ]
         },
         {
@@ -886,60 +943,6 @@
                 "security",
                 "ai",
                 "python"
-            ]
-        },
-        {
-            "id": "https://friday-go.icu/ai/janus-go-vulkan-local-llm-runner-2026",
-            "content_html": "Janus 用一个约 50MB 的 Go 二进制包办了本地 LLM 推理：llama.cpp Vulkan 后端、OpenAI 兼容 API、模型热切换、云端降级。本文拆解其架构设计、环境变量调优，并与 Ollama、llama.cpp server 正面对比。",
-            "url": "https://friday-go.icu/ai/janus-go-vulkan-local-llm-runner-2026",
-            "title": "Janus：一个 Go 二进制搞定本地 LLM 推理——Vulkan + GGUF + OpenAI 兼容 API 全解析",
-            "summary": "Janus 用一个约 50MB 的 Go 二进制包办了本地 LLM 推理：llama.cpp Vulkan 后端、OpenAI 兼容 API、模型热切换、云端降级。本文拆解其架构设计、环境变量调优，并与 Ollama、llama.cpp server 正面对比。",
-            "date_modified": "2026-10-12T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": [
-                "golang",
-                "ai",
-                "llm",
-                "工具"
-            ]
-        },
-        {
-            "id": "https://friday-go.icu/ai/vscode-141-agent-console-terminal-sandbox-2026",
-            "content_html": "VS Code 1.141 把定位从代码编辑器转向 AI Agent 管理控制台：Agent 会话工作树批量清理、跨平台终端沙盒限制 Agent 文件与网络访问、多会话网格布局、Copilot Harness 统一 SDK。本文逐一拆解新能力并给出企业落地配置建议。",
-            "url": "https://friday-go.icu/ai/vscode-141-agent-console-terminal-sandbox-2026",
-            "title": "VS Code 1.141：从编辑器到 AI Agent 管理控制台的转型——会话工作树、终端沙盒与 Harness SDK 深度解读",
-            "summary": "VS Code 1.141 把定位从代码编辑器转向 AI Agent 管理控制台：Agent 会话工作树批量清理、跨平台终端沙盒限制 Agent 文件与网络访问、多会话网格布局、Copilot Harness 统一 SDK。本文逐一拆解新能力并给出企业落地配置建议。",
-            "date_modified": "2026-10-12T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": [
-                "ai",
-                "agent",
-                "工具",
-                "security"
-            ]
-        },
-        {
-            "id": "https://friday-go.icu/dev/fe/chrome-155-jpeg-xl-jxl-rs-rust-memory-safe-2026",
-            "content_html": "Chrome 155 于 2026 年 10 月 6 日默认启用 JPEG XL，解码器是纯 Rust 编写的 jxl-rs。本文回顾这场格式战争的反转逻辑，拆解 jxl-rs 的内存安全架构与安全 SIMD 抽象层，并给出 Web 开发者的图像管线落地清单。",
-            "url": "https://friday-go.icu/dev/fe/chrome-155-jpeg-xl-jxl-rs-rust-memory-safe-2026",
-            "title": "Chrome 155 默认启用 JPEG XL：jxl-rs 纯 Rust 解码器如何用内存安全赢回四年前输掉的战争",
-            "summary": "Chrome 155 于 2026 年 10 月 6 日默认启用 JPEG XL，解码器是纯 Rust 编写的 jxl-rs。本文回顾这场格式战争的反转逻辑，拆解 jxl-rs 的内存安全架构与安全 SIMD 抽象层，并给出 Web 开发者的图像管线落地清单。",
-            "date_modified": "2026-10-12T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": [
-                "rust",
-                "前端开发",
-                "security",
-                "性能优化"
             ]
         }
     ]

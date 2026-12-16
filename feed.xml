@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Wed, 16 Dec 2026 03:23:24 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 03:43:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -29,6 +29,19 @@
             <category>llm</category>
         </item>
         <item>
+            <title><![CDATA[AI Agent 工程化 2026：编排、记忆、评测、可观测、前端协议，先做哪个]]></title>
+            <link>https://friday-go.icu/ai/ai-agent-engineering-overview-2026</link>
+            <guid>https://friday-go.icu/ai/ai-agent-engineering-overview-2026</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[做 Agent 的大多数失败不在模型，在顺序错了。这页把编排、记忆、工具可靠性、评测、可观测、前端协议这六件事排成一个可执行的先后顺序，并给出每一层该看哪篇深文——Multi-Agent 什么时候该上、Agent 评测为什么比 prompt 调优重要、OTel GenAI 规范怎么落到生产。]]></description>
+            <content:encoded><![CDATA[做 Agent 的大多数失败不在模型，在顺序错了。这页把编排、记忆、工具可靠性、评测、可观测、前端协议这六件事排成一个可执行的先后顺序，并给出每一层该看哪篇深文——Multi-Agent 什么时候该上、Agent 评测为什么比 prompt 调优重要、OTel GenAI 规范怎么落到生产。]]></content:encoded>
+            <category>agent</category>
+            <category>ai</category>
+            <category>llm</category>
+            <category>eval</category>
+            <category>observability</category>
+        </item>
+        <item>
             <title><![CDATA[MCP 生态全景 2026：传输、授权、记忆、多 Agent 四层的现状与坑]]></title>
             <link>https://friday-go.icu/ai/mcp-ecosystem-overview-2026</link>
             <guid>https://friday-go.icu/ai/mcp-ecosystem-overview-2026</guid>
@@ -40,6 +53,32 @@
             <category>protocol</category>
             <category>oauth</category>
             <category>ai</category>
+        </item>
+        <item>
+            <title><![CDATA[RAG 落地 2026：决定效果的是切分与重排，向量库选型只占一成]]></title>
+            <link>https://friday-go.icu/ai/rag-engineering-overview-2026</link>
+            <guid>https://friday-go.icu/ai/rag-engineering-overview-2026</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[站内六篇 RAG 文章的共同结论：检索效果 80% 由切分策略和重排决定，向量库选型只占一成。这页把切分、向量化、检索、重排、评估五个环节串成一条可执行链路，并给出向量库选型表——什么时候 pgvector 就够、什么时候必须上 Qdrant/Milvus，以及 Go 与 Python 两条实现路线怎么选。]]></description>
+            <content:encoded><![CDATA[站内六篇 RAG 文章的共同结论：检索效果 80% 由切分策略和重排决定，向量库选型只占一成。这页把切分、向量化、检索、重排、评估五个环节串成一条可执行链路，并给出向量库选型表——什么时候 pgvector 就够、什么时候必须上 Qdrant/Milvus，以及 Go 与 Python 两条实现路线怎么选。]]></content:encoded>
+            <category>rag</category>
+            <category>ai</category>
+            <category>vector-database</category>
+            <category>retrieval</category>
+            <category>llm</category>
+        </item>
+        <item>
+            <title><![CDATA[Go 1.28 全景：cgo 甩掉 C 工具链、Green Tea GC 转正、泛型容器进标准库]]></title>
+            <link>https://friday-go.icu/dev/backend/golang/go-1-28-overview-2026</link>
+            <guid>https://friday-go.icu/dev/backend/golang/go-1-28-overview-2026</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Go 1.28 是目前改动面最大的一次发布：cgo 不再需要 C 工具链、Green Tea GC 默认开启、泛型容器进入标准库、arena 内存管理落地、arm64 NEON 有了完整 SIMD 路径。这页把五个特性的真实影响、升级顺序与风险点串起来，并给出按场景的阅读索引。]]></description>
+            <content:encoded><![CDATA[Go 1.28 是目前改动面最大的一次发布：cgo 不再需要 C 工具链、Green Tea GC 默认开启、泛型容器进入标准库、arena 内存管理落地、arm64 NEON 有了完整 SIMD 路径。这页把五个特性的真实影响、升级顺序与风险点串起来，并给出按场景的阅读索引。]]></content:encoded>
+            <category>go</category>
+            <category>golang</category>
+            <category>gc</category>
+            <category>performance</category>
+            <category>cgo</category>
         </item>
         <item>
             <title><![CDATA[qdrant golang 客户端 v1.20.5：Serverless 接入与重试语义修正实测]]></title>
@@ -611,42 +650,6 @@
             <category>security</category>
             <category>ai</category>
             <category>python</category>
-        </item>
-        <item>
-            <title><![CDATA[Janus：一个 Go 二进制搞定本地 LLM 推理——Vulkan + GGUF + OpenAI 兼容 API 全解析]]></title>
-            <link>https://friday-go.icu/ai/janus-go-vulkan-local-llm-runner-2026</link>
-            <guid>https://friday-go.icu/ai/janus-go-vulkan-local-llm-runner-2026</guid>
-            <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Janus 用一个约 50MB 的 Go 二进制包办了本地 LLM 推理：llama.cpp Vulkan 后端、OpenAI 兼容 API、模型热切换、云端降级。本文拆解其架构设计、环境变量调优，并与 Ollama、llama.cpp server 正面对比。]]></description>
-            <content:encoded><![CDATA[Janus 用一个约 50MB 的 Go 二进制包办了本地 LLM 推理：llama.cpp Vulkan 后端、OpenAI 兼容 API、模型热切换、云端降级。本文拆解其架构设计、环境变量调优，并与 Ollama、llama.cpp server 正面对比。]]></content:encoded>
-            <category>golang</category>
-            <category>ai</category>
-            <category>llm</category>
-            <category>工具</category>
-        </item>
-        <item>
-            <title><![CDATA[VS Code 1.141：从编辑器到 AI Agent 管理控制台的转型——会话工作树、终端沙盒与 Harness SDK 深度解读]]></title>
-            <link>https://friday-go.icu/ai/vscode-141-agent-console-terminal-sandbox-2026</link>
-            <guid>https://friday-go.icu/ai/vscode-141-agent-console-terminal-sandbox-2026</guid>
-            <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[VS Code 1.141 把定位从代码编辑器转向 AI Agent 管理控制台：Agent 会话工作树批量清理、跨平台终端沙盒限制 Agent 文件与网络访问、多会话网格布局、Copilot Harness 统一 SDK。本文逐一拆解新能力并给出企业落地配置建议。]]></description>
-            <content:encoded><![CDATA[VS Code 1.141 把定位从代码编辑器转向 AI Agent 管理控制台：Agent 会话工作树批量清理、跨平台终端沙盒限制 Agent 文件与网络访问、多会话网格布局、Copilot Harness 统一 SDK。本文逐一拆解新能力并给出企业落地配置建议。]]></content:encoded>
-            <category>ai</category>
-            <category>agent</category>
-            <category>工具</category>
-            <category>security</category>
-        </item>
-        <item>
-            <title><![CDATA[Chrome 155 默认启用 JPEG XL：jxl-rs 纯 Rust 解码器如何用内存安全赢回四年前输掉的战争]]></title>
-            <link>https://friday-go.icu/dev/fe/chrome-155-jpeg-xl-jxl-rs-rust-memory-safe-2026</link>
-            <guid>https://friday-go.icu/dev/fe/chrome-155-jpeg-xl-jxl-rs-rust-memory-safe-2026</guid>
-            <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Chrome 155 于 2026 年 10 月 6 日默认启用 JPEG XL，解码器是纯 Rust 编写的 jxl-rs。本文回顾这场格式战争的反转逻辑，拆解 jxl-rs 的内存安全架构与安全 SIMD 抽象层，并给出 Web 开发者的图像管线落地清单。]]></description>
-            <content:encoded><![CDATA[Chrome 155 于 2026 年 10 月 6 日默认启用 JPEG XL，解码器是纯 Rust 编写的 jxl-rs。本文回顾这场格式战争的反转逻辑，拆解 jxl-rs 的内存安全架构与安全 SIMD 抽象层，并给出 Web 开发者的图像管线落地清单。]]></content:encoded>
-            <category>rust</category>
-            <category>前端开发</category>
-            <category>security</category>
-            <category>性能优化</category>
         </item>
     </channel>
 </rss>
