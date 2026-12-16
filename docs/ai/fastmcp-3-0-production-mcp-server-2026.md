@@ -849,3 +849,7 @@ FastMCP 3.0 让 Python 构建生产级 MCP Server 变得前所未有的简单。
 - [MCP 2026 Roadmap](https://a2a-mcp.org/blog/mcp-2026-roadmap)
 - [MCP Server 开发完全教程](https://ofox.ai/zh/blog/mcp-server-development-chinese-complete-guide/)
 - [Build an MCP Server in Python: FastMCP Guide 2026](https://tech-insider.org/how-to-build-mcp-server-python-fastmcp-tutorial/)
+
+---
+
+**MCP 系列**：这篇是系列里的一篇。四层全景（传输 / 授权 / 记忆 / 多 Agent 协调）和按问题找文章的索引在 [MCP 生态全景 2026](/ai/mcp-ecosystem-overview-2026)。

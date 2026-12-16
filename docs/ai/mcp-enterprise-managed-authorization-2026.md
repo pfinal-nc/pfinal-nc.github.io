@@ -408,3 +408,7 @@ MCP 企业托管授权（EMA）是 2026 年 AI Agent 企业落地最重要的基
 4. [RFC 7523: JWT Profile for OAuth 2.0 Client Authentication and Authorization Grants](https://www.rfc-editor.org/rfc/rfc7523.html)
 5. [RFC 9728: OAuth 2.0 Protected Resource Metadata](https://www.rfc-editor.org/rfc/rfc9728.html)
 6. [Okta Cross App Access Protocol](https://www.okta.com/)
+
+---
+
+**MCP 系列**：这篇是系列里的一篇。四层全景（传输 / 授权 / 记忆 / 多 Agent 协调）和按问题找文章的索引在 [MCP 生态全景 2026](/ai/mcp-ecosystem-overview-2026)。
