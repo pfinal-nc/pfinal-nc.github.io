@@ -979,3 +979,7 @@ case TaskFailed:
 - [A2UI 协议规范](https://github.com/nickarora/a2ui)
 - [mcp-go SDK](https://github.com/mark3labs/mcp-go)
 - [MCP 2026 Roadmap](https://a2a-mcp.org/blog/mcp-2026-roadmap)
+
+---
+
+**MCP 系列**：这篇是系列里的一篇。四层全景（传输 / 授权 / 记忆 / 多 Agent 协调）和按问题找文章的索引在 [MCP 生态全景 2026](/ai/mcp-ecosystem-overview-2026)。

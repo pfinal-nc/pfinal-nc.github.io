@@ -633,3 +633,7 @@ MCP 2026-07-28 规范是一次彻底的架构升级。核心变化可以概括�
 - [MCP 2026 Roadmap](https://blog.modelcontextprotocol.io/posts/2026-mcp-roadmap)
 - [MCP 与 OAuth 2.1 认证详解 - WorkOS](https://workos.com/blog/mcp-2026-spec-agent-authentication)
 - [KanseiLink: MCP 2026-07-28 RC 分析](https://kansei-link.com/en/insights/mcp-spec-2026-07-28-release-candidate)
+
+---
+
+**MCP 系列**：这篇是系列里的一篇。四层全景（传输 / 授权 / 记忆 / 多 Agent 协调）和按问题找文章的索引在 [MCP 生态全景 2026](/ai/mcp-ecosystem-overview-2026)。

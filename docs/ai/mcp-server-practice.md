@@ -244,3 +244,7 @@ server.RegisterTool(Tool{
 - [MCP 提示语管理工具](/data/automation/MCP%20提示语管理工具)
 - [MCP 服务器精选：提升 AI 编程效率的 5 大神器](/data/automation/MCP服务器精选：提升AI编程效率的5大神器)
 - [mcp-server-development](/data/automation/mcp-server-development)
+
+---
+
+**MCP 系列**：这篇是系列里的一篇。四层全景（传输 / 授权 / 记忆 / 多 Agent 协调）和按问题找文章的索引在 [MCP 生态全景 2026](/ai/mcp-ecosystem-overview-2026)。

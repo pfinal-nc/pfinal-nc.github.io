@@ -392,3 +392,7 @@ MCP 2026 路线图清晰地展示了一条从「开发者工具」到「企业�
 - [SEP Guidelines](https://modelcontextprotocol.io/community/sep-guidelines)
 - [MCP 2026 路线图中文解读](https://chenguangliang.com/posts/blog088_mcp-2026-roadmap-analysis/)
 - [MCP Roadmap: Scalability & Enterprise Auth](https://callsphere.ai/blog/model-context-protocol-mcp-2026-roadmap-scalability-enterprise-auth)
+
+---
+
+**MCP 系列**：这篇是系列里的一篇。四层全景（传输 / 授权 / 记忆 / 多 Agent 协调）和按问题找文章的索引在 [MCP 生态全景 2026](/ai/mcp-ecosystem-overview-2026)。

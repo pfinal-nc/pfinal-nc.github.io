@@ -469,3 +469,7 @@ MCP 记忆生态的爆发标志着 AI 编程交互范式的一次静默转型：
 - [Lost in the Middle: 长上下文注意力衰减研究](https://arxiv.org/abs/2307.03172)
 - [OWASP Top 10 for Agentic Applications](https://owasp.org/)
 - [MCP Production Reckoning: Context Bloat Fix](https://agentmarketcap.ai/blog/2026/07/13/mcp-production-blockers-2026-context-bloat-auth-streaming)
+
+---
+
+**MCP 系列**：这篇是系列里的一篇。四层全景（传输 / 授权 / 记忆 / 多 Agent 协调）和按问题找文章的索引在 [MCP 生态全景 2026](/ai/mcp-ecosystem-overview-2026)。
