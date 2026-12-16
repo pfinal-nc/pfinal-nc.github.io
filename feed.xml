@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Wed, 16 Dec 2026 01:19:23 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 03:23:24 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -27,6 +27,19 @@
             <category>go</category>
             <category>rag</category>
             <category>llm</category>
+        </item>
+        <item>
+            <title><![CDATA[MCP 生态全景 2026：传输、授权、记忆、多 Agent 四层的现状与坑]]></title>
+            <link>https://friday-go.icu/ai/mcp-ecosystem-overview-2026</link>
+            <guid>https://friday-go.icu/ai/mcp-ecosystem-overview-2026</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[MCP 一年从工具调用协议长成了 Agent 基础设施的一层。这页把版本时间线、传输、授权、记忆、多 Agent 协调四层的现状与坑串起来，并给出选型与迁移的判断——2026-07-28 spec 的七大破坏性变更、OAuth 2.1 强制、Streamable HTTP 无状态化、EMA 企业托管授权、记忆三层格局都在这里一次讲清。]]></description>
+            <content:encoded><![CDATA[MCP 一年从工具调用协议长成了 Agent 基础设施的一层。这页把版本时间线、传输、授权、记忆、多 Agent 协调四层的现状与坑串起来，并给出选型与迁移的判断——2026-07-28 spec 的七大破坏性变更、OAuth 2.1 强制、Streamable HTTP 无状态化、EMA 企业托管授权、记忆三层格局都在这里一次讲清。]]></content:encoded>
+            <category>mcp</category>
+            <category>agent</category>
+            <category>protocol</category>
+            <category>oauth</category>
+            <category>ai</category>
         </item>
         <item>
             <title><![CDATA[qdrant golang 客户端 v1.20.5：Serverless 接入与重试语义修正实测]]></title>
@@ -634,16 +647,6 @@
             <category>前端开发</category>
             <category>security</category>
             <category>性能优化</category>
-        </item>
-        <item>
-            <title><![CDATA[Atlassian CVE-2026-21589 深度剖析：9.3 分任意文件读取与 PoC 公开后 24 小时的在野利用]]></title>
-            <link>https://friday-go.icu/security/offensive/atlassian-cve-2026-21589-file-read-2026</link>
-            <guid>https://friday-go.icu/security/offensive/atlassian-cve-2026-21589-file-read-2026</guid>
-            <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Atlassian CVE-2026-21589（CVSS 9.3）影响 Bitbucket、Confluence、Jira 等全线 Data Center 产品：未认证攻击者可读取应用 web 根目录下任意文件。漏洞披露后数小时内蜜罐即观测到真实攻击流量。本文拆解漏洞成因、受影响产品范围与 PoC 利用路径，并梳理 PoC 公开后 24 小时内的在野利用情况与应急修复要点。]]></description>
-            <content:encoded><![CDATA[Atlassian CVE-2026-21589（CVSS 9.3）影响 Bitbucket、Confluence、Jira 等全线 Data Center 产品：未认证攻击者可读取应用 web 根目录下任意文件。漏洞披露后数小时内蜜罐即观测到真实攻击流量。本文拆解漏洞成因、受影响产品范围与 PoC 利用路径，并梳理 PoC 公开后 24 小时内的在野利用情况与应急修复要点。]]></content:encoded>
-            <category>security</category>
-            <category>devops</category>
         </item>
     </channel>
 </rss>

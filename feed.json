@@ -30,6 +30,25 @@
             ]
         },
         {
+            "id": "https://friday-go.icu/ai/mcp-ecosystem-overview-2026",
+            "content_html": "MCP 一年从工具调用协议长成了 Agent 基础设施的一层。这页把版本时间线、传输、授权、记忆、多 Agent 协调四层的现状与坑串起来，并给出选型与迁移的判断——2026-07-28 spec 的七大破坏性变更、OAuth 2.1 强制、Streamable HTTP 无状态化、EMA 企业托管授权、记忆三层格局都在这里一次讲清。",
+            "url": "https://friday-go.icu/ai/mcp-ecosystem-overview-2026",
+            "title": "MCP 生态全景 2026：传输、授权、记忆、多 Agent 四层的现状与坑",
+            "summary": "MCP 一年从工具调用协议长成了 Agent 基础设施的一层。这页把版本时间线、传输、授权、记忆、多 Agent 协调四层的现状与坑串起来，并给出选型与迁移的判断——2026-07-28 spec 的七大破坏性变更、OAuth 2.1 强制、Streamable HTTP 无状态化、EMA 企业托管授权、记忆三层格局都在这里一次讲清。",
+            "date_modified": "2026-12-16T00:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "mcp",
+                "agent",
+                "protocol",
+                "oauth",
+                "ai"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/dev/backend/golang/qdrant-go-client-1-20-5-serverless-retry-deadline-2026",
             "content_html": "qdrant go-client 48 小时内发了 v1.20.4 与 v1.20.5：前者加 Serverless 客户端，后者修重试在 deadline 上的错误归类。我用官方 1.20.3 服务端和假 gRPC 服务复现两处改动，给出连接池、批量写入的真实数字。",
             "url": "https://friday-go.icu/dev/backend/golang/qdrant-go-client-1-20-5-serverless-retry-deadline-2026",
@@ -921,22 +940,6 @@
                 "前端开发",
                 "security",
                 "性能优化"
-            ]
-        },
-        {
-            "id": "https://friday-go.icu/security/offensive/atlassian-cve-2026-21589-file-read-2026",
-            "content_html": "Atlassian CVE-2026-21589（CVSS 9.3）影响 Bitbucket、Confluence、Jira 等全线 Data Center 产品：未认证攻击者可读取应用 web 根目录下任意文件。漏洞披露后数小时内蜜罐即观测到真实攻击流量。本文拆解漏洞成因、受影响产品范围与 PoC 利用路径，并梳理 PoC 公开后 24 小时内的在野利用情况与应急修复要点。",
-            "url": "https://friday-go.icu/security/offensive/atlassian-cve-2026-21589-file-read-2026",
-            "title": "Atlassian CVE-2026-21589 深度剖析：9.3 分任意文件读取与 PoC 公开后 24 小时的在野利用",
-            "summary": "Atlassian CVE-2026-21589（CVSS 9.3）影响 Bitbucket、Confluence、Jira 等全线 Data Center 产品：未认证攻击者可读取应用 web 根目录下任意文件。漏洞披露后数小时内蜜罐即观测到真实攻击流量。本文拆解漏洞成因、受影响产品范围与 PoC 利用路径，并梳理 PoC 公开后 24 小时内的在野利用情况与应急修复要点。",
-            "date_modified": "2026-10-10T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": [
-                "security",
-                "devops"
             ]
         }
     ]
