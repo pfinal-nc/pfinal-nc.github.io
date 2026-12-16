@@ -1158,3 +1158,7 @@ AG-UI 补全了 AI Agent 交互协议的最后一块拼图。MCP 赋予 Agent �
 - [AG-UI 协议实战：标准化 Agent-Frontend 交互 — AWS Hands-on Lab](https://chaosreload.github.io/aws-hands-on-lab/ai-ml/agentcore-runtime-ag-ui/)
 - [AI Agent 协议生态全景 2026：MCP、A2A、AG-UI](https://pengjiyuan.github.io/articles/agent-protocol-ecosystem-2026/)
 - [AG-UI实战：5分钟构建React/Vue与AI Agent的无缝对话](https://blog.csdn.net/weixin_28327051/article/details/158986305)
+
+---
+
+**AI Agent 系列**：这篇是系列里的一篇。六层工程化（编排 / 记忆 / 工具可靠性 / 评测 / 可观测 / 前端协议）的先后顺序与按问题找文章的索引在 [AI Agent 工程化全景 2026](/ai/ai-agent-engineering-overview-2026)。

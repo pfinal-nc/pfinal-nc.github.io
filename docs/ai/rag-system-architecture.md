@@ -787,3 +787,7 @@ volumes:
 - [关于PFinalClub - 后端 + DevOps + AI 工程实践技术博客](/about)
 - [联系我们 - 与PFinalClub取得联系](/contact)
 - [MCP 服务器开发实战：构建 AI 编程助手扩展](/data/automation/mcp-server-development)
+
+---
+
+**RAG 系列**：这篇是系列里的一篇。切分、检索、重排、向量库选型、评估五个环节的完整链路在 [RAG 落地全景 2026](/ai/rag-engineering-overview-2026)。

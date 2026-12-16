@@ -416,3 +416,7 @@ Go 1.28 的 arena 给了 Go 开发者一把手术刀：切得准，能让高吞�
 - Uptrace: Golang memory arenas 101 guide：https://uptrace.dev/blog/golang-memory-arena
 - Go 1.28 路线图深度解析（本站）：/dev/backend/golang/go-1-28-roadmap-pure-cgo-generic-containers-2026
 - Michael Knyszek: runtime.free 提案讨论：https://go.dev/issue/74299
+
+---
+
+**Go 1.28 系列**：这篇是系列里的一篇。五个特性的影响面、升级顺序与按场景的索引在 [Go 1.28 全景](/dev/backend/golang/go-1-28-overview-2026)。

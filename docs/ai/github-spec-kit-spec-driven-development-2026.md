@@ -562,3 +562,7 @@ jobs:
 ---
 
 **结语**：Spec Kit 的本质不是工具，而是**工程化思维**的回归——在 AI 编码时代，规格文档不是负担，而是让 AI 与人类协作的"契约"。如果你正在被 Vibe Coding 的混乱所困扰，不妨从 **constitution.md + spec.md + plan.md + tasks.md** 四份文档开始，让 AI 编码从"魔法"变回"工程"。
+
+---
+
+**AI Agent 系列**：这篇是系列里的一篇。六层工程化（编排 / 记忆 / 工具可靠性 / 评测 / 可观测 / 前端协议）的先后顺序与按问题找文章的索引在 [AI Agent 工程化全景 2026](/ai/ai-agent-engineering-overview-2026)。

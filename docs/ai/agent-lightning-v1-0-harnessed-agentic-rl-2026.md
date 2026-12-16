@@ -367,3 +367,7 @@ Agent Lightning v1.0 的价值不在于它是最强大的 RL 框架——它不�
 - AI Infrastructure KB — [Agent Lightning v1.0 (Harnessed Agentic RL)](https://ai-infrastructure.net/agent-lightning)
 - Crypto Briefing — [Microsoft introduces Agent Lightning v1.0](https://cryptobriefing.com/microsoft-agent-lightning-agentic-rl/)
 - AI 技术日报 — [2026-08-25](https://www.cnblogs.com/itech/p/22667102)
+
+---
+
+**AI Agent 系列**：这篇是系列里的一篇。六层工程化（编排 / 记忆 / 工具可靠性 / 评测 / 可观测 / 前端协议）的先后顺序与按问题找文章的索引在 [AI Agent 工程化全景 2026](/ai/ai-agent-engineering-overview-2026)。

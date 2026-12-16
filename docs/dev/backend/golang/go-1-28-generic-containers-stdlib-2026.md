@@ -407,3 +407,7 @@ TonyBai 在 [2026-07-29 文章](https://tonybai.com/2026/07/29/go-1-28-generic-c
 - [Go 1.28 Introduces Generic Collections — BestHub](https://www.besthub.dev/articles/go-1-28-introduces-generic-collections-standardized-set-tree-map-and-heap-58dfd96c1851)
 - [Go 1.28: container/set, ordered.Map y heap/v2 llegan a la stdlib — dev.to/lu1tr0n](https://dev.to/lu1tr0n/go-128-containerset-orderedmap-y-heapv2-llegan-a-la-stdlib-2jm0)
 - [Go 1.28 路线图首度曝光 — TonyBai 2026-07-16](https://tonybai.com/2026/07/16/go-1-28-roadmap-compiler-and-runtime-features-preview)
+
+---
+
+**Go 1.28 系列**：这篇是系列里的一篇。五个特性的影响面、升级顺序与按场景的索引在 [Go 1.28 全景](/dev/backend/golang/go-1-28-overview-2026)。

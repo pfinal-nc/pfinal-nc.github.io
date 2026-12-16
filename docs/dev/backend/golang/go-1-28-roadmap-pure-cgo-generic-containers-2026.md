@@ -506,3 +506,7 @@ Go 1.28 是 Go 语言历史性的一次发布，三个 "🔴 P0" 特性（Cgo �
 - [Go 1.28 提案追踪](https://go.dev/issue?q=milestone%3AGo1.28)
 - [GopherCon 2026 主题演讲](https://www.youtube.com/watch?v=gophercon2026)
 - [Go 性能优化实战](/dev/backend/golang/) - 博客相关 Go 性能系列
+
+---
+
+**Go 1.28 系列**：这篇是系列里的一篇。五个特性的影响面、升级顺序与按场景的索引在 [Go 1.28 全景](/dev/backend/golang/go-1-28-overview-2026)。

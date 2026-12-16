@@ -1,0 +1,873 @@
+<section style="max-width:677px;margin:0 auto;padding:8px;box-sizing:border-box;background:#fdfdf8;color:#4d4f46;font-family:'IBM Plex Sans',-apple-system,system-ui,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;line-height:1.75;">
+
+  <!-- 组件2 头图卡 hero-card -->
+  <section style="background:#fdfdf8;border:1px solid #bfc1b7;border-radius:6px;overflow:hidden;font-family:'IBM Plex Sans',-apple-system,system-ui,sans-serif;">
+    <section style="padding:28px 24px 22px;">
+      <section style="display:flex;align-items:center;gap:8px;margin-bottom:22px;">
+        <span style="width:8px;height:8px;background:#1e1f23;border-radius:50%;display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;"><span leaf="">&nbsp;</span></span>
+        <span style="font-size:10px;font-weight:700;letter-spacing:3px;color:#65675e;"><span leaf="">GO CLIENT REVIEW</span></span>
+        <span style="flex:1;height:1px;background:#bfc1b7;display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;"><span leaf="">&nbsp;</span></span>
+        <span style="font-size:10px;color:#9ea096;font-weight:500;font-variant-numeric:tabular-nums;"><span leaf="">2026.12.15</span></span>
+      </section>
+      <section style="display:flex;align-items:stretch;gap:18px;">
+        <section style="flex:1;min-width:0;">
+          <p style="font-size:24px;font-weight:800;color:#23251d;margin:0 0 10px;line-height:1.15;letter-spacing:-0.75px;">
+            <span leaf="">qdrant Go Client v1.20.5</span><span style="color:#4d4f46;"><span leaf="">&nbsp;·&nbsp;</span></span><span style="border-bottom:3px solid #e5e7e0;"><span leaf="">双改动实测</span></span>
+          </p>
+          <section style="display:flex;align-items:center;gap:4px;margin-bottom:12px;">
+            <span style="width:22px;height:3px;background:#1e1f23;border-radius:2px;display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;"><span leaf="">&nbsp;</span></span>
+            <span style="width:8px;height:3px;background:#bfc1b7;border-radius:2px;display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;"><span leaf="">&nbsp;</span></span>
+          </section>
+          <p style="font-size:13px;color:#65675e;margin:0;line-height:1.7;"><span leaf="">Serverless 接入与重试语义修正：用官方 1.20.3 服务端与假 gRPC 服务复现两处改动，附连接池与批量写入实测数字。</span></p>
+        </section>
+        <section style="flex-shrink:0;width:112px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#eeefe9;border:1px dashed #bfc1b7;border-radius:6px;padding:8px;">
+          <svg width="72" height="72" viewBox="0 0 64 64" aria-hidden="true" style="display:block;">
+            <ellipse cx="32" cy="36" rx="22" ry="18" fill="none" stroke="#4d4f46" stroke-width="2"></ellipse>
+            <circle cx="26" cy="30" r="3" fill="#4d4f46"></circle>
+            <circle cx="38" cy="30" r="3" fill="#4d4f46"></circle>
+            <path d="M28 40 Q32 44 36 40" fill="none" stroke="#4d4f46" stroke-width="1.5"></path>
+            <path d="M12 34 L8 28 M52 34 L56 28" stroke="#bfc1b7" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+          <span style="font-size:8px;font-weight:700;color:#9ea096;letter-spacing:1px;margin-top:4px;"><span leaf="">DOODLE</span></span>
+        </section>
+      </section>
+    </section>
+    <section style="background:#1e1f23;padding:11px 24px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+      <p style="font-size:12px;color:rgba(255,255,255,0.92);margin:0;font-weight:600;"><span leaf="">48 小时连发两版：一个决定能否连上托管实例，一个决定限流时错误处理还认不认得那个错误</span></p>
+      <section style="display:flex;gap:6px;flex-wrap:wrap;">
+        <span style="background:#e5e7e0;color:#23251d;padding:3px 8px;border-radius:4px;font-size:8px;font-weight:700;border:1px solid #bfc1b7;"><span leaf="">GOLANG</span></span>
+        <span style="background:#e5e7e0;color:#23251d;padding:3px 8px;border-radius:4px;font-size:8px;font-weight:700;border:1px solid #bfc1b7;"><span leaf="">QDRANT</span></span>
+      </section>
+    </section>
+  </section>
+
+  <!-- 组件14 编者按：开篇引言 -->
+  <section style="margin-top:24px;">
+    <section style="background:#fdfdf8;border:1px solid #bfc1b7;border-radius:6px;overflow:hidden;font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="padding:10px 16px;background:#1e1f23;display:flex;align-items:center;justify-content:space-between;gap:10px;">
+        <p style="margin:0;font-size:10px;font-weight:800;letter-spacing:2px;color:#ffffff;"><span leaf="">EDITOR'S NOTE</span></p>
+        <span style="font-size:10px;color:rgba(255,255,255,0.65);"><span leaf="">PREFACE · 开篇</span></span>
+      </section>
+      <section style="padding:16px 18px 18px;background:#eeefe9;">
+        <p style="margin:0;font-size:14px;line-height:1.9;color:#4d4f46;text-align:justify;"><span leaf="">上一个版本还没热乎，Qdrant 的 Go 客户端在&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">48 小时里连发了两个 tag</span></span><span leaf="">。12 月 12 日的&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">v1.20.4</span></span><span leaf="">&nbsp;塞进来一个实验性的 Serverless 客户端，12 月 13 日的&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">v1.20.5</span></span><span leaf="">&nbsp;又改了重试拦截器在&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">context deadline</span></span><span leaf="">&nbsp;上的判断顺序。这两条都在 release notes 里各占一行，看起来都不像会出事的地方——但一个&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">决定了你能不能连上托管实例</span></span><span leaf="">，一个决定了限流时你的&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">错误处理分支还认不认得那个错误</span></span><span leaf="">。</span><br><br><span leaf="">这篇文章不转述 release notes，&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">把两处改动都落到可跑的代码上</span></span><span leaf="">：用官方 1.20.3 服务端做正面对照，用假 gRPC 服务端复现重试差异，再补上连接池与批量写入的&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">实测数字</span></span><span leaf="">。</span></p>
+      </section>
+    </section>
+  </section>
+
+  <!-- 精选目录：组件4 标签条 + 组件24 三条 -->
+  <section style="margin-top:24px;">
+    <section style="background:#eeefe9;border:1px solid #bfc1b7;border-radius:6px;padding:12px 16px;font-family:'IBM Plex Sans',-apple-system,sans-serif;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+      <p style="margin:0;font-size:10px;font-weight:800;letter-spacing:4px;color:#23251d;"><span leaf="">CONTENTS · 精选目录</span></p>
+      <section style="display:flex;gap:8px;flex-wrap:wrap;">
+        <span style="font-size:10px;color:#65675e;font-weight:700;"><span leaf="">3 个核心看点</span></span>
+        <span style="font-size:10px;color:#9ea096;"><span leaf="">READING GUIDE</span></span>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="margin-bottom:14px;">
+        <p style="margin:0 0 6px;">
+          <span style="display:inline-block;font-size:13px;font-weight:700;color:#23251d;background:#e5e7e0;padding:3px 10px;border-radius:999px;border:1px solid #bfc1b7;">
+            <span style="display:inline-block;width:6px;height:6px;background:#ed7b2f;border-radius:50%;margin-right:5px;vertical-align:middle;overflow:hidden;font-size:0;line-height:0;"><span leaf="">&nbsp;</span></span><span leaf="">&nbsp;Serverless 客户端：钉死的云上前提&nbsp;</span>
+          </span>
+        </p>
+        <p style="font-size:13px;color:#4d4f46;margin:0;line-height:1.7;text-align:justify;"><span leaf="">端口 443 + TLS、跳过版本校验、集合接口换签名——不只是换个 constructor。</span></p>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="margin-bottom:14px;">
+        <p style="margin:0 0 6px;">
+          <span style="display:inline-block;font-size:13px;font-weight:700;color:#23251d;background:#e5e7e0;padding:3px 10px;border-radius:999px;border:1px solid #bfc1b7;">
+            <span style="display:inline-block;width:6px;height:6px;background:#4d4f46;border-radius:50%;margin-right:5px;vertical-align:middle;overflow:hidden;font-size:0;line-height:0;"><span leaf="">&nbsp;</span></span><span leaf="">&nbsp;重试语义：错误码不再被改写&nbsp;</span>
+          </span>
+        </p>
+        <p style="font-size:13px;color:#4d4f46;margin:0;line-height:1.7;text-align:justify;"><span leaf="">v1.20.5 用合并后的 backoff 去比 deadline，超时直接返回原始错误。</span></p>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="margin-bottom:14px;">
+        <p style="margin:0 0 6px;">
+          <span style="display:inline-block;font-size:13px;font-weight:700;color:#23251d;background:#e5e7e0;padding:3px 10px;border-radius:999px;border:1px solid #bfc1b7;">
+            <span style="display:inline-block;width:6px;height:6px;background:#ed7b2f;border-radius:50%;margin-right:5px;vertical-align:middle;overflow:hidden;font-size:0;line-height:0;"><span leaf="">&nbsp;</span></span><span leaf="">&nbsp;实测数字：连接池与批量写入&nbsp;</span>
+          </span>
+        </p>
+        <p style="font-size:13px;color:#4d4f46;margin:0;line-height:1.7;text-align:justify;"><span leaf="">2 核机器上 PoolSize=1 反而最快；批量 1000 是吞吐甜点。</span></p>
+      </section>
+    </section>
+  </section>
+
+  <!-- 章节 01 -->
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="display:flex;align-items:center;gap:14px;">
+        <section style="text-align:center;flex-shrink:0;">
+          <p style="margin:0;font-size:24px;font-weight:800;color:#23251d;line-height:1;letter-spacing:-2px;"><span leaf="">01</span></p>
+          <p style="margin:0;font-size:8px;font-weight:700;color:#9ea096;letter-spacing:2px;"><span leaf="">PART</span></p>
+        </section>
+        <span style="width:1px;height:36px;background:#bfc1b7;flex-shrink:0;display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;"><span leaf="">&nbsp;</span></span>
+        <section>
+          <p style="margin:0 0 1px;font-size:17px;font-weight:800;color:#23251d;letter-spacing:0.2px;"><span leaf="">背景：两个 tag，两件不同性质的事</span></p>
+          <p style="margin:0;font-size:11px;font-weight:600;color:#65675e;letter-spacing:1.2px;"><span leaf="">BACKGROUND · TWO TAGS</span></p>
+        </section>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">先把时间线摆清楚，避免把&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">三个版本的改动</span></span><span leaf="">&nbsp;混成一锅。</span>
+      </p>
+    </section>
+  </section>
+  <!-- 表格1：3列 -->
+  <section style="margin-top:24px;">
+    <section style="border-radius:6px;overflow:hidden;border:1px solid #bfc1b7;background:#fdfdf8;font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="display:flex;background:#eeefe9;border-bottom:1px solid #bfc1b7;">
+        <section style="width:22%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;"><span leaf="">日期</span></section>
+        <section style="width:16%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">版本</span></section>
+        <section style="width:62%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">变更要点</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:22%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">2026-11-27</span></section>
+        <section style="width:16%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">v1.20.3</span></section>
+        <section style="width:62%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">不再把 legacy sparse / multi 向量误判成 dense；批量转换 Value 的分配优化；rate limit 拦截器克隆 CallOption 切片</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:22%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">2026-12-12</span></section>
+        <section style="width:16%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">v1.20.4</span></section>
+        <section style="width:62%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">新增 qdrant/serverless 包（PR #160）；修正 SkipCompatibilityCheck 的注释</span></section>
+      </section>
+      <section style="display:flex;">
+        <section style="width:22%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">2026-12-13</span></section>
+        <section style="width:16%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">v1.20.5</span></section>
+        <section style="width:62%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">重试退避超过 context deadline 时返回原始错误（PR #200）；klauspost/compress 1.18.7 → 1.20.2</span></section>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">v1.20.3 那条“误判”其实对一个有历史数据的库&nbsp;</span><strong style="color:#23251d;"><span leaf="">很致命</span></strong><span leaf="">：老版本会把 legacy 的稀疏向量或 multivector 当成普通 dense 向量去解释，生成的&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">查询语义直接歪掉</span></span><span leaf="">，而服务端不会报错，只是结果不对。如果你是从 1.19 之前的版本一路&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">go get -u</span></span><span leaf="">&nbsp;上来的，先确认一下集合里有没有&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">mixed 结构的向量</span></span><span leaf="">。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">v1.20.4 和 v1.20.5 则是&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">两种完全不同的问题</span></span><span leaf="">。前者是新增能力，后者是修一个&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">静默的错误归类</span></span><span leaf="">——后者更容易被忽略，因为它不报错、不改 API，只是让你的&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">switch status.Code(err)</span></span><span leaf="">&nbsp;走进&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">default</span></span><span leaf="">&nbsp;分支。</span>
+      </p>
+    </section>
+  </section>
+
+  <!-- 章节 02 -->
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="display:flex;align-items:center;gap:14px;">
+        <section style="text-align:center;flex-shrink:0;">
+          <p style="margin:0;font-size:24px;font-weight:800;color:#23251d;line-height:1;letter-spacing:-2px;"><span leaf="">02</span></p>
+          <p style="margin:0;font-size:8px;font-weight:700;color:#9ea096;letter-spacing:2px;"><span leaf="">PART</span></p>
+        </section>
+        <span style="width:1px;height:36px;background:#bfc1b7;flex-shrink:0;display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;"><span leaf="">&nbsp;</span></span>
+        <section>
+          <p style="margin:0 0 1px;font-size:17px;font-weight:800;color:#23251d;letter-spacing:0.2px;"><span leaf="">Serverless 客户端到底改了什么</span></p>
+          <p style="margin:0;font-size:11px;font-weight:600;color:#65675e;letter-spacing:1.2px;"><span leaf="">SERVERLESS CLIENT</span></p>
+        </section>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">qdrant/serverless</span></span><span leaf="">&nbsp;不是另起一套协议，它站在&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">qdrant.Client</span></span><span leaf="">&nbsp;上面，把两件云上必须成立、但自建环境不一定成立的前提&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">强行钉死</span></span><span leaf="">。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">NewClient</span></span><span leaf="">&nbsp;的实现很短，</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">逻辑全在这几行</span></span><span leaf="">：</span>
+      </p>
+    </section>
+  </section>
+  <!-- 代码块1：go -->
+  <section style="margin:0 0 20px;border-radius:8px;overflow:hidden;background:#1E293B;box-shadow:0 4px 16px -8px rgba(15,23,42,0.4);">
+    <section style="display:flex;align-items:center;padding:9px 14px;background:#0F172A;">
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FF5F56;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FFBD2E;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#27C93F;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="margin-left:12px;font-size:12px;color:#64748B;font-family:Consolas,Monaco,monospace;letter-spacing:1px;"><span leaf="">go</span></span>
+    </section>
+    <section style="padding:11px 14px;">
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">func NewClient(config *qdrant.Config) (*Client, error) {</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　cfgCopy := *config</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　cfgCopy.Port = grpcPort   // 443</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　cfgCopy.UseTLS = true</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　cfgCopy.SkipCompatibilityCheck = true</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　points, err := qdrant.NewClient(&amp;cfgCopy)</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　// 每个连接一个 Collections 客户端，轮询使用</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　first := points.GetConnection()</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　collections := []CollectionsServiceClient{NewCollectionsServiceClient(first)}</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　for conn := points.GetConnection(); conn != first; conn = points.GetConnection() {</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　　　collections = append(collections, NewCollectionsServiceClient(conn))</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　}</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　return &amp;Client{points: points, collections: collections}, nil</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">}</span></p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">对着这段代码，有几个推论&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">可以直接验证</span></span><span leaf="">，不需要真实的云端实例。</span>
+      </p>
+    </section>
+  </section>
+  <!-- 表格2：3列 -->
+  <section style="margin-top:24px;">
+    <section style="border-radius:6px;overflow:hidden;border:1px solid #bfc1b7;background:#fdfdf8;font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="display:flex;background:#eeefe9;border-bottom:1px solid #bfc1b7;">
+        <section style="width:30%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;"><span leaf="">你传入的字段</span></section>
+        <section style="width:16%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">实际生效值</span></section>
+        <section style="width:54%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">怎么观测到的</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:30%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">Port: 6334</span></section>
+        <section style="width:16%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">443</span></section>
+        <section style="width:54%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">GetConnection().CanonicalTarget() 返回 dns:///127.0.0.1:443</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:30%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">UseTLS: false</span></section>
+        <section style="width:16%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">true</span></section>
+        <section style="width:54%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">连接本地明文 6334 的 Qdrant 时，请求走 TLS 握手指向 443</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:30%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">SkipCompatibilityCheck: false</span></section>
+        <section style="width:16%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">true</span></section>
+        <section style="width:54%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">对比同配置的普通客户端，HealthCheck 调用次数从 1 变成 0</span></section>
+      </section>
+      <section style="display:flex;">
+        <section style="width:30%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">PoolSize: 4</span></section>
+        <section style="width:16%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">4</span></section>
+        <section style="width:54%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">代码按连接池逐个建 CollectionsServiceClient，轮询取用</span></section>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">我把这三条在本机对着一个真实启动的 Qdrant 1.20.3 跑了一遍。普通客户端指 6334，</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">ListCollections</span></span><span leaf="">&nbsp;正常返回；同样的 Config 喂给 Serverless 客户端，&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">CreateCollection</span></span><span leaf="">&nbsp;直接&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">死在 443 上</span></span><span leaf="">：</span>
+      </p>
+    </section>
+  </section>
+  <!-- 代码块2：text -->
+  <section style="margin:0 0 20px;border-radius:8px;overflow:hidden;background:#1E293B;box-shadow:0 4px 16px -8px rgba(15,23,42,0.4);">
+    <section style="display:flex;align-items:center;padding:9px 14px;background:#0F172A;">
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FF5F56;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FFBD2E;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#27C93F;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="margin-left:12px;font-size:12px;color:#64748B;font-family:Consolas,Monaco,monospace;letter-spacing:1px;"><span leaf="">text</span></span>
+    </section>
+    <section style="padding:11px 14px;">
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">plain new err: &lt;nil&gt;</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">plain target     : dns:///127.0.0.1:6334</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">serverless new err: &lt;nil&gt;</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">serverless target : dns:///127.0.0.1:443</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">serverless CreateCollection: CreateCollection() failed: sl_probe: rpc error: code = Unavailable desc = connection error: desc = "transport: Error while dialing: dial tcp 127.0.0.1:443: connect: connection refused" (245µs)</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">plain ListCollections: [] err=&lt;nil&gt; (1.063ms)</span></p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">245 微秒就失败了</span></span><span leaf="">，因为它连的端口根本不是我给的那个。这条对写测试的人特别不友好：Serverless 客户端&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">没有提供任何“指向别的端口”的入口</span></span><span leaf="">。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">Config.getAddr()</span></span><span leaf="">&nbsp;是&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">fmt.Sprintf("%s:%d", host, port)</span></span><span leaf="">，只有当你传的是合法 IP 时才走&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">net.JoinHostPort</span></span><span leaf="">，也没有解析&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">host:port</span></span><span leaf="">&nbsp;的兜底。所以想用&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">Host: "127.0.0.1:9443"</span></span><span leaf="">&nbsp;绕过固定端口是&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">行不通的</span></span><span leaf="">，拼出来是&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">127.0.0.1:9443:443</span></span><span leaf="">。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">再往下看一层，服务端版本校验被跳过也&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">有代价</span></span><span leaf="">。普通客户端的&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">NewClient</span></span><span leaf="">&nbsp;会先发一次&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">HealthCheck</span></span><span leaf="">&nbsp;拿服务端版本，规则是&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">major 必须一致、minor 差不超过 1</span></span><span leaf="">；不满足就打一条 warn 日志。我用一个假服务端固定返回&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">1.18.0</span></span><span leaf="">，实测输出是：</span>
+      </p>
+    </section>
+  </section>
+  <!-- 代码块3：text -->
+  <section style="margin:0 0 20px;border-radius:8px;overflow:hidden;background:#1E293B;box-shadow:0 4px 16px -8px rgba(15,23,42,0.4);">
+    <section style="display:flex;align-items:center;padding:9px 14px;background:#0F172A;">
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FF5F56;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FFBD2E;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#27C93F;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="margin-left:12px;font-size:12px;color:#64748B;font-family:Consolas,Monaco,monospace;letter-spacing:1px;"><span leaf="">text</span></span>
+    </section>
+    <section style="padding:11px 14px;">
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">WARN msg="Client version is not compatible with server version. Major versions should match and minor version difference must not exceed 1. Set SkipCompatibilityCheck=true to skip version check." clientVersion=v1.20.5 serverVersion=1.18.0</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">A 默认校验: 建连耗时=1.057ms health_check调用=1</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">B 跳过校验: 建连耗时=61µs   health_check调用=0</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">C serverless: 建连耗时=61µs health_check调用=0 target=dns:///127.0.0.1:443</span></p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">建连耗时从&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">1.057 毫秒降到 61 微秒</span></span><span leaf="">，差的就是那次&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">HealthCheck</span></span><span leaf="">&nbsp;往返。Serverless 客户端直接拿到这个收益，同时也拿到了它的副作用：云服务端做了大版本升级，你的客户端不会提醒你，只会在某个字段类型对不上的时候报一个&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">看起来毫无关系的解码错误</span></span><span leaf="">。</span>
+      </p>
+    </section>
+  </section>
+
+  <!-- 章节 03 -->
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="display:flex;align-items:center;gap:14px;">
+        <section style="text-align:center;flex-shrink:0;">
+          <p style="margin:0;font-size:24px;font-weight:800;color:#23251d;line-height:1;letter-spacing:-2px;"><span leaf="">03</span></p>
+          <p style="margin:0;font-size:8px;font-weight:700;color:#9ea096;letter-spacing:2px;"><span leaf="">PART</span></p>
+        </section>
+        <span style="width:1px;height:36px;background:#bfc1b7;flex-shrink:0;display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;"><span leaf="">&nbsp;</span></span>
+        <section>
+          <p style="margin:0 0 1px;font-size:17px;font-weight:800;color:#23251d;letter-spacing:0.2px;"><span leaf="">这套客户端能干什么，不能干什么</span></p>
+          <p style="margin:0;font-size:11px;font-weight:600;color:#65675e;letter-spacing:1.2px;"><span leaf="">CAPABILITY BOUNDARY</span></p>
+        </section>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">Serverless 客户端的 API 是普通客户端的&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">一个子集，不是超集</span></span><span leaf="">。我把&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">serverless</span></span><span leaf="">&nbsp;包里的方法全列出来对照了一遍：</span>
+      </p>
+    </section>
+  </section>
+  <!-- 表格3：3列 -->
+  <section style="margin-top:24px;">
+    <section style="border-radius:6px;overflow:hidden;border:1px solid #bfc1b7;background:#fdfdf8;font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="display:flex;background:#eeefe9;border-bottom:1px solid #bfc1b7;">
+        <section style="width:44%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;"><span leaf="">能力</span></section>
+        <section style="width:29%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">Serverless 客户端</span></section>
+        <section style="width:27%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">普通 qdrant.Client</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:44%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">建集合 / 删集合 / 查集合 / 判断存在</span></section>
+        <section style="width:29%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">有</span></section>
+        <section style="width:27%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">有</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:44%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">列集合</span></section>
+        <section style="width:29%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">只有分页版，靠 OffsetToken 翻页</span></section>
+        <section style="width:27%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">一次列完</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:44%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">改集合参数 / 别名 / 快照</span></section>
+        <section style="width:29%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">无</span></section>
+        <section style="width:27%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">有</span></section>
+      </section>
+      <section style="display:flex;">
+        <section style="width:44%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">点操作（Query、QueryBatch、QueryGroups、Scroll、ScrollAll、Count、Facet、Upsert、Delete、SetPayload、UpdateBatch 等）</span></section>
+        <section style="width:29%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">全部代理给普通客户端</span></section>
+        <section style="width:27%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">有</span></section>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">要点操作的&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">请求结构完全复用</span></span><span leaf="">，这是它最省事的地方：原来写的&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">Upsert</span></span><span leaf="">&nbsp;代码不用改，只需要换 client 的构造方式，并把集合相关的调用从&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">CreateCollection(request)</span></span><span leaf="">&nbsp;换成&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">CreateCollection(ctx, name, config)</span></span><span leaf="">&nbsp;这种更直白的签名。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">集合配置那一层有个&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">容易看漏的约定</span></span><span leaf="">。</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">NewDenseVectors</span></span><span leaf="">&nbsp;生成的是一个键为空字符串的 map：</span>
+      </p>
+    </section>
+  </section>
+  <!-- 代码块4：go -->
+  <section style="margin:0 0 20px;border-radius:8px;overflow:hidden;background:#1E293B;box-shadow:0 4px 16px -8px rgba(15,23,42,0.4);">
+    <section style="display:flex;align-items:center;padding:9px 14px;background:#0F172A;">
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FF5F56;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FFBD2E;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#27C93F;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="margin-left:12px;font-size:12px;color:#64748B;font-family:Consolas,Monaco,monospace;letter-spacing:1px;"><span leaf="">go</span></span>
+    </section>
+    <section style="padding:11px 14px;">
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">func NewDenseVectors(config *DenseVectorConfig) map[string]*DenseVectorConfig {</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　return map[string]*DenseVectorConfig{"": config}</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">}</span></p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">空键代表“未命名向量”，而点操作的默认向量名恰好也是空字符串。所以你如果在 Serverless 侧建了一个命名向量（比如&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">text</span></span><span leaf="">），点操作里不带向量名就会报&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">Not existing vector name</span></span><span leaf="">。命名向量要自己拼 map，&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">NewDenseVectors</span></span><span leaf="">&nbsp;只负责&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">最常见的单向量场景</span></span><span leaf="">。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">还有一条写在&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">doc.go</span></span><span leaf="">&nbsp;里、但很容易被当成注释忽略的限制：这个包生成的 proto 类型和&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">qdrant-cloud-public-api</span></span><span leaf="">&nbsp;的同名定义会&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">撞注册表</span></span><span leaf="">，官方要求同时引入时设置&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">GOLANG_PROTOBUF_REGISTRATION_CONFLICT=warn</span></span><span leaf="">，否则&nbsp;</span><strong style="color:#23251d;"><span leaf="">启动就 panic</span></strong><span leaf="">。我本机引了 cloud 的&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">account/v1</span></span><span leaf="">&nbsp;包做验证，没有触发——因为它是不同的 proto 文件；这条属于“官方声明的约束，我未能复现全部组合”，上线前按文档设置环境变量最省事。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">做上面这组对照时，本地服务端是&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">最省事的做法</span></span><span leaf="">：官方 release 直接给&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">静态二进制</span></span><span leaf="">，不需要 Docker，也不需要 Rust 工具链。</span>
+      </p>
+    </section>
+  </section>
+  <!-- 代码块5：bash -->
+  <section style="margin:0 0 20px;border-radius:8px;overflow:hidden;background:#1E293B;box-shadow:0 4px 16px -8px rgba(15,23,42,0.4);">
+    <section style="display:flex;align-items:center;padding:9px 14px;background:#0F172A;">
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FF5F56;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FFBD2E;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#27C93F;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="margin-left:12px;font-size:12px;color:#64748B;font-family:Consolas,Monaco,monospace;letter-spacing:1px;"><span leaf="">bash</span></span>
+    </section>
+    <section style="padding:11px 14px;">
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">curl -sL -o qdrant.tgz \</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64-unknown-linux-musl.tar.gz</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">tar xzf qdrant.tgz &amp;&amp; ./qdrant --version          # qdrant 1.20.3</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">QDRANT__STORAGE__STORAGE_PATH=/tmp/qdata QDRANT__TELEMETRY_DISABLED=true ./qdrant &amp;</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">curl -s -o /dev/null -w '%{http_code}\n' http://127.0.0.1:6333/   # 200</span></p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">跑起来之后 gRPC 在 6334、REST 在 6333，&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">qdrant.NewClient</span></span><span leaf="">&nbsp;直接可用。这一步的意义是提供一个“确定能连通”的&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">基线</span></span><span leaf="">：如果连普通客户端都失败，后面 Serverless 客户端的 443 报错就没有分析价值了。</span>
+      </p>
+    </section>
+  </section>
+
+  <!-- 章节 04 -->
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="display:flex;align-items:center;gap:14px;">
+        <section style="text-align:center;flex-shrink:0;">
+          <p style="margin:0;font-size:24px;font-weight:800;color:#23251d;line-height:1;letter-spacing:-2px;"><span leaf="">04</span></p>
+          <p style="margin:0;font-size:8px;font-weight:700;color:#9ea096;letter-spacing:2px;"><span leaf="">PART</span></p>
+        </section>
+        <span style="width:1px;height:36px;background:#bfc1b7;flex-shrink:0;display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;"><span leaf="">&nbsp;</span></span>
+        <section>
+          <p style="margin:0 0 1px;font-size:17px;font-weight:800;color:#23251d;letter-spacing:0.2px;"><span leaf="">重试语义：v1.20.5 修的是错误码被改写</span></p>
+          <p style="margin:0;font-size:11px;font-weight:600;color:#65675e;letter-spacing:1.2px;"><span leaf="">RETRY SEMANTICS</span></p>
+        </section>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">第二个改动&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">更隐蔽</span></span><span leaf="">。改前的代码在决定“要不要退避”时，只拿服务端给的&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">retry-after</span></span><span leaf="">&nbsp;去和剩余 deadline 比：</span>
+      </p>
+    </section>
+  </section>
+  <!-- 代码块6：go v1.20.4 -->
+  <section style="margin:0 0 20px;border-radius:8px;overflow:hidden;background:#1E293B;box-shadow:0 4px 16px -8px rgba(15,23,42,0.4);">
+    <section style="display:flex;align-items:center;padding:9px 14px;background:#0F172A;">
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FF5F56;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FFBD2E;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#27C93F;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="margin-left:12px;font-size:12px;color:#64748B;font-family:Consolas,Monaco,monospace;letter-spacing:1px;"><span leaf="">go · v1.20.4</span></span>
+    </section>
+    <section style="padding:11px 14px;">
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">// v1.20.4</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">serverWait := retryAfter(err, trailer)</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">if deadline, ok := ctx.Deadline(); ok &amp;&amp; time.Until(deadline) &lt; serverWait {</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　return err</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">}</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">backoff := max(rc.backoffDuration(attempt), serverWait)</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">timer := time.NewTimer(backoff)</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">select {</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">case &lt;-ctx.Done():</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　return ctx.Err()   // 这里把原始错误换成了 context 错误</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">case &lt;-timer.C:</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">}</span></p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">客户端自己的退避时间是带 full jitter 的指数退避，基数是 100ms、上限 5s，实际值可能在 0 到上界之间随机。当服务端没有下发&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">retry-after</span></span><span leaf="">（比如直接&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">Unavailable</span></span><span leaf="">），&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">serverWait</span></span><span leaf="">&nbsp;是 0，这道检查&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">等于没有</span></span><span leaf="">。于是拦截器会睡进 deadline，&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">ctx.Done()</span></span><span leaf="">&nbsp;触发，返回&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">ctx.Err()</span></span><span leaf="">——调用方拿到的 code 变成&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">Unknown</span></span><span leaf="">，而真正的&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">ResourceExhausted</span></span><span leaf="">&nbsp;消失了。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">v1.20.5 把两行&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">调了个顺序</span></span><span leaf="">，用合并后的&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">backoff</span></span><span leaf="">&nbsp;去比 deadline，并且判定超过时&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">直接返回原始错误</span></span><span leaf="">：</span>
+      </p>
+    </section>
+  </section>
+  <!-- 代码块7：go v1.20.5 -->
+  <section style="margin:0 0 20px;border-radius:8px;overflow:hidden;background:#1E293B;box-shadow:0 4px 16px -8px rgba(15,23,42,0.4);">
+    <section style="display:flex;align-items:center;padding:9px 14px;background:#0F172A;">
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FF5F56;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FFBD2E;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#27C93F;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="margin-left:12px;font-size:12px;color:#64748B;font-family:Consolas,Monaco,monospace;letter-spacing:1px;"><span leaf="">go · v1.20.5</span></span>
+    </section>
+    <section style="padding:11px 14px;">
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">// v1.20.5</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">backoff := max(rc.backoffDuration(attempt), retryAfter(err, trailer))</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">if deadline, ok := ctx.Deadline(); ok &amp;&amp; time.Until(deadline) &lt; backoff {</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　return err</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">}</span></p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">我用一个假 gRPC 服务端（手写&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">qdrant.Points</span></span><span leaf="">&nbsp;的&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">Scroll</span></span><span leaf="">&nbsp;handler，按配置返回状态码和&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">retry-after</span></span><span leaf="">）分别跑两个版本，参数统一是&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">MaxRetries: 3, BaseBackoff: 2s, MaxBackoff: 5s</span></span><span leaf="">：</span>
+      </p>
+    </section>
+  </section>
+  <!-- 表格4：3列 -->
+  <section style="margin-top:24px;">
+    <section style="border-radius:6px;overflow:hidden;border:1px solid #bfc1b7;background:#fdfdf8;font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="display:flex;background:#eeefe9;border-bottom:1px solid #bfc1b7;">
+        <section style="width:46%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;"><span leaf="">场景</span></section>
+        <section style="width:27%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">v1.20.4</span></section>
+        <section style="width:27%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">v1.20.5</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:46%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">ResourceExhausted，无 retry-after，deadline 1s</span></section>
+        <section style="width:27%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">code=Unknown，1.000s，3 次</span></section>
+        <section style="width:27%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">code=ResourceExhausted，970ms，2 次</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:46%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">Unavailable，无 retry-after，deadline 1s</span></section>
+        <section style="width:27%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">code=Unknown，1.000s，3 次</span></section>
+        <section style="width:27%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">code=Unavailable，463µs，1 次</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:46%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">ResourceExhausted，retry-after=5s，deadline 1s</span></section>
+        <section style="width:27%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">code=ResourceExhausted，593µs，1 次</span></section>
+        <section style="width:27%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">code=ResourceExhausted，359µs，1 次</span></section>
+      </section>
+      <section style="display:flex;">
+        <section style="width:46%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">同上，deadline 30s</span></section>
+        <section style="width:27%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">15.005s，4 次</span></section>
+        <section style="width:27%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">15.010s，4 次</span></section>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">最要命的是前两行</span></span><span leaf="">。老版本不但把错误码改成了&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">Unknown</span></span><span leaf="">，还&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">硬睡到 deadline 才返回</span></span><span leaf="">，延迟直接顶满；新版本在&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">Unavailable</span></span><span leaf="">&nbsp;那次只花 463 微秒就放弃，因为剩余时间连第一次退避都不够。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">这也解释了一批“限流时日志里全是 Unknown”的现场。如果你的代码是这样写的：</span>
+      </p>
+    </section>
+  </section>
+  <!-- 代码块8：go -->
+  <section style="margin:0 0 20px;border-radius:8px;overflow:hidden;background:#1E293B;box-shadow:0 4px 16px -8px rgba(15,23,42,0.4);">
+    <section style="display:flex;align-items:center;padding:9px 14px;background:#0F172A;">
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FF5F56;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FFBD2E;margin-right:7px;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#27C93F;font-size:0;line-height:0;overflow:hidden;">.</span>
+      <span style="margin-left:12px;font-size:12px;color:#64748B;font-family:Consolas,Monaco,monospace;letter-spacing:1px;"><span leaf="">go</span></span>
+    </section>
+    <section style="padding:11px 14px;">
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">if status.Code(err) == codes.ResourceExhausted {</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">　// 退避、降级、打点</span></p>
+      <p style="margin:0;font-family:'SF Mono',Consolas,Monaco,monospace;font-size:13px;line-height:1.6;color:#E2E8F0;"><span leaf="">}</span></p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">在 v1.20.4 上这段&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">永远不会命中</span></span><span leaf="">，因为错误在到达你手里之前已经被换掉了。升级之后行为会突然“变对”，反而可能暴露出之前&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">被吞掉的限流流量</span></span><span leaf="">。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">第四行也值得看：两边都是 15 秒、4 次尝试。这说明&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">retry-after</span></span><span leaf="">&nbsp;的&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">语义没变</span></span><span leaf="">——它会把退避拉长到服务端要求的值（上限 30 秒），只是现在这个值被合并进 deadline 判断里一起考虑了。</span>
+      </p>
+    </section>
+  </section>
+
+  <!-- 章节 05 -->
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="display:flex;align-items:center;gap:14px;">
+        <section style="text-align:center;flex-shrink:0;">
+          <p style="margin:0;font-size:24px;font-weight:800;color:#23251d;line-height:1;letter-spacing:-2px;"><span leaf="">05</span></p>
+          <p style="margin:0;font-size:8px;font-weight:700;color:#9ea096;letter-spacing:2px;"><span leaf="">PART</span></p>
+        </section>
+        <span style="width:1px;height:36px;background:#bfc1b7;flex-shrink:0;display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;"><span leaf="">&nbsp;</span></span>
+        <section>
+          <p style="margin:0 0 1px;font-size:17px;font-weight:800;color:#23251d;letter-spacing:0.2px;"><span leaf="">连接池和批量写入，数字比直觉更朴素</span></p>
+          <p style="margin:0;font-size:11px;font-weight:600;color:#65675e;letter-spacing:1.2px;"><span leaf="">PERFORMANCE BENCHMARK</span></p>
+        </section>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">客户端默认开 3 条连接，&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">PoolSize</span></span><span leaf="">&nbsp;可调。我原本以为并发查询时&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">池越大越好，实测并不成立</span></span><span leaf="">。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">环境是这台&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">2 核的机器</span></span><span leaf="">，Qdrant 1.20.3 单进程，128 维、余弦距离、5000 条随机向量，40 个 goroutine 各打 100 次&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">Query</span></span><span leaf="">（&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">limit=10</span></span><span leaf="">，不带 payload），每个池大小跑两轮：</span>
+      </p>
+    </section>
+  </section>
+  <!-- 表格5：4列 -->
+  <section style="margin-top:24px;">
+    <section style="border-radius:6px;overflow:hidden;border:1px solid #bfc1b7;background:#fdfdf8;font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="display:flex;background:#eeefe9;border-bottom:1px solid #bfc1b7;">
+        <section style="width:25%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;"><span leaf="">PoolSize</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">QPS（两轮）</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">p50</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">p95</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">1</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">5851.6 / 5686.4</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">6.54 / 6.64 ms</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">10.45 / 10.80 ms</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">3（默认）</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">5622.7 / 5569.2</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">6.72 / 6.66 ms</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">11.83 / 11.92 ms</span></section>
+      </section>
+      <section style="display:flex;">
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">8</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">5340.2 / 5353.1</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">7.10 / 7.17 ms</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">12.35 / 12.34 ms</span></section>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">PoolSize=1</span></span><span leaf="">&nbsp;反而最快，p95 也最低。gRPC 本身在单条 HTTP/2 连接上多路复用，瓶颈在这台 2 核机器的&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">服务端 CPU，而不是连接数</span></span><span leaf="">；每多一条连接，只是多一份上下文切换和内存带宽争抢。这个结论有前提：服务端只有 2 核、查询都是轻量 ANN。如果你在做大批量写入或服务端核数更多，池的价值会回来，&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">别直接照抄</span></span><span leaf="">。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">批量写入的&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">拐点则更明确</span></span><span leaf="">。同样是 5000 条 128 维向量、&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">Wait=true</span></span><span leaf="">，换不同的批次大小：</span>
+      </p>
+    </section>
+  </section>
+  <!-- 表格6：4列 -->
+  <section style="margin-top:24px;">
+    <section style="border-radius:6px;overflow:hidden;border:1px solid #bfc1b7;background:#fdfdf8;font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="display:flex;background:#eeefe9;border-bottom:1px solid #bfc1b7;">
+        <section style="width:25%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;"><span leaf="">批次</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">总耗时</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">吞吐</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:12px;font-weight:800;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">单批平均</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">50</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">144 ms</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">34,811 点/s</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">1.44 ms</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">200</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">72 ms</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">69,569 点/s</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">2.87 ms</span></section>
+      </section>
+      <section style="display:flex;border-bottom:1px solid #bfc1b7;">
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">1000</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">53 ms</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">93,884 点/s</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">10.65 ms</span></section>
+      </section>
+      <section style="display:flex;">
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#4d4f46;"><span leaf="">5000</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">60 ms</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">83,954 点/s</span></section>
+        <section style="width:25%;padding:10px 12px;font-size:13px;color:#23251d;border-left:1px solid #bfc1b7;"><span leaf="">59.56 ms</span></section>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">从 50 到 1000，吞吐涨了 2.7 倍，几乎全是 RPC 次数减少带来的；再往上一次塞 5000 就不划算了，单批 59 毫秒里包含了服务端的索引构建与 WAL 落盘，反而比 1000 略慢。1000 附近是这个环境下的&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">甜点</span></span><span leaf="">，但换机器要重测。</span>
+      </p>
+    </section>
+  </section>
+
+  <!-- 章节 06 -->
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="display:flex;align-items:center;gap:14px;">
+        <section style="text-align:center;flex-shrink:0;">
+          <p style="margin:0;font-size:24px;font-weight:800;color:#23251d;line-height:1;letter-spacing:-2px;"><span leaf="">06</span></p>
+          <p style="margin:0;font-size:8px;font-weight:700;color:#9ea096;letter-spacing:2px;"><span leaf="">PART</span></p>
+        </section>
+        <span style="width:1px;height:36px;background:#bfc1b7;flex-shrink:0;display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;"><span leaf="">&nbsp;</span></span>
+        <section>
+          <p style="margin:0 0 1px;font-size:17px;font-weight:800;color:#23251d;letter-spacing:0.2px;"><span leaf="">生产落地：几件必须先确认的事</span></p>
+          <p style="margin:0;font-size:11px;font-weight:600;color:#65675e;letter-spacing:1.2px;"><span leaf="">PRODUCTION CHECKLIST</span></p>
+        </section>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">第一，</span><strong style="color:#23251d;"><span leaf="">Serverless 客户端不是“换个 constructor”就完事</span></strong><span leaf="">。它固定 443 + TLS、跳过版本校验、集合接口换签名，这三条都得在代码里&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">显式处理</span></span><span leaf="">。尤其是测试：你不能用本地 Qdrant 去跑它的集成测试，因为端口写死了，本机也通常没有权限绑 443。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">第二，</span><strong style="color:#23251d;"><span leaf="">把集合相关的调用单独抽一层</span></strong><span leaf="">。点操作两边签名一致，集合操作不一致，最省心的做法是&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">定义一个小接口</span></span><span leaf="">，自建环境走&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">qdrant.Client</span></span><span leaf="">、云上走&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">serverless.Client</span></span><span leaf="">，而不是在业务代码里到处&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">if serverless</span></span><span leaf="">。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">第三，</span><strong style="color:#23251d;"><span leaf="">重试要配，但别指望它兜住一切</span></strong><span leaf="">。拦截器&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">只对一元调用生效</span></span><span leaf="">，且只重试&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">Unavailable</span></span><span leaf="">&nbsp;和&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">ResourceExhausted</span></span><span leaf="">；&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">ScrollAll</span></span><span leaf="">&nbsp;返回的是迭代器，内部按批拉取，不走这个拦截器。长扫描任务的重试得自己在循环里做。&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">retry-after</span></span><span leaf="">&nbsp;上限 30 秒，服务端写 60 也只等 30。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">第四，</span><strong style="color:#23251d;"><span leaf="">升级到 v1.20.5 后，盯一下 Unknown 的比例</span></strong><span leaf="">。如果监控里&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">Unknown</span></span><span leaf="">&nbsp;的错误数明显下降、&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">ResourceExhausted</span></span><span leaf="">&nbsp;上升，那不是新出了问题，是之前被改写的错误终于&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">露出了真面目</span></span><span leaf="">，限流策略该跟着调。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">第五，</span><strong style="color:#23251d;"><span leaf="">别为了“现代化”把池开大</span></strong><span leaf="">。先按默认 3 跑，&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">用 p95 和 QPS 说话</span></span><span leaf="">；2 核服务端的实测已经说明，多加连接只会让尾延迟变差。</span>
+      </p>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">第六，</span><strong style="color:#23251d;"><span leaf="">版本兼容检查在云上是关掉的</span></strong><span leaf="">。云服务端升级不会通知你，所以至少把客户端的&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">go.mod</span></span><span leaf="">&nbsp;版本和一次冒烟测试&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">写进 CI</span></span><span leaf="">，别等到某个&nbsp;</span><span style="background:#eeefe9;color:#23251d;padding:2px 6px;border-radius:4px;font-family:ui-monospace,Menlo,Monaco,Consolas,monospace;font-size:13px;border:1px solid #b6b7af;"><span leaf="">Upsert</span></span><span leaf="">&nbsp;报解码错才发现两边差了三个 minor。</span>
+      </p>
+    </section>
+  </section>
+
+  <!-- 参考资料：组件9 前导词标题 + 组件13 无序列表 -->
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;border-bottom:1px solid #bfc1b7;padding-bottom:10px;">
+        <span style="font-size:10px;font-weight:800;letter-spacing:3px;color:#ed7b2f;text-transform:uppercase;"><span leaf="">REFERENCE</span></span>
+        <span style="font-size:18px;font-weight:800;color:#23251d;line-height:1.2;"><span leaf="">参考资料</span></span>
+        <span style="margin-left:auto;font-size:10px;color:#9ea096;font-variant-numeric:tabular-nums;"><span leaf="">APPENDIX</span></span>
+      </section>
+    </section>
+  </section>
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <ul style="margin:0;padding-left:22px;line-height:1.8;list-style-position:outside;">
+        <li style="margin-bottom:8px;font-size:15px;color:#4d4f46;list-style-type:disc;">
+          <section><span leaf="">qdrant/go-client v1.20.4 Release — github.com/qdrant/go-client/releases/tag/v1.20.4</span></section>
+        </li>
+        <li style="margin-bottom:8px;font-size:15px;color:#4d4f46;list-style-type:disc;">
+          <section><span leaf="">qdrant/go-client v1.20.5 Release — github.com/qdrant/go-client/releases/tag/v1.20.5</span></section>
+        </li>
+        <li style="margin-bottom:8px;font-size:15px;color:#4d4f46;list-style-type:disc;">
+          <section><span leaf="">PR #160：Add support for Qdrant Serverless — github.com/qdrant/go-client/pull/160</span></section>
+        </li>
+        <li style="margin-bottom:8px;font-size:15px;color:#4d4f46;list-style-type:disc;">
+          <section><span leaf="">PR #200：Return the error when retry backoff runs past the context deadline — github.com/qdrant/go-client/pull/200</span></section>
+        </li>
+        <li style="margin-bottom:8px;font-size:15px;color:#4d4f46;list-style-type:disc;">
+          <section><span leaf="">qdrant/go-client 源码：qdrant/serverless — github.com/qdrant/go-client/tree/master/qdrant/serverless</span></section>
+        </li>
+        <li style="margin-bottom:8px;font-size:15px;color:#4d4f46;list-style-type:disc;">
+          <section><span leaf="">Qdrant 1.20.3 Release — github.com/qdrant/qdrant/releases/tag/v1.20.3</span></section>
+        </li>
+        <li style="margin-bottom:8px;font-size:15px;color:#4d4f46;list-style-type:disc;">
+          <section><span leaf="">站内延伸：Go 向量检索实战（pgvector、VectorChord、Qdrant 三方对比与 RAG 接入）· Go 1.27.5 安全更新实测 · Golang 专题总览</span></section>
+        </li>
+      </ul>
+    </section>
+  </section>
+
+  <!-- 组件31 暗色摘要边框：全文收束金句 -->
+  <section style="margin-top:24px;">
+    <section style="background:#1e1f23;border:1px solid #23251d;padding:8px;box-sizing:border-box;border-radius:6px;font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <section style="border:1px solid rgba(255,255,255,0.16);border-radius:4px;padding:20px 22px;">
+        <p style="margin:0 0 8px;font-size:10px;line-height:1.6;color:#a3a3a3;letter-spacing:4px;font-weight:800;"><span leaf="">CONCLUSION · 核心结论</span></p>
+        <p style="margin:0;font-size:16px;line-height:1.9;color:#fafafa;font-weight:700;"><span leaf="">Serverless 客户端钉死的是一组云上前提，v1.20.5 修正的是被改写掉的原始错误——两处改动都指向同一件事：这次升级要改的是代码，不只是版本号。</span></p>
+      </section>
+    </section>
+  </section>
+
+  <!-- 固定签名段落（组件10） -->
+  <section style="margin-top:24px;">
+    <section style="font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="margin:0;font-size:14px;line-height:1.9;text-align:justify;color:#4d4f46;">
+        <span leaf="">我是&nbsp;</span><span style="border-bottom:2px solid #ed7b2f;font-weight:600;color:#23251d;"><span leaf="">PFinal南丞</span></span><span leaf="">，{{一句话简介，如：长期关注 Go 生态与向量数据库工程实践}}。</span>
+      </p>
+    </section>
+  </section>
+
+  <!-- 组件28 结尾行动区 -->
+  <section style="margin-top:24px;">
+    <section style="background:#fdfdf8;border:1px solid #bfc1b7;border-radius:6px;padding:22px 16px;text-align:center;font-family:'IBM Plex Sans',-apple-system,sans-serif;">
+      <p style="font-size:13px;font-weight:700;color:#23251d;line-height:1.6;margin:0 0 14px;"><span leaf="">如果你觉得今天这篇有收获，欢迎点赞、在看、转发三连，我们下篇见</span></p>
+      <section style="display:flex;justify-content:center;gap:18px;margin-bottom:14px;flex-wrap:wrap;">
+        <section style="text-align:center;color:#4d4f46;">
+          <section style="width:40px;height:40px;display:flex;align-items:center;justify-content:center;margin:0 auto 6px;background:#eeefe9;border-radius:6px;border:1px solid #bfc1b7;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path></svg>
+          </section>
+          <span style="font-size:11px;font-weight:600;"><span leaf="">赞</span></span>
+        </section>
+        <section style="text-align:center;color:#4d4f46;">
+          <section style="width:40px;height:40px;display:flex;align-items:center;justify-content:center;margin:0 auto 6px;background:#eeefe9;border-radius:6px;border:1px solid #bfc1b7;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path></svg>
+          </section>
+          <span style="font-size:11px;font-weight:600;"><span leaf="">在看</span></span>
+        </section>
+        <section style="text-align:center;color:#23251d;">
+          <section style="width:40px;height:40px;display:flex;align-items:center;justify-content:center;margin:0 auto 6px;background:#d4c9b8;border-radius:6px;border:1px solid #b17816;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#23251d" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </section>
+          <span style="font-size:11px;font-weight:700;"><span leaf="">收藏</span></span>
+        </section>
+      </section>
+      <p style="line-height:1.6;font-size:10px;color:#9ea096;letter-spacing:2px;margin:0;font-weight:500;"><span leaf="">THANKS FOR READING</span></p>
+    </section>
+  </section>
+
+</section>
+
+<p style="display:none;">
+  <mp-style-type data-value="3"></mp-style-type>
+</p>

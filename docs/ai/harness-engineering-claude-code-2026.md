@@ -639,3 +639,7 @@ subAgents := map[string]*SubAgent{
 Harness Engineering 不是 prompt 优化的升级版，而是 **AI Agent 时代的"操作系统内核"**。当 LLM 成为新的 CPU，Harness 就是 Linux 内核——它管理上下文（内存）、调度工具（系统调用）、执行评估（系统调用返回值），让上层的应用开发摆脱"咒语工程"。
 
 2026 下半年的工程团队面临一个清晰选择：继续 Vibe Coding，在生产事故中疲于奔命；还是投资 Harness 基础设施，让 AI Agent 真正成为可治理的工程力量。历史告诉我们，**抽象层级的跃迁永远发生在工程化拐点**——Harness 就是 AI 编程的工程化拐点。
+
+---
+
+**AI Agent 系列**：这篇是系列里的一篇。六层工程化（编排 / 记忆 / 工具可靠性 / 评测 / 可观测 / 前端协议）的先后顺序与按问题找文章的索引在 [AI Agent 工程化全景 2026](/ai/ai-agent-engineering-overview-2026)。

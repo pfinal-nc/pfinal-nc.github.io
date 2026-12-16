@@ -143,3 +143,7 @@ Python 侧的生产实践和 FastMCP 与官方 SDK 的对比见 [FastMCP 3.0 实
 **别为了"架构完整"上 A2A。** 单 Agent 加 MCP 能解决 80% 的场景，剩下的 20% 里还有一半其实是工具设计问题，不是 Agent 协作问题。
 
 MCP 这一年变得复杂了，但复杂的地方不在协议，在它周围。把四层分清楚，哪层该用现成的、哪层必须自己扛，基本就不会走弯路了。
+
+---
+
+相邻两个全景页：[AI Agent 工程化全景 2026](/ai/ai-agent-engineering-overview-2026)（记忆与工具可靠性是 MCP 的上层）、[RAG 落地全景 2026](/ai/rag-engineering-overview-2026)（知识注入与工具调用的边界）。

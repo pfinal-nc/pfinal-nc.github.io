@@ -748,3 +748,7 @@ results = collection.search(
 - [Milvus 文档](https://milvus.io/docs)
 - [Weaviate 文档](https://weaviate.io/developers/weaviate)
 - [MTEB Leaderboard](https://huggingface.co/spaces/mteb/leaderboard)
+
+---
+
+**RAG 系列**：这篇是系列里的一篇。切分、检索、重排、向量库选型、评估五个环节的完整链路在 [RAG 落地全景 2026](/ai/rag-engineering-overview-2026)。
