@@ -401,3 +401,7 @@ golang/go #81450 不是一次 "为了少装一个 gcc" 的小优化，它实际�
 - [Go Blog：Perfectly Reproducible, Verified Go Toolchain Builds](https://go.dev/blog/rebuild)
 - [System V AMD64 ABI](https://gitlab.com/x86-psABIs/x86-64-ABI)
 - [Procedure Call Standard for the ARM 64-bit Architecture (AAPCS64)](https://github.com/ARM-software/abi-aa/blob/main/aapcs64/aapcs64.rst)
+
+---
+
+**Go 1.28 系列**：这篇是系列里的一篇。五个特性的影响面、升级顺序与按场景的索引在 [Go 1.28 全景](/dev/backend/golang/go-1-28-overview-2026)。

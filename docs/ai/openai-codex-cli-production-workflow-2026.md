@@ -377,3 +377,7 @@ OpenAI Codex CLI 2026 已经把 AI 编程从「辅助写代码」推进到「可
 3. [OpenAI Codex Best Practices for 2026](https://www.getmaxim.ai/articles/openai-codex-best-practices-for-2026-workflows-governance-and-multi-provider-routing/)
 4. [Cursor vs Windsurf vs Cline 2026 Comparison](https://appscale.blog/en/blog/cursor-vs-windsurf-vs-cline-vs-copilot-ai-coding-agents-2026)
 5. [The Complete Guide to Vibe Coding in 2026](https://www.contextstudios.ai/blog/the-complete-guide-to-vibe-coding-in-2026-ai-assisted-software-development)
+
+---
+
+**AI Agent 系列**：这篇是系列里的一篇。六层工程化（编排 / 记忆 / 工具可靠性 / 评测 / 可观测 / 前端协议）的先后顺序与按问题找文章的索引在 [AI Agent 工程化全景 2026](/ai/ai-agent-engineering-overview-2026)。

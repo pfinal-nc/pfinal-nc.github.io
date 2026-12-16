@@ -1215,3 +1215,7 @@ Agent Eval 不是一个"写完就完"的工作，而是一个需要持续迭代�
 ---
 
 *所有代码已整理到 GitHub：`github.com/pfinal/go-agent-eval`*
+
+---
+
+**AI Agent 系列**：这篇是系列里的一篇。六层工程化（编排 / 记忆 / 工具可靠性 / 评测 / 可观测 / 前端协议）的先后顺序与按问题找文章的索引在 [AI Agent 工程化全景 2026](/ai/ai-agent-engineering-overview-2026)。

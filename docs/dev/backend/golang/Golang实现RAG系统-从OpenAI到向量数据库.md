@@ -1380,3 +1380,6 @@ func hashQuestion(q string) string {
 - [基于Golang的高性能游戏接口设计](/thinking/method/基于golang%20的高性能游戏接口设计)
 - [Go开发终端小工具](/dev/backend/golang/Go%20开发终端小工具)
 
+---
+
+**RAG 系列**：这篇是系列里的一篇。切分、检索、重排、向量库选型、评估五个环节的完整链路在 [RAG 落地全景 2026](/ai/rag-engineering-overview-2026)。

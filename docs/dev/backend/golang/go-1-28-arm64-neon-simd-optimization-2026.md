@@ -554,3 +554,7 @@ Go 1.28 的 arm64 NEON 优化是一个重要的里程碑——它标志着 Go �
 - Portable SIMD 提案 #78902 — https://github.com/golang/go/issues/78902
 - ARM NEON 程序员指南 — https://developer.arm.com/documentation/den0018/latest/
 - Go 周刊 2026W31 — http://www.hqwc.cn/a/858523.html
+
+---
+
+**Go 1.28 系列**：这篇是系列里的一篇。五个特性的影响面、升级顺序与按场景的索引在 [Go 1.28 全景](/dev/backend/golang/go-1-28-overview-2026)。

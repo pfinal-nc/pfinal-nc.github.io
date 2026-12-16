@@ -894,3 +894,7 @@ func generateMetricsDashboard() string {
 > 技术路上的苦行僧
 >
 > —— PFinalClub 标语
+
+---
+
+**RAG 系列**：这篇是系列里的一篇。切分、检索、重排、向量库选型、评估五个环节的完整链路在 [RAG 落地全景 2026](/ai/rag-engineering-overview-2026)。

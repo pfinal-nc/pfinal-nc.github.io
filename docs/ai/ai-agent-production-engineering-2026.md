@@ -734,3 +734,7 @@ Agent 生产化成熟度模型
 - [LangGraph Documentation](https://langchain-ai.github.io/langgraph/)
 - [OpenAI Agents SDK](https://platform.openai.com/docs/guides/agents)
 - [Anthropic MCP Specification](https://spec.modelcontextprotocol.io/)
+
+---
+
+**AI Agent 系列**：这篇是系列里的一篇。六层工程化（编排 / 记忆 / 工具可靠性 / 评测 / 可观测 / 前端协议）的先后顺序与按问题找文章的索引在 [AI Agent 工程化全景 2026](/ai/ai-agent-engineering-overview-2026)。

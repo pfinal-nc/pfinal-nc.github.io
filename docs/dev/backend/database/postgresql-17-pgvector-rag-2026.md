@@ -243,3 +243,7 @@ CREATE TABLE chunks_2026q2 PARTITION OF chunks
 - [Golang RAG 系统实战 2026：OpenAI + Qdrant 从零构建生产级检索（完整代码）](/dev/backend/golang/Golang实现RAG系统-从OpenAI到向量数据库)
 - [向量数据库选型 2026：Qdrant vs Milvus vs Weaviate vs pgvector](/ai/vector-database-selection-2026)
 - [RAG 系统架构设计与实现：从原理到生产落地](/ai/rag-system-architecture)
+
+---
+
+**RAG 系列**：这篇是系列里的一篇。切分、检索、重排、向量库选型、评估五个环节的完整链路在 [RAG 落地全景 2026](/ai/rag-engineering-overview-2026)。
