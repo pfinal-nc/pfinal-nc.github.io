@@ -11,6 +11,61 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/security/offensive/cve-2026-143204-linux-tcp-socket-uaf-lpe-go-audit-2026",
+            "content_html": "CVE-2026-143204 是一处 CVSS 7.8 的 Linux 内核本地提权：监听 socket 的数据包在 cBPF 里被延迟处理时，另一线程用 connect(AF_UNSPEC) 改变 socket 角色，tcp_check_req() 创建的子 socket 浅拷贝乱序队列，释放后父 socket 仍持有野指针形成 UAF。本文拆开状态迁移与堆布局两环，给出 Go 写的暴露面巡检器，覆盖多用户主机、容器宿主与 CI runner。",
+            "url": "https://friday-go.icu/security/offensive/cve-2026-143204-linux-tcp-socket-uaf-lpe-go-audit-2026",
+            "title": "CVE-2026-143204 拆解：Linux TCP socket 角色切换 UAF 提权链与 Go 暴露面巡检",
+            "summary": "CVE-2026-143204 是一处 CVSS 7.8 的 Linux 内核本地提权：监听 socket 的数据包在 cBPF 里被延迟处理时，另一线程用 connect(AF_UNSPEC) 改变 socket 角色，tcp_check_req() 创建的子 socket 浅拷贝乱序队列，释放后父 socket 仍持有野指针形成 UAF。本文拆开状态迁移与堆布局两环，给出 Go 写的暴露面巡检器，覆盖多用户主机、容器宿主与 CI runner。",
+            "date_modified": "2026-12-17T10:45:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "security",
+                "cve",
+                "linux",
+                "kernel",
+                "golang"
+            ]
+        },
+        {
+            "id": "https://friday-go.icu/ai/mcp-stdio-gateway-go-daemon-2026",
+            "content_html": "开三个 IDE 窗口就启动三份 MCP server，内存翻倍、密钥散落、工具全塞进 prompt。2026 年底走红的 Go/Rust MCP 网关解决的就是这件事：把分散的 stdio 子进程收敛到一个常驻守护进程，集中管理凭证、过滤工具、统一审计。本文用 Go 从零写一个可用的 MCP 网关骨架，讲清进程复用、工具裁剪与凭证边界的实现。",
+            "url": "https://friday-go.icu/ai/mcp-stdio-gateway-go-daemon-2026",
+            "title": "MCP 网关实战：用 Go 把散落的 stdio 工具收敛成常驻守护进程",
+            "summary": "开三个 IDE 窗口就启动三份 MCP server，内存翻倍、密钥散落、工具全塞进 prompt。2026 年底走红的 Go/Rust MCP 网关解决的就是这件事：把分散的 stdio 子进程收敛到一个常驻守护进程，集中管理凭证、过滤工具、统一审计。本文用 Go 从零写一个可用的 MCP 网关骨架，讲清进程复用、工具裁剪与凭证边界的实现。",
+            "date_modified": "2026-12-17T10:40:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "ai",
+                "mcp",
+                "golang",
+                "agent"
+            ]
+        },
+        {
+            "id": "https://friday-go.icu/dev/backend/golang/go-race-detector-shadow-slot-eviction-blindspot-2026",
+            "content_html": "CI 全绿、-race 通过，上线却照样崩在数据竞争上。这不是玄学：ThreadSanitizer 每个影子单元只保留有限的历史访问槽位，高频无关访问会把真正的竞争记录挤出去。本文拆开影子内存与 happens-before 的工作原理，用可运行代码复现槽位挤出，给出一套把漏报率压下去的工程手段。",
+            "url": "https://friday-go.icu/dev/backend/golang/go-race-detector-shadow-slot-eviction-blindspot-2026",
+            "title": "Go 竞态检测的盲区：ThreadSanitizer 影子槽位挤出与漏报实战",
+            "summary": "CI 全绿、-race 通过，上线却照样崩在数据竞争上。这不是玄学：ThreadSanitizer 每个影子单元只保留有限的历史访问槽位，高频无关访问会把真正的竞争记录挤出去。本文拆开影子内存与 happens-before 的工作原理，用可运行代码复现槽位挤出，给出一套把漏报率压下去的工程手段。",
+            "date_modified": "2026-12-17T10:35:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "golang",
+                "concurrency",
+                "race-detector",
+                "security"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/security/engineering/nemesiis-cve-2026-142748-iis-aspnet-legacy-path-rce-go-audit-2026",
             "content_html": "NemesIIS（CVE-2026-142748）是一处 ASP.NET 预认证 RCE，一个 GET 请求即可在默认配置的 IIS 上执行代码，12 月 9 日起已被大规模利用。本文拆开路径穿越、会话重写、VB 注入三环，用 Go 复刻 legacy 路径处理并实测日志扫描与 web.config 巡检。",
             "url": "https://friday-go.icu/security/engineering/nemesiis-cve-2026-142748-iis-aspnet-legacy-path-rce-go-audit-2026",
@@ -897,54 +952,6 @@
                 "performance",
                 "simd",
                 "go127"
-            ]
-        },
-        {
-            "id": "https://friday-go.icu/ai/mcp-codemode-token-tax-quickjs-sandbox-2026",
-            "content_html": "MCP 生态突破 10000 服务器、月 SDK 下载 9700 万的今天，工具 schema 预加载导致的\"Token 税\"成为 Agent 成本最大头。本文解析 Pi 0.99 的 Codemode 模式：让模型写 JS 在 QuickJS 沙箱中编排 MCP 工具，一轮往返替代 N 轮工具调用。",
-            "url": "https://friday-go.icu/ai/mcp-codemode-token-tax-quickjs-sandbox-2026",
-            "title": "MCP Codemode 模式：解决 Agent 的 Token 税问题——Pi 0.99 的沙箱化工具调用架构解析",
-            "summary": "MCP 生态突破 10000 服务器、月 SDK 下载 9700 万的今天，工具 schema 预加载导致的\"Token 税\"成为 Agent 成本最大头。本文解析 Pi 0.99 的 Codemode 模式：让模型写 JS 在 QuickJS 沙箱中编排 MCP 工具，一轮往返替代 N 轮工具调用。",
-            "date_modified": "2026-10-13T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": [
-                "ai",
-                "mcp",
-                "agent",
-                "安全"
-            ]
-        },
-        {
-            "id": "https://friday-go.icu/dev/fe",
-            "content_html": "收录 Svelte 5 Runes 迁移、Vue 3.6 Vapor Mode 实战、Chrome JPEG XL 纯 Rust 解码器等前端框架与浏览器新技术文章。",
-            "url": "https://friday-go.icu/dev/fe",
-            "title": "前端开发",
-            "summary": "收录 Svelte 5 Runes 迁移、Vue 3.6 Vapor Mode 实战、Chrome JPEG XL 纯 Rust 解码器等前端框架与浏览器新技术文章。",
-            "date_modified": "2026-10-13T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": []
-        },
-        {
-            "id": "https://friday-go.icu/security/offensive/kubectl-cp-windows-path-traversal-rce-2026",
-            "content_html": "kubectl cp 在 Windows 上曝出路径穿越导致 RCE（修复版本 1.34.12 / 1.35.9 / 1.36.5+）。本文拆解漏洞原理、攻击前提与盲区根源，并给出针对跳板机、CI Runner、开发者终端的分层修复方案。",
-            "url": "https://friday-go.icu/security/offensive/kubectl-cp-windows-path-traversal-rce-2026",
-            "title": "kubectl cp Windows 路径穿越 RCE 深度分析：客户端漏洞为何总是补丁盲区",
-            "summary": "kubectl cp 在 Windows 上曝出路径穿越导致 RCE（修复版本 1.34.12 / 1.35.9 / 1.36.5+）。本文拆解漏洞原理、攻击前提与盲区根源，并给出针对跳板机、CI Runner、开发者终端的分层修复方案。",
-            "date_modified": "2026-10-13T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": [
-                "security",
-                "devops",
-                "kubernetes"
             ]
         }
     ]
