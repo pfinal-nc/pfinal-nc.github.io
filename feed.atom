@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-16T03:43:10.252Z</updated>
+    <updated>2026-12-17T01:16:04.045Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,23 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[NemesIIS CVE-2026-142748：IIS/ASP.NET RCE 链与 Go 巡检]]></title>
+        <id>https://friday-go.icu/security/engineering/nemesiis-cve-2026-142748-iis-aspnet-legacy-path-rce-go-audit-2026</id>
+        <link href="https://friday-go.icu/security/engineering/nemesiis-cve-2026-142748-iis-aspnet-legacy-path-rce-go-audit-2026"/>
+        <updated>2026-12-17T07:10:00.000Z</updated>
+        <summary type="html"><![CDATA[NemesIIS（CVE-2026-142748）是一处 ASP.NET 预认证 RCE，一个 GET 请求即可在默认配置的 IIS 上执行代码，12 月 9 日起已被大规模利用。本文拆开路径穿越、会话重写、VB 注入三环，用 Go 复刻 legacy 路径处理并实测日志扫描与 web.config 巡检。]]></summary>
+        <content type="html"><![CDATA[NemesIIS（CVE-2026-142748）是一处 ASP.NET 预认证 RCE，一个 GET 请求即可在默认配置的 IIS 上执行代码，12 月 9 日起已被大规模利用。本文拆开路径穿越、会话重写、VB 注入三环，用 Go 复刻 legacy 路径处理并实测日志扫描与 web.config 巡检。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="security"/>
+        <category label="cve"/>
+        <category label="iis"/>
+        <category label="aspnet"/>
+        <category label="golang"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Ollama Go SDK v0.40.22：流截断检测与 RAG 入库防污染实战]]></title>
         <id>https://friday-go.icu/ai/ollama-go-sdk-0-40-22-stream-truncation-rag-ingestion-2026</id>
@@ -835,20 +852,5 @@
         <category label="security"/>
         <category label="devops"/>
         <category label="kubernetes"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[LMCache CVE-2026-105192 深度分析：多进程 ZeroMQ 传输层的未认证 RCE——AI 推理基础设施的冷门攻击面]]></title>
-        <id>https://friday-go.icu/security/offensive/lmcache-zeromq-unauth-rce-cve-2026-105192-2026</id>
-        <link href="https://friday-go.icu/security/offensive/lmcache-zeromq-unauth-rce-cve-2026-105192-2026"/>
-        <updated>2026-10-13T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[JFrog 曝出 LMCache 多进程 ZeroMQ 传输的未认证代码执行漏洞（CVE-2026-105192，CVSS 9.8）。暴露在公网的分布式 LMCache 部署可被攻击者以 root 权限执行任意命令。本文拆解漏洞成因、攻击链与 AI 推理基础设施的系统性防御。]]></summary>
-        <content type="html"><![CDATA[JFrog 曝出 LMCache 多进程 ZeroMQ 传输的未认证代码执行漏洞（CVE-2026-105192，CVSS 9.8）。暴露在公网的分布式 LMCache 部署可被攻击者以 root 权限执行任意命令。本文拆解漏洞成因、攻击链与 AI 推理基础设施的系统性防御。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-        <category label="security"/>
-        <category label="ai"/>
-        <category label="python"/>
     </entry>
 </feed>

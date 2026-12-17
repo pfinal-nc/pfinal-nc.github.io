@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/security/engineering/nemesiis-cve-2026-142748-iis-aspnet-legacy-path-rce-go-audit-2026",
+            "content_html": "NemesIIS（CVE-2026-142748）是一处 ASP.NET 预认证 RCE，一个 GET 请求即可在默认配置的 IIS 上执行代码，12 月 9 日起已被大规模利用。本文拆开路径穿越、会话重写、VB 注入三环，用 Go 复刻 legacy 路径处理并实测日志扫描与 web.config 巡检。",
+            "url": "https://friday-go.icu/security/engineering/nemesiis-cve-2026-142748-iis-aspnet-legacy-path-rce-go-audit-2026",
+            "title": "NemesIIS CVE-2026-142748：IIS/ASP.NET RCE 链与 Go 巡检",
+            "summary": "NemesIIS（CVE-2026-142748）是一处 ASP.NET 预认证 RCE，一个 GET 请求即可在默认配置的 IIS 上执行代码，12 月 9 日起已被大规模利用。本文拆开路径穿越、会话重写、VB 注入三环，用 Go 复刻 legacy 路径处理并实测日志扫描与 web.config 巡检。",
+            "date_modified": "2026-12-17T07:10:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "security",
+                "cve",
+                "iis",
+                "aspnet",
+                "golang"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/ai/ollama-go-sdk-0-40-22-stream-truncation-rag-ingestion-2026",
             "content_html": "Ollama v0.40.22 修了一个不显眼但要命的问题：HTTP 200 但流里没有 done 的响应，Go SDK 以前当成功返回。我用假服务端造了七种流形态，在两版 SDK 上对照跑，v0.40.21 的 20 次截断全部静默入库，v0.40.22 全部报错。",
             "url": "https://friday-go.icu/ai/ollama-go-sdk-0-40-22-stream-truncation-rag-ingestion-2026",
@@ -926,23 +945,6 @@
                 "security",
                 "devops",
                 "kubernetes"
-            ]
-        },
-        {
-            "id": "https://friday-go.icu/security/offensive/lmcache-zeromq-unauth-rce-cve-2026-105192-2026",
-            "content_html": "JFrog 曝出 LMCache 多进程 ZeroMQ 传输的未认证代码执行漏洞（CVE-2026-105192，CVSS 9.8）。暴露在公网的分布式 LMCache 部署可被攻击者以 root 权限执行任意命令。本文拆解漏洞成因、攻击链与 AI 推理基础设施的系统性防御。",
-            "url": "https://friday-go.icu/security/offensive/lmcache-zeromq-unauth-rce-cve-2026-105192-2026",
-            "title": "LMCache CVE-2026-105192 深度分析：多进程 ZeroMQ 传输层的未认证 RCE——AI 推理基础设施的冷门攻击面",
-            "summary": "JFrog 曝出 LMCache 多进程 ZeroMQ 传输的未认证代码执行漏洞（CVE-2026-105192，CVSS 9.8）。暴露在公网的分布式 LMCache 部署可被攻击者以 root 权限执行任意命令。本文拆解漏洞成因、攻击链与 AI 推理基础设施的系统性防御。",
-            "date_modified": "2026-10-13T00:00:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": [
-                "security",
-                "ai",
-                "python"
             ]
         }
     ]
