@@ -31,7 +31,7 @@ keywords:
 summary: >-
   Golang RAG System Tutorial: 深入讲解如何使用 Go 构建完整的 RAG 系统，涵盖 OpenAI API
   集成、向量数据库选型（Qdrant/Pinecone）、Embedding 生成和语义检索。
-description: Golang RAG 系统实战 2026：用 Go 构建生产级 RAG 应用，涵盖 OpenAI API 集成、Qdrant 向量数据库、Embedding 生成与语义检索。附完整代码示例和 Docker 部署方案。
+description: "从零用 Go 搭建生产级 RAG：OpenAI 接入、Qdrant 向量库选型、Embedding 与语义检索全流程拆解，附可运行完整代码 + Docker 部署。2026 golang rag 实战教程。"
 readingTime: 15
 status: published
 toc: true

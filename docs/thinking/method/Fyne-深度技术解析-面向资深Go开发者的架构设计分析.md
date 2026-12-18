@@ -1,8 +1,8 @@
 ---
-title: "Fyne vs Wails 2026：Go 桌面 GUI 框架对比与选型指南"
+title: "Fyne vs Wails 怎么选 2026：Go 桌面框架架构、性能与体积对比"
 date: 2025-01-27 00:00:00
 author: PFinal南丞
-description: Fyne 和 Wails 到底选哪个？从架构设计、渲染引擎、Widget 系统、包体积到启动与渲染性能逐项对比两个 Go 桌面 GUI 框架，并给出真实项目选型建议与跨平台实战代码。
+description: "Fyne vs Wails 怎么选？从架构设计、渲染引擎、Widget 系统、包体积到启动与渲染性能逐项对比两大 Go 桌面 GUI 框架，给出真实项目选型建议与跨平台实战代码。"
 tags:
   - golang
   - gui

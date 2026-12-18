@@ -1,5 +1,5 @@
 ---
-title: Go 向量检索实战：pgvector、VectorChord、Qdrant 三方对比与 RAG 接入
+title: Golang 向量数据库实战：pgvector、VectorChord、Qdrant 三方对比 + RAG 接入
 date: 2026-11-17 07:30:00
 author: PFinal南丞
 tags:
@@ -8,7 +8,7 @@ tags:
   - rag
   - pgvector
   - qdrant
-description: 这周向量层又热了——VectorChord 分叉、对象存储内嵌向量库、记忆层讨论接连出现，而 Go 侧的实战资料最少。本文用 2 核实测精确扫描的崩塌曲线，给出 pgvector/VectorChord 与 Qdrant 两套可直接跑的 Go 接入代码、HNSW 参数调法与六个生产踩坑。
+description: "Golang 向量数据库实战：用 2 核实测精确扫描崩塌曲线，给出 pgvector、VectorChord 与 Qdrant 两套可直接跑的 Go 接入代码、HNSW 参数调法与六个生产踩坑，附 RAG 检索集成方案。"
 keywords:
   - golang vector database
   - qdrant golang

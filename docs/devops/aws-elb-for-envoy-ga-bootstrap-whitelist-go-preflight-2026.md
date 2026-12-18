@@ -291,4 +291,4 @@ func checkScalar(n *yaml.Node, path []string, rep *Report) {
 - [AWS What's New: Elastic Load Balancing for Envoy GA](https://aws.amazon.com/about-aws/whats-new/2026/11/elastic-load-balancing-for-envoy-generally-available/)
 - [InfoQ: AWS Launches ELB for Envoy with Managed Patching and Nitro Isolation](https://www.infoq.com/news/2026/12/elb-envoy-generally-available/)
 - [aws/elb-envoy-remote-infra-provider](https://github.com/aws/elb-envoy-remote-infra-provider)
-- [本站 DevOps 专栏](/devops/index)
+- [本站 DevOps 专栏](/devops/)

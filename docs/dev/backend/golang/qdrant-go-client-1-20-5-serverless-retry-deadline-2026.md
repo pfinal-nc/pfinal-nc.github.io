@@ -1,5 +1,5 @@
 ---
-title: qdrant golang 客户端 v1.20.5：Serverless 接入与重试语义修正实测
+title: Qdrant Golang 客户端实战：v1.20.5 Serverless 接入与重试语义修正（go-client 升级）
 date: 2026-12-15 07:10:00
 author: PFinal南丞
 tags:

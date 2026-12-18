@@ -1,8 +1,8 @@
 ---
-title: "Go 1.27 发布解读：泛型方法、JSON v2 与性能跃升"
+title: "Golang 1.27 发布解读：泛型方法、JSON v2 与性能跃升（附升级建议）"
 date: 2026-08-24 10:30:00
 author: PFinal南丞
-description: "Go 1.27 正式版深度解读：泛型方法（generic methods）终结类型重复、encoding/json/v2 十年最大重构、小对象分配提速 30%、goroutine 泄漏检测正式可用、crypto/mldsa 后量子签名与原生 uuid/simd 包，附完整代码示例与升级兼容性建议。"
+description: "Golang 1.27 正式版深度解读：泛型方法终结类型重复、encoding/json/v2 十年最大重构、小对象分配提速 30%、goroutine 泄漏检测转正、crypto/mldsa 后量子签名与原生 uuid/simd 包，附升级兼容性建议。"
 keywords:
   - golang
   - Go 1.27
