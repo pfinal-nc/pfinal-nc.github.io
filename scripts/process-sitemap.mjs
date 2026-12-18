@@ -22,6 +22,52 @@ if (!fs.existsSync(sitemapPath)) {
 // 读取原始 sitemap
 const content = fs.readFileSync(sitemapPath, 'utf-8')
 
+/**
+ * 收集所有 frontmatter 标记 noindex: true 的页面路径（2026-12-18 新增）
+ *
+ * 背景：VitePress 自带的 sitemap 插件只按文件系统出页，不认 noindex，
+ * 于是 60 个主动排除的薄页（课程章节、RxJS 操作符等）会被它写进 sitemap。
+ * 原先靠链尾 emergency-sitemap.mjs 用「已过滤」的版本整体覆盖 dist/sitemap.xml，
+ * 但这一步一旦中断（如构建 OOM、手动只跑了前几步），dist 里就会残留这份
+ * 含 noindex 的 sitemap 并被直接发布——等于一边告诉 Google「别收录」，
+ * 一边把 URL 主动推给 Google，是自相矛盾的信号，会加剧「已抓取-尚未编入索引」。
+ * 所以在源头这里也做一次过滤：任何构建路径产出的 sitemap 都不含 noindex 页面。
+ */
+function collectNoindexPaths(dir, baseDir = dir, out = new Set()) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    // 与遍历约定保持一致：跳过隐藏目录（.vitepress 除外）、node_modules、public
+    if (entry.name.startsWith('.') && entry.name !== '.vitepress') continue
+    if (entry.name === 'node_modules' || entry.name === 'public') continue
+
+    const fullPath = path.join(dir, entry.name)
+
+    if (entry.isDirectory()) {
+      collectNoindexPaths(fullPath, baseDir, out)
+      continue
+    }
+    if (!entry.name.endsWith('.md')) continue
+
+    const { data } = matter(fs.readFileSync(fullPath, 'utf-8'))
+    if (data && data.noindex === true) {
+      const rel = path.relative(baseDir, fullPath).replace(/\.md$/, '').replace(/\\/g, '/')
+      // 目录级 index.md 对应 /xxx/；普通页面对应 /xxx
+      if (rel === 'index') {
+        out.add('/')
+      } else if (rel.endsWith('/index')) {
+        const base = '/' + rel.slice(0, -'/index'.length)
+        out.add(base)      // 兼容 /xxx
+        out.add(base + '/') // VitePress canonical 形态 /xxx/
+      } else {
+        out.add('/' + rel)
+      }
+    }
+  }
+  return out
+}
+
+const NOINDEX_PATHS = collectNoindexPaths(DOCS_DIR)
+console.log(`🚫 noindex pages to exclude: ${NOINDEX_PATHS.size}`)
+
 // 提取 URL 信息
 const urlRegex = /<url>[\s\S]*?<loc>(.*?)<\/loc>[\s\S]*?<lastmod>(.*?)<\/lastmod>[\s\S]*?<\/url>/g
 const urls = []
@@ -71,6 +117,17 @@ while ((match = urlRegex.exec(content)) !== null) {
   
   // 7. 确保 URL 使用 HTTPS
   const cleanLoc = loc.replace(/^http:\/\//, 'https://')
+
+  // 8. 排除 frontmatter 标记 noindex 的页面（见上方 collectNoindexPaths 的说明）
+  //    比较前要先解码：sitemap 里的中文/空格是 percent-encode 的，集合里存的是原始路径
+  try {
+    const locPath = decodeURIComponent(new URL(cleanLoc).pathname)
+    if (NOINDEX_PATHS.has(locPath) || NOINDEX_PATHS.has(locPath.replace(/\/$/, ''))) {
+      continue
+    }
+  } catch {
+    // URL 解析异常时不做排除，宁可多留也不错删
+  }
   
   // 8. 计算 priority 和 changefreq（SEO 优化：首页 > 专题索引 > 文章）
   const pathOnly = (cleanLoc.replace('https://friday-go.icu', '') || '/').replace(/\/$/, '') || '/'
