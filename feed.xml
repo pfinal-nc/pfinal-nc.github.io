@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Fri, 18 Dec 2026 01:22:17 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 07:18:13 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -131,7 +131,7 @@
             <category>cgo</category>
         </item>
         <item>
-            <title><![CDATA[qdrant golang 客户端 v1.20.5：Serverless 接入与重试语义修正实测]]></title>
+            <title><![CDATA[Qdrant Golang 客户端实战：v1.20.5 Serverless 接入与重试语义修正（go-client 升级）]]></title>
             <link>https://friday-go.icu/dev/backend/golang/qdrant-go-client-1-20-5-serverless-retry-deadline-2026</link>
             <guid>https://friday-go.icu/dev/backend/golang/qdrant-go-client-1-20-5-serverless-retry-deadline-2026</guid>
             <pubDate>Tue, 15 Dec 2026 07:10:00 GMT</pubDate>
@@ -495,12 +495,12 @@
             <category>mcp</category>
         </item>
         <item>
-            <title><![CDATA[Go 向量检索实战：pgvector、VectorChord、Qdrant 三方对比与 RAG 接入]]></title>
+            <title><![CDATA[Golang 向量数据库实战：pgvector、VectorChord、Qdrant 三方对比 + RAG 接入]]></title>
             <link>https://friday-go.icu/dev/backend/golang/go-vector-search-pgvector-qdrant-rag-2026</link>
             <guid>https://friday-go.icu/dev/backend/golang/go-vector-search-pgvector-qdrant-rag-2026</guid>
             <pubDate>Tue, 17 Nov 2026 07:30:00 GMT</pubDate>
-            <description><![CDATA[这周向量层又热了——VectorChord 分叉、对象存储内嵌向量库、记忆层讨论接连出现，而 Go 侧的实战资料最少。本文用 2 核实测精确扫描的崩塌曲线，给出 pgvector/VectorChord 与 Qdrant 两套可直接跑的 Go 接入代码、HNSW 参数调法与六个生产踩坑。]]></description>
-            <content:encoded><![CDATA[这周向量层又热了——VectorChord 分叉、对象存储内嵌向量库、记忆层讨论接连出现，而 Go 侧的实战资料最少。本文用 2 核实测精确扫描的崩塌曲线，给出 pgvector/VectorChord 与 Qdrant 两套可直接跑的 Go 接入代码、HNSW 参数调法与六个生产踩坑。]]></content:encoded>
+            <description><![CDATA[Golang 向量数据库实战：用 2 核实测精确扫描崩塌曲线，给出 pgvector、VectorChord 与 Qdrant 两套可直接跑的 Go 接入代码、HNSW 参数调法与六个生产踩坑，附 RAG 检索集成方案。]]></description>
+            <content:encoded><![CDATA[Golang 向量数据库实战：用 2 核实测精确扫描崩塌曲线，给出 pgvector、VectorChord 与 Qdrant 两套可直接跑的 Go 接入代码、HNSW 参数调法与六个生产踩坑，附 RAG 检索集成方案。]]></content:encoded>
             <category>golang</category>
             <category>向量数据库</category>
             <category>rag</category>
