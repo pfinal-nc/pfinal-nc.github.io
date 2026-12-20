@@ -58,6 +58,7 @@ tags:
 - [MCP 企业威胁指南：六大攻击类别与工具层治理清单](/security/offensive/mcp-enterprise-threat-guide-six-attack-classes-2026) - 2026-10-14 MCP 治理面 / 工具层 enforcement / 企业落地清单
 
 ### 🛡️ 2026 漏洞深度分析（新增）
+- [Dirty Wrap CVE-2026-145930 深度拆解：kTLS 页缓存提权与 Go 巡检工具](/security/offensive/dirty-wrap-cve-2026-145930-ktls-page-cache-lpe-go-audit-2026) - 2026-12-21 ⭐ sk_msg 环形游标 / splice 页缓存越界写 / RHEL 8.10 反例 / Debian 版本比较 / setuid 摘要核对
 - [kubectl cp Windows 路径穿越 RCE 深度分析：客户端漏洞为何总是补丁盲区](/security/offensive/kubectl-cp-windows-path-traversal-rce-2026) - 2026-10-13 kubectl cp 路径拼接 / Windows 分隔符语义 / 客户端侧攻击面 / 补丁盲区成因
 - [LMCache CVE-2026-105192 深度分析：多进程 ZeroMQ 传输层的未认证 RCE](/security/offensive/lmcache-zeromq-unauth-rce-cve-2026-105192-2026) - 2026-10-13 AI 推理基础设施 / ZeroMQ 无认证 / KV cache 共享面
 - [Atlassian CVE-2026-21589 深度剖析：9.3 分任意文件读取与 PoC 公开后 24 小时的在野利用](/security/offensive/atlassian-cve-2026-21589-file-read-2026) - 2026-10-10 CVSS 9.3 / 任意文件读取 / PoC 24h 在野
