@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Fri, 18 Dec 2026 07:18:13 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 01:06:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,57 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Dirty Wrap（CVE-2026-145930）：kTLS 页缓存提权与 Go 巡检工具]]></title>
+            <link>https://friday-go.icu/security/offensive/dirty-wrap-cve-2026-145930-ktls-page-cache-lpe-go-audit-2026</link>
+            <guid>https://friday-go.icu/security/offensive/dirty-wrap-cve-2026-145930-ktls-page-cache-lpe-go-audit-2026</guid>
+            <pubDate>Mon, 21 Dec 2026 07:30:00 GMT</pubDate>
+            <description><![CDATA[CVE-2026-145930 让任意本地用户在 kTLS 里写到别人的页缓存，一条 splice 就能改 /bin/su 的内存副本拿到 root 权限。本文从 sk_msg 环形记录的游标讲起，给出 Go 巡检工具：内核版本判定、Debian 版本比较、setuid 页缓存完整性校验，附实测数据与踩坑。]]></description>
+            <content:encoded><![CDATA[CVE-2026-145930 让任意本地用户在 kTLS 里写到别人的页缓存，一条 splice 就能改 /bin/su 的内存副本拿到 root 权限。本文从 sk_msg 环形记录的游标讲起，给出 Go 巡检工具：内核版本判定、Debian 版本比较、setuid 页缓存完整性校验，附实测数据与踩坑。]]></content:encoded>
+            <category>linux</category>
+            <category>kernel</category>
+            <category>security</category>
+            <category>cve</category>
+            <category>golang</category>
+        </item>
+        <item>
+            <title><![CDATA[MCP Python SDK 2.4 升级：OAuth、skills 摘要校验与编码绕过]]></title>
+            <link>https://friday-go.icu/ai/mcp-python-sdk-2-4-oauth-skills-digest-verification-2026</link>
+            <guid>https://friday-go.icu/ai/mcp-python-sdk-2-4-oauth-skills-digest-verification-2026</guid>
+            <pubDate>Sun, 20 Dec 2026 07:20:00 GMT</pubDate>
+            <description><![CDATA[MCP Python SDK 2.4.0 在 12 月 18 日上线，带来自带 OAuth 客户端与 skills 摘要校验，顺手把 Python 3.10 静默踢掉。我在虚拟环境里装了 2.4.0，实测 token 落盘形态、14 种 URI 编码写法、摘要通过但内容恶意的四种情况，附升级清单。]]></description>
+            <content:encoded><![CDATA[MCP Python SDK 2.4.0 在 12 月 18 日上线，带来自带 OAuth 客户端与 skills 摘要校验，顺手把 Python 3.10 静默踢掉。我在虚拟环境里装了 2.4.0，实测 token 落盘形态、14 种 URI 编码写法、摘要通过但内容恶意的四种情况，附升级清单。]]></content:encoded>
+            <category>mcp</category>
+            <category>python</category>
+            <category>oauth</category>
+            <category>skills</category>
+            <category>security</category>
+        </item>
+        <item>
+            <title><![CDATA[Go 1.28 sync.Counter 实战：分片计数器把锁竞争压到 2.8ns]]></title>
+            <link>https://friday-go.icu/dev/backend/golang/go-1-28-sync-counter-sharded-metrics-benchmark-2026</link>
+            <guid>https://friday-go.icu/dev/backend/golang/go-1-28-sync-counter-sharded-metrics-benchmark-2026</guid>
+            <pubDate>Sat, 19 Dec 2026 07:30:00 GMT</pubDate>
+            <description><![CDATA[Go 1.28 新增 sync.Counter：按 P 分片的并发累加器，写多读少时稳压 atomic、甩开 mutex。本文拆开 procPin 与 cache line 分片实现，实测吞吐、读取代价与内存账，并给出拷贝共享分片、GOMAXPROCS 扩容、string(int) 编译失败等六个坑的复现。]]></description>
+            <content:encoded><![CDATA[Go 1.28 新增 sync.Counter：按 P 分片的并发累加器，写多读少时稳压 atomic、甩开 mutex。本文拆开 procPin 与 cache line 分片实现，实测吞吐、读取代价与内存账，并给出拷贝共享分片、GOMAXPROCS 扩容、string(int) 编译失败等六个坑的复现。]]></content:encoded>
+            <category>golang</category>
+            <category>concurrency</category>
+            <category>performance</category>
+            <category>metrics</category>
+        </item>
+        <item>
+            <title><![CDATA[K8s 1.38 Pod 级资源 GA：swap 变化与 resize 实战]]></title>
+            <link>https://friday-go.icu/devops/kubernetes-1-38-pod-level-resources-swap-inplace-resize-go-audit-2026</link>
+            <guid>https://friday-go.icu/devops/kubernetes-1-38-pod-level-resources-swap-inplace-resize-go-audit-2026</guid>
+            <pubDate>Fri, 18 Dec 2026 07:10:00 GMT</pubDate>
+            <description><![CDATA[Kubernetes v1.38 于 12 月 16 日发布，Pod 级资源与 in-place resize 双双 GA。真正的坑在 swap：Pod 级 request 等于 limit 时，整个 Pod 拿不到 swap。本文拆规则、写 Go 审计器，扫 5000 个清单看影响面。]]></description>
+            <content:encoded><![CDATA[Kubernetes v1.38 于 12 月 16 日发布，Pod 级资源与 in-place resize 双双 GA。真正的坑在 swap：Pod 级 request 等于 limit 时，整个 Pod 拿不到 swap。本文拆规则、写 Go 审计器，扫 5000 个清单看影响面。]]></content:encoded>
+            <category>kubernetes</category>
+            <category>devops</category>
+            <category>golang</category>
+            <category>swap</category>
+            <category>cgroup</category>
+        </item>
         <item>
             <title><![CDATA[CVE-2026-143204 拆解：Linux TCP socket 角色切换 UAF 提权链与 Go 暴露面巡检]]></title>
             <link>https://friday-go.icu/security/offensive/cve-2026-143204-linux-tcp-socket-uaf-lpe-go-audit-2026</link>
@@ -606,58 +657,6 @@
             <category>rust</category>
             <category>tauri</category>
             <category>mcp</category>
-        </item>
-        <item>
-            <title><![CDATA[Claude 30 分钟破解 NIST ECDSA 曲线种子之谜：25 年悬案终结于 drand48 与 1997 年的 Unix 时间戳]]></title>
-            <link>https://friday-go.icu/ai/claude-ecdsa-curve-seeds-nsa-puzzle-2026</link>
-            <guid>https://friday-go.icu/ai/claude-ecdsa-curve-seeds-nsa-puzzle-2026</guid>
-            <pubDate>Mon, 19 Oct 2026 10:00:00 GMT</pubDate>
-            <description><![CDATA[2026 年 10 月，Anthropic 的内部研究模型在 30 分钟内推理出困扰密码学界 25 年的 NIST ECDSA 曲线种子来源：它们不是神秘哈希，而是 srand48() + 1997 年的 Unix 时间戳。本文逐层还原 Claude 的破案路径——31 位 PRNG 指纹、LLL 格基约简、状态倒推——并给出我自己跑通、能精确复现 P-256 种子的 20 行 Python 代码。]]></description>
-            <content:encoded><![CDATA[2026 年 10 月，Anthropic 的内部研究模型在 30 分钟内推理出困扰密码学界 25 年的 NIST ECDSA 曲线种子来源：它们不是神秘哈希，而是 srand48() + 1997 年的 Unix 时间戳。本文逐层还原 Claude 的破案路径——31 位 PRNG 指纹、LLL 格基约简、状态倒推——并给出我自己跑通、能精确复现 P-256 种子的 20 行 Python 代码。]]></content:encoded>
-            <category>ai</category>
-            <category>cryptography</category>
-            <category>security</category>
-            <category>ecdsa</category>
-            <category>claude</category>
-        </item>
-        <item>
-            <title><![CDATA[MCP Events in ChatGPT 实战：让 Agent 从‘人找它’变成‘事件推它’]]></title>
-            <link>https://friday-go.icu/ai/mcp-events-chatgpt-event-driven-agent-2026</link>
-            <guid>https://friday-go.icu/ai/mcp-events-chatgpt-event-driven-agent-2026</guid>
-            <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[OpenAI DevDay 2026 后，ChatGPT 支持 MCP Events。本文用可运行的 Go 示例实现一个支持 events/list、events/subscribe、签名回调的事件驱动 MCP Server，演示 Agent 如何被外部事件唤醒。]]></description>
-            <content:encoded><![CDATA[OpenAI DevDay 2026 后，ChatGPT 支持 MCP Events。本文用可运行的 Go 示例实现一个支持 events/list、events/subscribe、签名回调的事件驱动 MCP Server，演示 Agent 如何被外部事件唤醒。]]></content:encoded>
-            <category>ai</category>
-            <category>mcp</category>
-            <category>agent</category>
-            <category>chatgpt</category>
-            <category>events</category>
-            <category>webhook</category>
-        </item>
-        <item>
-            <title><![CDATA[MCP 企业威胁指南：六大攻击类别与工具层治理清单]]></title>
-            <link>https://friday-go.icu/security/offensive/mcp-enterprise-threat-guide-six-attack-classes-2026</link>
-            <guid>https://friday-go.icu/security/offensive/mcp-enterprise-threat-guide-six-attack-classes-2026</guid>
-            <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Agentics 发布 2026 企业 MCP 威胁指南，把 MCP Server 的攻击面归纳为六大类别。本文逐类解析原理、给出可运行的审计脚本，并整理工具层治理清单。]]></description>
-            <content:encoded><![CDATA[Agentics 发布 2026 企业 MCP 威胁指南，把 MCP Server 的攻击面归纳为六大类别。本文逐类解析原理、给出可运行的审计脚本，并整理工具层治理清单。]]></content:encoded>
-            <category>security</category>
-            <category>mcp</category>
-            <category>ai</category>
-            <category>agent</category>
-            <category>governance</category>
-        </item>
-        <item>
-            <title><![CDATA[Go 1.27 平台无关 SIMD 实战：不写汇编也能榨取向量化性能]]></title>
-            <link>https://friday-go.icu/dev/backend/golang/go-1-27-portable-simd-practical-guide-2026</link>
-            <guid>https://friday-go.icu/dev/backend/golang/go-1-27-portable-simd-practical-guide-2026</guid>
-            <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Go 1.27 引入实验性的平台无关 simd 包：一套源码可在 AMD64、ARM64、Wasm 或纯软件模拟上自动选择向量宽度。本文用可运行代码演示向量加法、Clamp、Benchmark 陷阱与回退策略。]]></description>
-            <content:encoded><![CDATA[Go 1.27 引入实验性的平台无关 simd 包：一套源码可在 AMD64、ARM64、Wasm 或纯软件模拟上自动选择向量宽度。本文用可运行代码演示向量加法、Clamp、Benchmark 陷阱与回退策略。]]></content:encoded>
-            <category>golang</category>
-            <category>performance</category>
-            <category>simd</category>
-            <category>go127</category>
         </item>
     </channel>
 </rss>
