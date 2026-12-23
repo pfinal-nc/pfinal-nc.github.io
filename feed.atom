@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-21T01:06:35.618Z</updated>
+    <updated>2026-12-23T01:17:06.358Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,40 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[Muse Network 拆解：Go 实现 agent-to-agent 的读发分离与混合加密]]></title>
+        <id>https://friday-go.icu/ai/muse-network-agent-to-agent-read-send-separation-hybrid-kem-go-2026</id>
+        <link href="https://friday-go.icu/ai/muse-network-agent-to-agent-read-send-separation-hybrid-kem-go-2026"/>
+        <updated>2026-12-23T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Meta 12 月 21 日上线 Muse Network，两个个人助理直接加密对聊。本文拆它公开的三条硬约束——无中继、读发分离、每连接共享规则，用 Go 标准库把混合 KEM 握手、信封防重放和策略闸门写成可跑代码，并给出实测数据与五个生产坑。]]></summary>
+        <content type="html"><![CDATA[Meta 12 月 21 日上线 Muse Network，两个个人助理直接加密对聊。本文拆它公开的三条硬约束——无中继、读发分离、每连接共享规则，用 Go 标准库把混合 KEM 握手、信封防重放和策略闸门写成可跑代码，并给出实测数据与五个生产坑。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="agent"/>
+        <category label="a2a"/>
+        <category label="security"/>
+        <category label="golang"/>
+        <category label="crypto"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Go 1.28 go.vet 实战：让包自己发布 go test 静态检查]]></title>
+        <id>https://friday-go.icu/dev/backend/golang/go-1-28-go-vet-vetfiles-guardrails-2026</id>
+        <link href="https://friday-go.icu/dev/backend/golang/go-1-28-go-vet-vetfiles-guardrails-2026"/>
+        <updated>2026-12-22T07:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Go 1.28 RC 带出 GOEXPERIMENT=vetfiles：包作者用 go.vet 声明 analyzer，go test 自动在自身与 importers 上执行，诊断带出处行号。本文手写两条规则、验证跨模块传播与 disable 语义，在 300 包语料实测冷热开销，并列出五个坑。]]></summary>
+        <content type="html"><![CDATA[Go 1.28 RC 带出 GOEXPERIMENT=vetfiles：包作者用 go.vet 声明 analyzer，go test 自动在自身与 importers 上执行，诊断带出处行号。本文手写两条规则、验证跨模块传播与 disable 语义，在 300 包语料实测冷热开销，并列出五个坑。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="golang"/>
+        <category label="goanalysis"/>
+        <category label="static-analysis"/>
+        <category label="vet"/>
+        <category label="ci"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Dirty Wrap（CVE-2026-145930）：kTLS 页缓存提权与 Go 巡检工具]]></title>
         <id>https://friday-go.icu/security/offensive/dirty-wrap-cve-2026-145930-ktls-page-cache-lpe-go-audit-2026</id>
@@ -823,39 +857,5 @@
         <category label="seo"/>
         <category label="measurement"/>
         <category label="llm"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[从原始镜像里挖出被删的 Windows 事件日志：Go 取证库 go-evtx-carver 的 carving 技术拆解]]></title>
-        <id>https://friday-go.icu/security/offensive/evtx-carving-go-forensics-library-2026</id>
-        <link href="https://friday-go.icu/security/offensive/evtx-carving-go-forensics-library-2026"/>
-        <updated>2026-10-19T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[勒索软件越来越倾向于直接加密整块虚拟磁盘，日志没了、MFT 被毁、分区表丢失——常规解析器直接崩溃或 OOM。本文拆解 Positive Technologies 用 Go 写的 go-evtx-carver：EVTX 的 file→chunk→record 三层结构、'字段名在 chunk 缓存里、值在记录里'这一让 carving 成立的核心原理，以及 chunk/record/LZNT1 三种 carving 策略。]]></summary>
-        <content type="html"><![CDATA[勒索软件越来越倾向于直接加密整块虚拟磁盘，日志没了、MFT 被毁、分区表丢失——常规解析器直接崩溃或 OOM。本文拆解 Positive Technologies 用 Go 写的 go-evtx-carver：EVTX 的 file→chunk→record 三层结构、'字段名在 chunk 缓存里、值在记录里'这一让 carving 成立的核心原理，以及 chunk/record/LZNT1 三种 carving 策略。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-        <category label="security"/>
-        <category label="forensics"/>
-        <category label="golang"/>
-        <category label="evtx"/>
-        <category label="incident-response"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sextant：一个 100% 由 AI 生成的 Kubernetes 客户端，如何一周做到比 Lens 快 4–7 倍、省一半内存]]></title>
-        <id>https://friday-go.icu/ai/sextant-ai-generated-rust-kubernetes-client-2026</id>
-        <link href="https://friday-go.icu/ai/sextant-ai-generated-rust-kubernetes-client-2026"/>
-        <updated>2026-10-19T10:30:00.000Z</updated>
-        <summary type="html"><![CDATA[2026 年 10 月，REES46 的 CTO 用 Claude Code 让 AI 写出了一个完整的 Kubernetes 桌面客户端 Sextant：约 16.5 万行 Rust + TypeScript，一周 184 次提交、10 个版本。本文拆解它的三层架构、Tauri 性能调优、29 工具的 MCP 安全模型，以及它为什么能比 Lens 快 4–7 倍、省一半内存，还诚实列出哪里没赢。]]></summary>
-        <content type="html"><![CDATA[2026 年 10 月，REES46 的 CTO 用 Claude Code 让 AI 写出了一个完整的 Kubernetes 桌面客户端 Sextant：约 16.5 万行 Rust + TypeScript，一周 184 次提交、10 个版本。本文拆解它的三层架构、Tauri 性能调优、29 工具的 MCP 安全模型，以及它为什么能比 Lens 快 4–7 倍、省一半内存，还诚实列出哪里没赢。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-        <category label="ai"/>
-        <category label="kubernetes"/>
-        <category label="rust"/>
-        <category label="tauri"/>
-        <category label="mcp"/>
     </entry>
 </feed>
