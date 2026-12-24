@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Wed, 23 Dec 2026 01:17:06 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 01:09:12 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,19 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[LeaderboardCoup 续篇：一万个恶意 AI Skill 与 Go 前置审计器]]></title>
+            <link>https://friday-go.icu/security/engineering/leaderboardcoup-ai-skills-supply-chain-skillaudit-go-2026</link>
+            <guid>https://friday-go.icu/security/engineering/leaderboardcoup-ai-skills-supply-chain-skillaudit-go-2026</guid>
+            <pubDate>Thu, 24 Dec 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[约一万个仿冒 skill 挤进 skills.sh 排行榜，靠 SKILL.md 的 Action-Required 让 agent 自装 Windows 窃密马，三家扫描器仍给 Safe。本文拆 LeaderboardCoup 完整链路，并用 Go 写安装前静态审计器，440 包语料实测召回与误报。]]></description>
+            <content:encoded><![CDATA[约一万个仿冒 skill 挤进 skills.sh 排行榜，靠 SKILL.md 的 Action-Required 让 agent 自装 Windows 窃密马，三家扫描器仍给 Safe。本文拆 LeaderboardCoup 完整链路，并用 Go 写安装前静态审计器，440 包语料实测召回与误报。]]></content:encoded>
+            <category>security</category>
+            <category>supply-chain</category>
+            <category>ai-agent</category>
+            <category>golang</category>
+            <category>skills</category>
+        </item>
         <item>
             <title><![CDATA[Muse Network 拆解：Go 实现 agent-to-agent 的读发分离与混合加密]]></title>
             <link>https://friday-go.icu/ai/muse-network-agent-to-agent-read-send-separation-hybrid-kem-go-2026</link>
@@ -644,19 +657,6 @@
             <category>idempotency</category>
             <category>sqlite</category>
             <category>api-design</category>
-        </item>
-        <item>
-            <title><![CDATA[AI 可见性能像 SEO 排名那样度量吗：把 42% 当成样本统计量而不是一个坐标]]></title>
-            <link>https://friday-go.icu/ai/ai-visibility-measurement-geo-methodology-2026</link>
-            <guid>https://friday-go.icu/ai/ai-visibility-measurement-geo-methodology-2026</guid>
-            <pubDate>Mon, 19 Oct 2026 15:30:00 GMT</pubDate>
-            <description><![CDATA[把 AI 可见性当成 SEO 排名来追踪，会制造一种虚假的精确感。本文基于 2026 年多篇测量研究（Don't Measure Once、Quantifying Uncertainty in AI Visibility、GEO at Scale）和 Google/OpenAI/Yandex 官方文档，拆解：AI 答案的生成流水线、同一 prompt 重复问为何结果会漂、跨平台为何有差异，以及一套比'一个可见性百分比'更有用的度量栈。]]></description>
-            <content:encoded><![CDATA[把 AI 可见性当成 SEO 排名来追踪，会制造一种虚假的精确感。本文基于 2026 年多篇测量研究（Don't Measure Once、Quantifying Uncertainty in AI Visibility、GEO at Scale）和 Google/OpenAI/Yandex 官方文档，拆解：AI 答案的生成流水线、同一 prompt 重复问为何结果会漂、跨平台为何有差异，以及一套比'一个可见性百分比'更有用的度量栈。]]></content:encoded>
-            <category>ai</category>
-            <category>geo</category>
-            <category>seo</category>
-            <category>measurement</category>
-            <category>llm</category>
         </item>
     </channel>
 </rss>

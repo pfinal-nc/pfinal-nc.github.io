@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/security/engineering/leaderboardcoup-ai-skills-supply-chain-skillaudit-go-2026",
+            "content_html": "约一万个仿冒 skill 挤进 skills.sh 排行榜，靠 SKILL.md 的 Action-Required 让 agent 自装 Windows 窃密马，三家扫描器仍给 Safe。本文拆 LeaderboardCoup 完整链路，并用 Go 写安装前静态审计器，440 包语料实测召回与误报。",
+            "url": "https://friday-go.icu/security/engineering/leaderboardcoup-ai-skills-supply-chain-skillaudit-go-2026",
+            "title": "LeaderboardCoup 续篇：一万个恶意 AI Skill 与 Go 前置审计器",
+            "summary": "约一万个仿冒 skill 挤进 skills.sh 排行榜，靠 SKILL.md 的 Action-Required 让 agent 自装 Windows 窃密马，三家扫描器仍给 Safe。本文拆 LeaderboardCoup 完整链路，并用 Go 写安装前静态审计器，440 包语料实测召回与误报。",
+            "date_modified": "2026-12-24T07:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "security",
+                "supply-chain",
+                "ai-agent",
+                "golang",
+                "skills"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/ai/muse-network-agent-to-agent-read-send-separation-hybrid-kem-go-2026",
             "content_html": "Meta 12 月 21 日上线 Muse Network，两个个人助理直接加密对聊。本文拆它公开的三条硬约束——无中继、读发分离、每连接共享规则，用 Go 标准库把混合 KEM 握手、信封防重放和策略闸门写成可跑代码，并给出实测数据与五个生产坑。",
             "url": "https://friday-go.icu/ai/muse-network-agent-to-agent-read-send-separation-hybrid-kem-go-2026",
@@ -932,25 +951,6 @@
                 "idempotency",
                 "sqlite",
                 "api-design"
-            ]
-        },
-        {
-            "id": "https://friday-go.icu/ai/ai-visibility-measurement-geo-methodology-2026",
-            "content_html": "把 AI 可见性当成 SEO 排名来追踪，会制造一种虚假的精确感。本文基于 2026 年多篇测量研究（Don't Measure Once、Quantifying Uncertainty in AI Visibility、GEO at Scale）和 Google/OpenAI/Yandex 官方文档，拆解：AI 答案的生成流水线、同一 prompt 重复问为何结果会漂、跨平台为何有差异，以及一套比'一个可见性百分比'更有用的度量栈。",
-            "url": "https://friday-go.icu/ai/ai-visibility-measurement-geo-methodology-2026",
-            "title": "AI 可见性能像 SEO 排名那样度量吗：把 42% 当成样本统计量而不是一个坐标",
-            "summary": "把 AI 可见性当成 SEO 排名来追踪，会制造一种虚假的精确感。本文基于 2026 年多篇测量研究（Don't Measure Once、Quantifying Uncertainty in AI Visibility、GEO at Scale）和 Google/OpenAI/Yandex 官方文档，拆解：AI 答案的生成流水线、同一 prompt 重复问为何结果会漂、跨平台为何有差异，以及一套比'一个可见性百分比'更有用的度量栈。",
-            "date_modified": "2026-10-19T15:30:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": [
-                "ai",
-                "geo",
-                "seo",
-                "measurement",
-                "llm"
             ]
         }
     ]
