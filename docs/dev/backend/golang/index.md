@@ -219,6 +219,7 @@ tags:
 
 > 按发布时间倒序，包含此前未列入导航的文章。
 
+- [Go 1.28 procmem 内存剖析：RSS 差的那 100MB 别再靠 gopsutil 猜](/dev/backend/golang/go-1-28-procmem-profile-rss-gopsutil-2026) — 2026-12-25
 - [Go 1.28 go.vet 实战：让包自己发布 go test 静态检查](/dev/backend/golang/go-1-28-go-vet-vetfiles-guardrails-2026) — 2026-12-22
 - [Go 1.28 sync.Counter 实战：分片计数器把锁竞争压到 2.8ns](/dev/backend/golang/go-1-28-sync-counter-sharded-metrics-benchmark-2026) — 2026-12-19
 - [Go 竞态检测的盲区：ThreadSanitizer 影子槽位挤出与漏报实战](/dev/backend/golang/go-race-detector-shadow-slot-eviction-blindspot-2026) — 2026-12-17
