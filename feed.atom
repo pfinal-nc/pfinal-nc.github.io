@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-24T01:09:12.841Z</updated>
+    <updated>2026-12-25T02:05:57.314Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,22 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[Go 1.28 procmem 内存剖析：RSS 差的那 100MB 别再靠 gopsutil 猜]]></title>
+        <id>https://friday-go.icu/dev/backend/golang/go-1-28-procmem-profile-rss-gopsutil-2026</id>
+        <link href="https://friday-go.icu/dev/backend/golang/go-1-28-procmem-profile-rss-gopsutil-2026"/>
+        <updated>2026-12-25T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[堆剖析报 84MB、RSS 却有 181MB，这个差值在 Go 1.28 的 procmem 里终于能拆开。用一个塞进四类内存的 demo 实测明细，对比 gopsutil 的 RSS/VMS，给出 /debug/pprof 接入、1.28ms 采集开销和 GOMEMLIMIT 管不到非 Go 内存的边界。]]></summary>
+        <content type="html"><![CDATA[堆剖析报 84MB、RSS 却有 181MB，这个差值在 Go 1.28 的 procmem 里终于能拆开。用一个塞进四类内存的 demo 实测明细，对比 gopsutil 的 RSS/VMS，给出 /debug/pprof 接入、1.28ms 采集开销和 GOMEMLIMIT 管不到非 Go 内存的边界。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="golang"/>
+        <category label="memory"/>
+        <category label="profiling"/>
+        <category label="gopsutil"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[LeaderboardCoup 续篇：一万个恶意 AI Skill 与 Go 前置审计器]]></title>
         <id>https://friday-go.icu/security/engineering/leaderboardcoup-ai-skills-supply-chain-skillaudit-go-2026</id>
@@ -840,22 +856,5 @@
         <category label="cve"/>
         <category label="供应链安全"/>
         <category label="安全加固"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[commit 之后响应丢了：重试为什么造出第二个订单，以及'先查再插'为什么不够]]></title>
-        <id>https://friday-go.icu/dev/backend/database/idempotency-commit-response-lost-2026</id>
-        <link href="https://friday-go.icu/dev/backend/database/idempotency-commit-response-lost-2026"/>
-        <updated>2026-10-19T16:40:00.000Z</updated>
-        <summary type="html"><![CDATA[客户端下单，服务端 commit 成功，但在响应到达客户端之前连接断了——客户端看到报错去重试，数据库里却多出一个订单。这个 bug 既不是慢查询也不是事务出错，它藏在 commit 和响应之间的那道缝里。本文用一个只依赖标准库的 Python + SQLite 小程序把这道缝照出来，讲清为什么'先 SELECT 再 INSERT'在并发下不成立、唯一约束为什么才是决定性保护，以及外部副作用为什么让'恰好一次'变成设计问题。]]></summary>
-        <content type="html"><![CDATA[客户端下单，服务端 commit 成功，但在响应到达客户端之前连接断了——客户端看到报错去重试，数据库里却多出一个订单。这个 bug 既不是慢查询也不是事务出错，它藏在 commit 和响应之间的那道缝里。本文用一个只依赖标准库的 Python + SQLite 小程序把这道缝照出来，讲清为什么'先 SELECT 再 INSERT'在并发下不成立、唯一约束为什么才是决定性保护，以及外部副作用为什么让'恰好一次'变成设计问题。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-        <category label="backend"/>
-        <category label="database"/>
-        <category label="idempotency"/>
-        <category label="sqlite"/>
-        <category label="api-design"/>
     </entry>
 </feed>

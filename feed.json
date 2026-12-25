@@ -11,6 +11,24 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/dev/backend/golang/go-1-28-procmem-profile-rss-gopsutil-2026",
+            "content_html": "堆剖析报 84MB、RSS 却有 181MB，这个差值在 Go 1.28 的 procmem 里终于能拆开。用一个塞进四类内存的 demo 实测明细，对比 gopsutil 的 RSS/VMS，给出 /debug/pprof 接入、1.28ms 采集开销和 GOMEMLIMIT 管不到非 Go 内存的边界。",
+            "url": "https://friday-go.icu/dev/backend/golang/go-1-28-procmem-profile-rss-gopsutil-2026",
+            "title": "Go 1.28 procmem 内存剖析：RSS 差的那 100MB 别再靠 gopsutil 猜",
+            "summary": "堆剖析报 84MB、RSS 却有 181MB，这个差值在 Go 1.28 的 procmem 里终于能拆开。用一个塞进四类内存的 demo 实测明细，对比 gopsutil 的 RSS/VMS，给出 /debug/pprof 接入、1.28ms 采集开销和 GOMEMLIMIT 管不到非 Go 内存的边界。",
+            "date_modified": "2026-12-25T07:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "golang",
+                "memory",
+                "profiling",
+                "gopsutil"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/security/engineering/leaderboardcoup-ai-skills-supply-chain-skillaudit-go-2026",
             "content_html": "约一万个仿冒 skill 挤进 skills.sh 排行榜，靠 SKILL.md 的 Action-Required 让 agent 自装 Windows 窃密马，三家扫描器仍给 Safe。本文拆 LeaderboardCoup 完整链路，并用 Go 写安装前静态审计器，440 包语料实测召回与误报。",
             "url": "https://friday-go.icu/security/engineering/leaderboardcoup-ai-skills-supply-chain-skillaudit-go-2026",
@@ -932,25 +950,6 @@
                 "cve",
                 "供应链安全",
                 "安全加固"
-            ]
-        },
-        {
-            "id": "https://friday-go.icu/dev/backend/database/idempotency-commit-response-lost-2026",
-            "content_html": "客户端下单，服务端 commit 成功，但在响应到达客户端之前连接断了——客户端看到报错去重试，数据库里却多出一个订单。这个 bug 既不是慢查询也不是事务出错，它藏在 commit 和响应之间的那道缝里。本文用一个只依赖标准库的 Python + SQLite 小程序把这道缝照出来，讲清为什么'先 SELECT 再 INSERT'在并发下不成立、唯一约束为什么才是决定性保护，以及外部副作用为什么让'恰好一次'变成设计问题。",
-            "url": "https://friday-go.icu/dev/backend/database/idempotency-commit-response-lost-2026",
-            "title": "commit 之后响应丢了：重试为什么造出第二个订单，以及'先查再插'为什么不够",
-            "summary": "客户端下单，服务端 commit 成功，但在响应到达客户端之前连接断了——客户端看到报错去重试，数据库里却多出一个订单。这个 bug 既不是慢查询也不是事务出错，它藏在 commit 和响应之间的那道缝里。本文用一个只依赖标准库的 Python + SQLite 小程序把这道缝照出来，讲清为什么'先 SELECT 再 INSERT'在并发下不成立、唯一约束为什么才是决定性保护，以及外部副作用为什么让'恰好一次'变成设计问题。",
-            "date_modified": "2026-10-19T16:40:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": [
-                "backend",
-                "database",
-                "idempotency",
-                "sqlite",
-                "api-design"
             ]
         }
     ]
