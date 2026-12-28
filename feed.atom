@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://friday-go.icu</id>
     <title>PFinalClub Tech Blog</title>
-    <updated>2026-12-28T23:20:23.268Z</updated>
+    <updated>2026-12-28T23:26:07.006Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>PFinal南丞</name>
@@ -15,6 +15,23 @@
     <logo>https://friday-go.icu/logo.png</logo>
     <icon>https://friday-go.icu/favicon.ico</icon>
     <rights>Copyright (c) 2024-present, PFinalClub</rights>
+    <entry>
+        <title type="html"><![CDATA[Go 1.27.5 后量子改造实测：TLS 混合 KEM 的 CPU 账与 sumdb 双签名]]></title>
+        <id>https://friday-go.icu/dev/backend/golang/go-1-27-5-post-quantum-tls-mlkem-sumdb-dual-signature-2026</id>
+        <link href="https://friday-go.icu/dev/backend/golang/go-1-27-5-post-quantum-tls-mlkem-sumdb-dual-signature-2026"/>
+        <updated>2026-12-28T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Go 1.26.12/1.27.5/1.28 把 TLS 1.3 客户端默认 key share 改成 X25519MLKEM768 + P-384，sumdb 加挂 ML-DSA-44 双签名。新旧工具链各跑 300 次握手：ClientHello 涨 59B、握手成本涨 43%，还有单钥验签假通过的坑。]]></summary>
+        <content type="html"><![CDATA[Go 1.26.12/1.27.5/1.28 把 TLS 1.3 客户端默认 key share 改成 X25519MLKEM768 + P-384，sumdb 加挂 ML-DSA-44 双签名。新旧工具链各跑 300 次握手：ClientHello 涨 59B、握手成本涨 43%，还有单钥验签假通过的坑。]]></content>
+        <author>
+            <name>PFinal南丞</name>
+            <uri>https://friday-go.icu</uri>
+        </author>
+        <category label="golang"/>
+        <category label="post-quantum"/>
+        <category label="tls"/>
+        <category label="cryptography"/>
+        <category label="supply-chain"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[CVE-2026-160556 深度复现：Go 路径遍历删库与 os.Root 修复实测]]></title>
         <id>https://friday-go.icu/security/offensive/omxremote-cve-2026-160556-path-traversal-os-root-go-fix-2026</id>
@@ -843,21 +860,5 @@
         <category label="rag"/>
         <category label="pgvector"/>
         <category label="qdrant"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gheist 复盘：GitHub Actions 日志变外泄通道，CI 凭证加固实战]]></title>
-        <id>https://friday-go.icu/devops/gheist-github-actions-log-exfiltration-ci-hardening-2026</id>
-        <link href="https://friday-go.icu/devops/gheist-github-actions-log-exfiltration-ci-hardening-2026"/>
-        <updated>2026-11-16T07:30:00.000Z</updated>
-        <summary type="html"><![CDATA[一条 workflow 就能搬走整仓库密钥——Gheist 在 13,500 个分支植入 sync-check，把 secrets 用 base32 打进 Actions 日志再删记录。本文拆解攻击链、复现 base32 绕过脱敏，给出排查命令与 OIDC 加固 YAML。]]></summary>
-        <content type="html"><![CDATA[一条 workflow 就能搬走整仓库密钥——Gheist 在 13,500 个分支植入 sync-check，把 secrets 用 base32 打进 Actions 日志再删记录。本文拆解攻击链、复现 base32 绕过脱敏，给出排查命令与 OIDC 加固 YAML。]]></content>
-        <author>
-            <name>PFinal南丞</name>
-            <uri>https://friday-go.icu</uri>
-        </author>
-        <category label="devops"/>
-        <category label="ci/cd"/>
-        <category label="github-actions"/>
-        <category label="供应链安全"/>
     </entry>
 </feed>

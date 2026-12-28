@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/dev/backend/golang/go-1-27-5-post-quantum-tls-mlkem-sumdb-dual-signature-2026",
+            "content_html": "Go 1.26.12/1.27.5/1.28 把 TLS 1.3 客户端默认 key share 改成 X25519MLKEM768 + P-384，sumdb 加挂 ML-DSA-44 双签名。新旧工具链各跑 300 次握手：ClientHello 涨 59B、握手成本涨 43%，还有单钥验签假通过的坑。",
+            "url": "https://friday-go.icu/dev/backend/golang/go-1-27-5-post-quantum-tls-mlkem-sumdb-dual-signature-2026",
+            "title": "Go 1.27.5 后量子改造实测：TLS 混合 KEM 的 CPU 账与 sumdb 双签名",
+            "summary": "Go 1.26.12/1.27.5/1.28 把 TLS 1.3 客户端默认 key share 改成 X25519MLKEM768 + P-384，sumdb 加挂 ML-DSA-44 双签名。新旧工具链各跑 300 次握手：ClientHello 涨 59B、握手成本涨 43%，还有单钥验签假通过的坑。",
+            "date_modified": "2026-12-28T23:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "golang",
+                "post-quantum",
+                "tls",
+                "cryptography",
+                "supply-chain"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/security/offensive/omxremote-cve-2026-160556-path-traversal-os-root-go-fix-2026",
             "content_html": "omxremote 的 /remove 把用户传入的 file 直接拼进路径再 os.RemoveAll，未认证就能递归删掉任意可写文件。我复现了这条链，并把四种看似修过的写法放在一起实测：filepath.Join 无效、前缀检查被软链接绕过，只有 os.Root 全部挡住。",
             "url": "https://friday-go.icu/security/offensive/omxremote-cve-2026-160556-path-traversal-os-root-go-fix-2026",
@@ -935,24 +954,6 @@
                 "rag",
                 "pgvector",
                 "qdrant"
-            ]
-        },
-        {
-            "id": "https://friday-go.icu/devops/gheist-github-actions-log-exfiltration-ci-hardening-2026",
-            "content_html": "一条 workflow 就能搬走整仓库密钥——Gheist 在 13,500 个分支植入 sync-check，把 secrets 用 base32 打进 Actions 日志再删记录。本文拆解攻击链、复现 base32 绕过脱敏，给出排查命令与 OIDC 加固 YAML。",
-            "url": "https://friday-go.icu/devops/gheist-github-actions-log-exfiltration-ci-hardening-2026",
-            "title": "Gheist 复盘：GitHub Actions 日志变外泄通道，CI 凭证加固实战",
-            "summary": "一条 workflow 就能搬走整仓库密钥——Gheist 在 13,500 个分支植入 sync-check，把 secrets 用 base32 打进 Actions 日志再删记录。本文拆解攻击链、复现 base32 绕过脱敏，给出排查命令与 OIDC 加固 YAML。",
-            "date_modified": "2026-11-16T07:30:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": [
-                "devops",
-                "ci/cd",
-                "github-actions",
-                "供应链安全"
             ]
         }
     ]
