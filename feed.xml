@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Fri, 25 Dec 2026 02:05:57 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 23:20:23 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,45 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[CVE-2026-160556 深度复现：Go 路径遍历删库与 os.Root 修复实测]]></title>
+            <link>https://friday-go.icu/security/offensive/omxremote-cve-2026-160556-path-traversal-os-root-go-fix-2026</link>
+            <guid>https://friday-go.icu/security/offensive/omxremote-cve-2026-160556-path-traversal-os-root-go-fix-2026</guid>
+            <pubDate>Mon, 28 Dec 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[omxremote 的 /remove 把用户传入的 file 直接拼进路径再 os.RemoveAll，未认证就能递归删掉任意可写文件。我复现了这条链，并把四种看似修过的写法放在一起实测：filepath.Join 无效、前缀检查被软链接绕过，只有 os.Root 全部挡住。]]></description>
+            <content:encoded><![CDATA[omxremote 的 /remove 把用户传入的 file 直接拼进路径再 os.RemoveAll，未认证就能递归删掉任意可写文件。我复现了这条链，并把四种看似修过的写法放在一起实测：filepath.Join 无效、前缀检查被软链接绕过，只有 os.Root 全部挡住。]]></content:encoded>
+            <category>security</category>
+            <category>cve</category>
+            <category>path-traversal</category>
+            <category>golang</category>
+            <category>osroot</category>
+        </item>
+        <item>
+            <title><![CDATA[Qdrant 1.21 实战：PiPNN 建索引快 6 倍，Go 实测 recall 代价]]></title>
+            <link>https://friday-go.icu/dev/backend/golang/qdrant-1-21-pipnn-indexing-effort-go-benchmark-2026</link>
+            <guid>https://friday-go.icu/dev/backend/golang/qdrant-1-21-pipnn-indexing-effort-go-benchmark-2026</guid>
+            <pubDate>Sun, 27 Dec 2026 07:10:00 GMT</pubDate>
+            <description><![CDATA[Qdrant 1.21 默认索引构建器换成 PiPNN，官方称建图快 5–8 倍。2 核 4G 上用 Go 复测 5 万/20 万点：建索引 13.0 秒降到 2.0 秒，同 ef 下 recall@10 低 3–7 点。含 effort 与 ef_construct 配法、四个静默失效坑与灰度顺序。]]></description>
+            <content:encoded><![CDATA[Qdrant 1.21 默认索引构建器换成 PiPNN，官方称建图快 5–8 倍。2 核 4G 上用 Go 复测 5 万/20 万点：建索引 13.0 秒降到 2.0 秒，同 ef 下 recall@10 低 3–7 点。含 effort 与 ef_construct 配法、四个静默失效坑与灰度顺序。]]></content:encoded>
+            <category>qdrant</category>
+            <category>golang</category>
+            <category>vector-database</category>
+            <category>rag</category>
+            <category>hnsw</category>
+        </item>
+        <item>
+            <title><![CDATA[K8s 1.38 limits.pids 实战：单 Pod PID 上限怎么落到 pids.max]]></title>
+            <link>https://friday-go.icu/devops/kubernetes-1-38-per-pod-pid-limits-cgroup-v2-go-preflight-2026</link>
+            <guid>https://friday-go.icu/devops/kubernetes-1-38-per-pod-pid-limits-cgroup-v2-go-preflight-2026</guid>
+            <pubDate>Sat, 26 Dec 2026 07:30:00 GMT</pubDate>
+            <description><![CDATA[K8s 1.38 把 PID 预算下放到单 Pod，limits.pids 即可给 agent 沙箱限额。本文拆清与 kubelet podPidsLimit 的取小逻辑、128–16384 区间来历，用实测说明 pids 数的是线程而非进程，并附本地预检器把错误配置挡在 admission 前。]]></description>
+            <content:encoded><![CDATA[K8s 1.38 把 PID 预算下放到单 Pod，limits.pids 即可给 agent 沙箱限额。本文拆清与 kubelet podPidsLimit 的取小逻辑、128–16384 区间来历，用实测说明 pids 数的是线程而非进程，并附本地预检器把错误配置挡在 admission 前。]]></content:encoded>
+            <category>kubernetes</category>
+            <category>cgroup</category>
+            <category>pids</category>
+            <category>golang</category>
+            <category>devops</category>
+        </item>
         <item>
             <title><![CDATA[Go 1.28 procmem 内存剖析：RSS 差的那 100MB 别再靠 gopsutil 猜]]></title>
             <link>https://friday-go.icu/dev/backend/golang/go-1-28-procmem-profile-rss-gopsutil-2026</link>
@@ -620,42 +659,6 @@
             <category>ci/cd</category>
             <category>github-actions</category>
             <category>供应链安全</category>
-        </item>
-        <item>
-            <title><![CDATA[Supabase RLS 实战：AI 生成应用为何默认裸奔，20 万条数据泄露复盘]]></title>
-            <link>https://friday-go.icu/security/engineering/supabase-rls-ai-generated-app-data-exposure-2026</link>
-            <guid>https://friday-go.icu/security/engineering/supabase-rls-ai-generated-app-data-exposure-2026</guid>
-            <pubDate>Sun, 15 Nov 2026 07:30:00 GMT</pubDate>
-            <description><![CDATA[安全团队扫描 15.9 万个 AI 生成项目，发现数千个站点的 Supabase 数据库与存储桶对匿名访问完全开放，泄露护照信息与 20 万条私聊。本文从 anon key 设计讲起，给出三行 curl 的裸奔自检、正确的 RLS 策略写法，以及可接进 CI 的自动探测脚本。]]></description>
-            <content:encoded><![CDATA[安全团队扫描 15.9 万个 AI 生成项目，发现数千个站点的 Supabase 数据库与存储桶对匿名访问完全开放，泄露护照信息与 20 万条私聊。本文从 anon key 设计讲起，给出三行 curl 的裸奔自检、正确的 RLS 策略写法，以及可接进 CI 的自动探测脚本。]]></content:encoded>
-            <category>安全</category>
-            <category>数据库</category>
-            <category>supabase</category>
-            <category>rls</category>
-        </item>
-        <item>
-            <title><![CDATA[Gemini Decisions API 实战：打分替代生成，重构 RAG 路由与 Agent 护栏]]></title>
-            <link>https://friday-go.icu/ai/gemini-decisions-api-rag-routing-agent-guardrails-2026</link>
-            <guid>https://friday-go.icu/ai/gemini-decisions-api-rag-routing-agent-guardrails-2026</guid>
-            <pubDate>Sat, 14 Nov 2026 07:30:00 GMT</pubDate>
-            <description><![CDATA[2026-11-11 Google 发布 Gemini Decisions API：一次前向打分就能回答最多 1000 个是非题、选择题与评分题，输出不计费。本文拆解它的三种题型与校准机制，给出 RAG 前置路由、Agent 工具选择、输出护栏三条落地路径，附可运行的阈值封装与 ECE 校准脚本。]]></description>
-            <content:encoded><![CDATA[2026-11-11 Google 发布 Gemini Decisions API：一次前向打分就能回答最多 1000 个是非题、选择题与评分题，输出不计费。本文拆解它的三种题型与校准机制，给出 RAG 前置路由、Agent 工具选择、输出护栏三条落地路径，附可运行的阈值封装与 ECE 校准脚本。]]></content:encoded>
-            <category>ai</category>
-            <category>rag</category>
-            <category>agent</category>
-            <category>gemini</category>
-        </item>
-        <item>
-            <title><![CDATA[Go 1.27.4 拆解：12 个 CVE 里 11 个藏在你 go build 的那一刻]]></title>
-            <link>https://friday-go.icu/dev/backend/golang/go-1-27-4-12-cve-build-time-rce-toolchain-hardening-2026</link>
-            <guid>https://friday-go.icu/dev/backend/golang/go-1-27-4-12-cve-build-time-rce-toolchain-hardening-2026</guid>
-            <pubDate>Fri, 13 Nov 2026 07:30:00 GMT</pubDate>
-            <description><![CDATA[2026-11-10 发布的 Go 1.27.4 / 1.26.11 一次修了 12 个安全缺陷，其中 11 个是 cgo 与工具链的构建期代码执行：恶意依赖在你敲下 go build 时就能拿到 CI 机器。本文逐个拆解 CVE 机制、给出升级验收清单，附两个可直接运行的审计脚本。]]></description>
-            <content:encoded><![CDATA[2026-11-10 发布的 Go 1.27.4 / 1.26.11 一次修了 12 个安全缺陷，其中 11 个是 cgo 与工具链的构建期代码执行：恶意依赖在你敲下 go build 时就能拿到 CI 机器。本文逐个拆解 CVE 机制、给出升级验收清单，附两个可直接运行的审计脚本。]]></content:encoded>
-            <category>golang</category>
-            <category>cve</category>
-            <category>供应链安全</category>
-            <category>安全加固</category>
         </item>
     </channel>
 </rss>
