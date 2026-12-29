@@ -37,6 +37,7 @@ keywords:
 | 14 | 🧩 Kueue 容量准入 | [Kueue × Karpenter CapacityBuffer：容量感知准入与 Go 预检器](/devops/kueue-capacitybuffer-karpenter-capacity-aware-admission-go-preflight-2026) | 2026-12-10 |
 | 15 | ☸️ K8s 1.38 资源账本 | [K8s 1.38 Pod 级资源 GA：swap 变化与 resize 实战](/devops/kubernetes-1-38-pod-level-resources-swap-inplace-resize-go-audit-2026) | 2026-12-18 |
 | 16 | 🧮 K8s 1.38 单 Pod PID 上限 | [K8s 1.38 limits.pids 实战：单 Pod PID 上限怎么落到 pids.max](/devops/kubernetes-1-38-per-pod-pid-limits-cgroup-v2-go-preflight-2026) | 2026-12-26 |
+| 17 | 🐳 containerd 并行拉层 DoS | [containerd CVE-2026-154490：并行拉层 OOM 打死 daemon](/devops/containerd-cve-2026-154490-parallel-layer-fetch-content-length-oom-go-repro-2026) | 2026-12-30 |
 
 ## 🔍 可观测性
 
@@ -83,13 +84,13 @@ keywords:
 
 ## 📊 系列文章统计
 
-- **容器化与编排**：16 篇（Docker + K8s 1.36 + KubeCon 2026 + Docker AI Governance + Rust 异步运行时 + Kagent Agent 编排 + K8s 1.37 预览 + K8s 1.37 GA + ChainDrop npm 蠕虫 + Agent Sandbox + KYAML + K8s 1.38 升级自检 + Helm 4 迁移 + Kueue 容量准入 + K8s 1.38 Pod 级资源 GA + K8s 1.38 单 Pod PID 上限）
+- **容器化与编排**：17 篇（Docker + K8s 1.36 + KubeCon 2026 + Docker AI Governance + Rust 异步运行时 + Kagent Agent 编排 + K8s 1.37 预览 + K8s 1.37 GA + ChainDrop npm 蠕虫 + Agent Sandbox + KYAML + K8s 1.38 升级自检 + Helm 4 迁移 + Kueue 容量准入 + K8s 1.38 Pod 级资源 GA + K8s 1.38 单 Pod PID 上限 + containerd 并行拉层 CVE 复现）
 - **可观测性**：3 篇（eBPF + OTel Go 1.32 + OTel CNCF 毕业）
 - **WASM 演进**：2 篇（服务端 WASI + K8s SpinKube 集成）
 - **FinOps 云成本**：1 篇（Go + OpenCost）
 - **平台工程与网络**：6 篇（Backstage IDP + Tailscale DERP + Topcoat Rust 全栈框架 + kube-proxy IPVS 退场迁移 + Terraform 预演与 AWS Emulator + AWS ELB for Envoy）
 - **CI/CD 供应链安全**：2 篇（Gheist Actions 日志外泄 + Argo CD 3.6 服务端 diff 与 OTLP 迁移）
-- **累计 28 篇**，更新频率：每周 1-2 篇
+- **累计 29 篇**，更新频率：每周 1-2 篇
 
 ---
 
