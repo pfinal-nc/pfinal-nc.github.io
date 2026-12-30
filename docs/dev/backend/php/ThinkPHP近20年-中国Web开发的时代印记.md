@@ -1,5 +1,5 @@
 ---
-title: ThinkPHP8 升级实战 2026：6/7 升 8.1 避坑全攻略（附 20 年演进史）
+title: "ThinkPHP 8 升级避坑指南：6/7 升 8.1 的 12 个改动与迁移步骤"
 date: 2025-07-16 10:00:02
 author: PFinal南丞
 tags:
@@ -8,7 +8,7 @@ tags:
   - thinkphp8
   - php框架
   - web开发
-description: "ThinkPHP8（8.1.3）升级实战 2026：从 6/7 升级到 8.1 的完整避坑指南，覆盖路由系统优化（性能提升 30%）、日志增强、错误处理、生产环境配置与安全加固，附 20 年演进史。"
+description: "ThinkPHP 8.1.3 升级实战：路由正则写法变更、日志 channels 拆分、app_route_optimize 等性能参数逐条对照，附 6→7→8 分步迁移清单与回滚方案，另含 2006–2026 版本演进与国内团队选型参考。"
 keywords:
   - thinkphp8
   - thinkphp latest version 2025
