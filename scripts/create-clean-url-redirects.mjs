@@ -394,6 +394,25 @@ const redirectPages = [
   { from: 'zh/golang/Golang实现RAG系统-从OpenAI到向量数据库', to: '/ai/rag-system-architecture' },
   // 16.5 旧 /PHP/ 顶层目录英文长 slug → 现存 PHP Function Calling 文章
   { from: 'PHP/Making-Local-LLMs-Support-Function-Calling-Like-OpenAI-PHP-Async-Implementation', to: '/dev/backend/php/让%20Qwen3%20和%20Deepseek%20懂%20Function%20Calling-PHP篇-opt' },
+
+  // 17. 2026-12-30 新增：GSC「未找到(404)」92 条逐条实测后的剩余同源变体
+  //     全量清单抓取日期 2026-07-18 ~ 2026-12-25，其中 12 月仍在被抓的 10 条逐条 curl 实测：
+  //       已 200/301 的 4 条（/zh/php/ThinkPHP…、/zh/wails-tutorial-series、/zh/python、/python）不动；
+  //       站外垃圾探测 2 条（nav.friday-go.icu/uimzf-etai、/3nF/27yVr/fms.yuz.ve）
+  //       与从未存在的路径 4 条（/security/dev/、/golang/mastering-go-testing-advanced-techniques、
+  //       /dev/backend/golang/Wails-Mac-Development、/dev/backend/test/测试文章…）按纪律保持 404。
+  //     剩余 6 条属"同一篇文章换了路径"，补 301 占位页（生成器会自动同时产出 X.html 与 /X 两种命中）。
+  //
+  // 17.1 /zh/ 语言前缀的静态页 → 根目录同名静态页（站点已不再有 /zh/ 树）
+  { from: 'zh/about', to: '/about' },
+  { from: 'zh/privacy-policy', to: '/privacy-policy' },
+  // 17.2 /zh/工具 Qwen 长名变体（16.1 只覆盖了被截断的 'zh/工具/Qwen'）
+  { from: 'zh/工具/Qwen Code 30个使用小技巧', to: '/thinking/notes/Qwen%20Code%2030个使用小技巧' },
+  // 17.3 /zh/golang 中文 slug → 新树同源文章
+  { from: 'zh/golang/Golang中国地址生成扩展包', to: '/dev/backend/golang/Golang中国地址生成扩展包' },
+  { from: 'zh/golang/深入理解 Go Channel：批量读取与实际应用', to: '/dev/backend/golang/Go-Channel-Batch-Read' },
+  // 17.4 旧 /security/ 数据库目录 → 新树 dev/system/database（同一篇）
+  { from: 'security/system/database/PostgreSQL-Security-Best-Practices-2025', to: '/dev/system/database/PostgreSQL-Security-Best-Practices-2025' },
 ]
 
 /**
