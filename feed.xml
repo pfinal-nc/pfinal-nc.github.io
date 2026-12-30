@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Wed, 30 Dec 2026 04:08:16 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 04:10:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,19 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Wails 3 打包与分发指南：三平台出安装包、交叉编译与签名公证]]></title>
+            <link>https://friday-go.icu/dev/backend/golang/wails/wails-3-packaging-distribution-2026</link>
+            <guid>https://friday-go.icu/dev/backend/golang/wails/wails-3-packaging-distribution-2026</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Wails 3 用 wails3 build / wails3 package 出产物，但三平台依赖、交叉编译限制和签名公证才是真正卡人的地方。本文按 Windows（WebView2）、macOS（universal 二进制与公证）、Linux（GTK4/WebKitGTK 6.0 与 gtk3 兼容标签）逐条给出可执行命令，并附 v2 老项目的对应写法、版本号注入、体积压缩与常见报错处理。]]></description>
+            <content:encoded><![CDATA[Wails 3 用 wails3 build / wails3 package 出产物，但三平台依赖、交叉编译限制和签名公证才是真正卡人的地方。本文按 Windows（WebView2）、macOS（universal 二进制与公证）、Linux（GTK4/WebKitGTK 6.0 与 gtk3 兼容标签）逐条给出可执行命令，并附 v2 老项目的对应写法、版本号注入、体积压缩与常见报错处理。]]></content:encoded>
+            <category>wails</category>
+            <category>golang</category>
+            <category>桌面应用</category>
+            <category>打包</category>
+            <category>跨平台</category>
+        </item>
         <item>
             <title><![CDATA[Go 1.27.5 后量子改造实测：TLS 混合 KEM 的 CPU 账与 sumdb 双签名]]></title>
             <link>https://friday-go.icu/dev/backend/golang/go-1-27-5-post-quantum-tls-mlkem-sumdb-dual-signature-2026</link>
@@ -647,19 +660,6 @@
             <category>凭证管理</category>
             <category>安全</category>
             <category>mcp</category>
-        </item>
-        <item>
-            <title><![CDATA[Golang 向量数据库实战：pgvector、VectorChord、Qdrant 三方对比 + RAG 接入]]></title>
-            <link>https://friday-go.icu/dev/backend/golang/go-vector-search-pgvector-qdrant-rag-2026</link>
-            <guid>https://friday-go.icu/dev/backend/golang/go-vector-search-pgvector-qdrant-rag-2026</guid>
-            <pubDate>Tue, 17 Nov 2026 07:30:00 GMT</pubDate>
-            <description><![CDATA[Golang 向量数据库实战：用 2 核实测精确扫描崩塌曲线，给出 pgvector、VectorChord 与 Qdrant 两套可直接跑的 Go 接入代码、HNSW 参数调法与六个生产踩坑，附 RAG 检索集成方案。]]></description>
-            <content:encoded><![CDATA[Golang 向量数据库实战：用 2 核实测精确扫描崩塌曲线，给出 pgvector、VectorChord 与 Qdrant 两套可直接跑的 Go 接入代码、HNSW 参数调法与六个生产踩坑，附 RAG 检索集成方案。]]></content:encoded>
-            <category>golang</category>
-            <category>向量数据库</category>
-            <category>rag</category>
-            <category>pgvector</category>
-            <category>qdrant</category>
         </item>
     </channel>
 </rss>

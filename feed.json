@@ -11,6 +11,25 @@
     },
     "items": [
         {
+            "id": "https://friday-go.icu/dev/backend/golang/wails/wails-3-packaging-distribution-2026",
+            "content_html": "Wails 3 用 wails3 build / wails3 package 出产物，但三平台依赖、交叉编译限制和签名公证才是真正卡人的地方。本文按 Windows（WebView2）、macOS（universal 二进制与公证）、Linux（GTK4/WebKitGTK 6.0 与 gtk3 兼容标签）逐条给出可执行命令，并附 v2 老项目的对应写法、版本号注入、体积压缩与常见报错处理。",
+            "url": "https://friday-go.icu/dev/backend/golang/wails/wails-3-packaging-distribution-2026",
+            "title": "Wails 3 打包与分发指南：三平台出安装包、交叉编译与签名公证",
+            "summary": "Wails 3 用 wails3 build / wails3 package 出产物，但三平台依赖、交叉编译限制和签名公证才是真正卡人的地方。本文按 Windows（WebView2）、macOS（universal 二进制与公证）、Linux（GTK4/WebKitGTK 6.0 与 gtk3 兼容标签）逐条给出可执行命令，并附 v2 老项目的对应写法、版本号注入、体积压缩与常见报错处理。",
+            "date_modified": "2026-12-30T00:00:00.000Z",
+            "author": {
+                "name": "PFinal南丞",
+                "url": "https://friday-go.icu"
+            },
+            "tags": [
+                "wails",
+                "golang",
+                "桌面应用",
+                "打包",
+                "跨平台"
+            ]
+        },
+        {
             "id": "https://friday-go.icu/dev/backend/golang/go-1-27-5-post-quantum-tls-mlkem-sumdb-dual-signature-2026",
             "content_html": "Go 1.26.12/1.27.5/1.28 把 TLS 1.3 客户端默认 key share 改成 X25519MLKEM768 + P-384，sumdb 加挂 ML-DSA-44 双签名。新旧工具链各跑 300 次握手：ClientHello 涨 59B、握手成本涨 43%，还有单钥验签假通过的坑。",
             "url": "https://friday-go.icu/dev/backend/golang/go-1-27-5-post-quantum-tls-mlkem-sumdb-dual-signature-2026",
@@ -935,25 +954,6 @@
                 "凭证管理",
                 "安全",
                 "mcp"
-            ]
-        },
-        {
-            "id": "https://friday-go.icu/dev/backend/golang/go-vector-search-pgvector-qdrant-rag-2026",
-            "content_html": "Golang 向量数据库实战：用 2 核实测精确扫描崩塌曲线，给出 pgvector、VectorChord 与 Qdrant 两套可直接跑的 Go 接入代码、HNSW 参数调法与六个生产踩坑，附 RAG 检索集成方案。",
-            "url": "https://friday-go.icu/dev/backend/golang/go-vector-search-pgvector-qdrant-rag-2026",
-            "title": "Golang 向量数据库实战：pgvector、VectorChord、Qdrant 三方对比 + RAG 接入",
-            "summary": "Golang 向量数据库实战：用 2 核实测精确扫描崩塌曲线，给出 pgvector、VectorChord 与 Qdrant 两套可直接跑的 Go 接入代码、HNSW 参数调法与六个生产踩坑，附 RAG 检索集成方案。",
-            "date_modified": "2026-11-17T07:30:00.000Z",
-            "author": {
-                "name": "PFinal南丞",
-                "url": "https://friday-go.icu"
-            },
-            "tags": [
-                "golang",
-                "向量数据库",
-                "rag",
-                "pgvector",
-                "qdrant"
             ]
         }
     ]
