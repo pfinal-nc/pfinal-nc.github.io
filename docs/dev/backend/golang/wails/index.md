@@ -323,6 +323,7 @@ err := wails.Run(&options.App{
 
 延伸阅读（本集群已覆盖的对比与迁移）：
 
+- [Wails 3 打包与分发指南：三平台出安装包、交叉编译与签名公证](/dev/backend/golang/wails/wails-3-packaging-distribution-2026)
 - [Fyne vs Wails 深度对比：架构、性能与开发体验](/dev/backend/golang/wails/Fyne与Wails深度对比-选择最适合你的Go桌面应用框架)
 - [Fyne 深度技术解析：面向资深 Go 开发者的架构设计](/thinking/method/Fyne-深度技术解析-面向资深Go开发者的架构设计分析)
 - [Wails v3 迁移指南：从 v2 升级的破坏性变更](/dev/backend/golang/wails-v3-migration-guide)
@@ -338,6 +339,7 @@ err := wails.Run(&options.App{
 
 > 按发布时间倒序，包含此前未列入导航的文章。
 
+- [Wails 3 打包与分发指南：三平台出安装包、交叉编译与签名公证](/dev/backend/golang/wails/wails-3-packaging-distribution-2026) — 2026-12-30
 - [Wails 桌面应用开发 - Go 跨平台框架完整指南](/dev/backend/golang/wails/README) — 2026-09-02
 - [Wails 教程系列 - WebKit 与生命周期深度解析](/dev/backend/golang/wails/00-webkit-and-lifecycle) — 2025-08-22
 - [Wails 教程系列 - 环境搭建与安装](/dev/backend/golang/wails/01-installation) — 2025-08-22

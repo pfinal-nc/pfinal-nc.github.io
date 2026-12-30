@@ -835,7 +835,7 @@ func (a *App) GetCachedData(key string) interface{} {
 ## 相关阅读
 
 - [Fyne 深度技术解析：面向资深 Go 开发者的架构设计分析](/thinking/method/Fyne-深度技术解析-面向资深Go开发者的架构设计分析)
-- [Go 桌面框架选型矩阵：Wails / Fyne / Gio / Ebitengine / Tauri 怎么选](/dev/backend/golang/wails/#go-桌面框架选型矩阵2026)
+- [Go 桌面框架选型矩阵：Wails / Fyne / Gio / Ebitengine / Tauri 怎么选](/dev/backend/golang/wails/#go-桌面框架选型矩阵-2026)
 - [Wails v3 迁移指南：从 v2 升级的破坏性变更](/dev/backend/golang/wails-v3-migration-guide)
 - [Wails 教程系列：从 Webkit 生命周期到前后端开发](/dev/backend/golang/wails/)
 - [Wails + Vue.js 跨平台桌面应用实战](/dev/backend/golang/Wails-Vue-Desktop-App)
