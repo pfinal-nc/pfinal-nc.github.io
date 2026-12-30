@@ -302,6 +302,34 @@ err := wails.Run(&options.App{
 | 性能 | 优秀 | 优秀 |
 | 社区 | 活跃 | 快速增长 |
 
+## Go 桌面框架选型矩阵（2026）
+
+把范围从"Wails vs 谁"扩到"Go 写桌面到底该选哪个"，判断维度其实只有四个：**界面怎么画、要不要 Web 前端、原生能力够不够、以及能不能接受 CGO**。
+
+| 框架 | 渲染方式 | 前端技术栈 | 需要 CGO | 典型包体积量级 | 最适合的场景 |
+|---|---|---|---|---|---|
+| **Wails** | 系统 WebView（Windows WebView2 / macOS WKWebView / Linux WebKitGTK） | HTML + CSS + JS/Vue/React | 实体为 Go 程序，链接 WebView 需系统库 | 10–30MB | 已有 Web 前端、要做"像客户端的管理工具"、需要调系统 API |
+| **Fyne** | 纯 Go 绘制（自绘控件，OpenGL） | 无，Go 写 UI（或少量 Fyne markup） | 是（图形栈依赖） | 20–35MB | 想要"一套 Go 代码搞定 UI"、做工具类小应用、不想碰前端 |
+| **Gio** | 纯 Go 立即模式 GUI | 无，Go 写 UI | 是 | 较小，随依赖增长 | 追求细粒度控制与跨平台一致性、愿意自己搭组件 |
+| **Ebitengine** | 2D 游戏引擎（OpenGL/Metal） | 无 | 是 | 中等 | 游戏、可视化、需要逐帧渲染的交互界面 |
+| **Tauri** | 系统 WebView | HTML + CSS + JS | 否（后端是 Rust） | 3–10MB | 极致体积/内存敏感、团队接受 Rust |
+
+四条实践结论：
+
+1. **要"企业工具长相"就选 Wails**。它的优势不在性能，而在"前端复用 + Go 直连系统能力"，你能把现成的 Vue/React 后台直接搬成桌面端。
+2. **想彻底摆脱前端就选 Fyne**。代价是控件审美和复杂布局要自己磨，生态也不如 Web。
+3. **CGO 是隐藏成本**。Fyne / Gio / Ebitengine 都依赖 CGO，交叉编译和 CI 会明显变难；Wails 的 Go 侧本身不需要 CGO，难点在 WebView 运行时依赖。
+4. **体积差异的根源是"要不要带浏览器引擎"**。Wails / Tauri 复用系统 WebView，所以能压到 10MB 级别；Electron 自带 Chromium，量级直接上到 50–150MB。表里的数字是社区常见量级参考，真实值取决于依赖、前端资源和构建参数，建议以自己的构建产物为准。
+
+延伸阅读（本集群已覆盖的对比与迁移）：
+
+- [Fyne vs Wails 深度对比：架构、性能与开发体验](/dev/backend/golang/wails/Fyne与Wails深度对比-选择最适合你的Go桌面应用框架)
+- [Fyne 深度技术解析：面向资深 Go 开发者的架构设计](/thinking/method/Fyne-深度技术解析-面向资深Go开发者的架构设计分析)
+- [Wails v3 迁移指南：从 v2 升级的破坏性变更](/dev/backend/golang/wails-v3-migration-guide)
+- [Wails v3 迁移与 v2 维护并行策略（2026）](/dev/backend/golang/wails-v3-migration-v2-maintenance-go-desktop-2026)
+- [Ebitengine 2.10：纯 Go 桌面渲染的另一条路](/dev/backend/golang/ebitengine-2-10-pure-go-desktop-2026)
+- [基于 Wails 的 macOS 桌面应用开发与上架](/dev/backend/golang/wails/基于Wails的Mac桌面应用开发)
+
 ---
 
 如果你已经准备好把 Go 语言的强大能力带到桌面应用领域，这个系列会给你完整的路径。基于官方文档的技术深度，我们会深入探讨每个核心概念的实际应用。开始你的 Wails 之旅吧！
