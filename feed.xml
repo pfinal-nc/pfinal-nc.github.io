@@ -4,7 +4,7 @@
         <title>PFinalClub Tech Blog</title>
         <link>https://friday-go.icu</link>
         <description>PFinalClub - 专注于 Golang, PHP, Python 的技术博客，分享微服务、云原生、架构设计等实战经验</description>
-        <lastBuildDate>Wed, 30 Dec 2026 04:10:57 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 01:10:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -15,6 +15,32 @@
         </image>
         <copyright>Copyright (c) 2024-present, PFinalClub</copyright>
         <atom:link href="https://friday-go.icu/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[openai-go v4.17.0 实测：重定向 origin 被 Unicode 折叠绕过]]></title>
+            <link>https://friday-go.icu/ai/openai-go-v4-17-0-redirect-origin-unicode-fold-string-error-timeout-2026</link>
+            <guid>https://friday-go.icu/ai/openai-go-v4-17-0-redirect-origin-unicode-fold-string-error-timeout-2026</guid>
+            <pubDate>Thu, 31 Dec 2026 07:40:00 GMT</pubDate>
+            <description><![CDATA[openai-go v4.17.0 修了三个不起眼的 bug：origin 校验用 strings.EqualFold 被 Unicode 折叠绕过、错误体是字符串时类型全丢、超时被当成鉴权重试。两版接进同一自建服务端对照，v4.16.1 会把 Authorization 送到 ſ.example 第二跳。]]></description>
+            <content:encoded><![CDATA[openai-go v4.17.0 修了三个不起眼的 bug：origin 校验用 strings.EqualFold 被 Unicode 折叠绕过、错误体是字符串时类型全丢、超时被当成鉴权重试。两版接进同一自建服务端对照，v4.16.1 会把 Authorization 送到 ſ.example 第二跳。]]></content:encoded>
+            <category>ai</category>
+            <category>golang</category>
+            <category>sdk</category>
+            <category>security</category>
+            <category>http</category>
+        </item>
+        <item>
+            <title><![CDATA[containerd CVE-2026-154490：并行拉层 OOM 打死 daemon]]></title>
+            <link>https://friday-go.icu/devops/containerd-cve-2026-154490-parallel-layer-fetch-content-length-oom-go-repro-2026</link>
+            <guid>https://friday-go.icu/devops/containerd-cve-2026-154490-parallel-layer-fetch-content-length-oom-go-repro-2026</guid>
+            <pubDate>Wed, 30 Dec 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[containerd 并行拉层会按 registry 返回的 Content-Length 预分配管道，一个谎报 2^63-1 的响应就能让 daemon 触发 128TB 分配、fatal 退出。我用自建恶意 registry 在 2.4.1 上复现，并与 2.4.2 和默认配置做了对照。]]></description>
+            <content:encoded><![CDATA[containerd 并行拉层会按 registry 返回的 Content-Length 预分配管道，一个谎报 2^63-1 的响应就能让 daemon 触发 128TB 分配、fatal 退出。我用自建恶意 registry 在 2.4.1 上复现，并与 2.4.2 和默认配置做了对照。]]></content:encoded>
+            <category>devops</category>
+            <category>containerd</category>
+            <category>cve</category>
+            <category>container-runtime</category>
+            <category>golang</category>
+        </item>
         <item>
             <title><![CDATA[Wails 3 打包与分发指南：三平台出安装包、交叉编译与签名公证]]></title>
             <link>https://friday-go.icu/dev/backend/golang/wails/wails-3-packaging-distribution-2026</link>
@@ -634,32 +660,6 @@
             <category>kube-proxy</category>
             <category>nftables</category>
             <category>网络</category>
-        </item>
-        <item>
-            <title><![CDATA[NoisyTCP(CVE-2026-99288) 复盘：11 年潜伏的内核 TCP 竞态与加固]]></title>
-            <link>https://friday-go.icu/security/engineering/noisytcp-cve-2026-99288-linux-tcp-race-hardening-2026</link>
-            <guid>https://friday-go.icu/security/engineering/noisytcp-cve-2026-99288-linux-tcp-race-hardening-2026</guid>
-            <pubDate>Thu, 19 Nov 2026 07:30:00 GMT</pubDate>
-            <description><![CDATA[潜伏 11 年的 Linux TCP 竞态 CVE-2026-99288 解禁：无需认证，只要能连上监听端口就能打崩内核，容器宿主会连带整机宕机。本文拆解 request_sock 复用 ABA 的成因，给出零依赖的 Go 暴露面巡检器与四套缓解方案，并说明关 SYN cookie 与单队列降级的代价。]]></description>
-            <content:encoded><![CDATA[潜伏 11 年的 Linux TCP 竞态 CVE-2026-99288 解禁：无需认证，只要能连上监听端口就能打崩内核，容器宿主会连带整机宕机。本文拆解 request_sock 复用 ABA 的成因，给出零依赖的 Go 暴露面巡检器与四套缓解方案，并说明关 SYN cookie 与单队列降级的代价。]]></content:encoded>
-            <category>安全</category>
-            <category>cve</category>
-            <category>linux</category>
-            <category>内核</category>
-            <category>应急响应</category>
-        </item>
-        <item>
-            <title><![CDATA[别再把 token 塞进沙箱：给 coding agent 做凭证代理的 Go 实战]]></title>
-            <link>https://friday-go.icu/ai/coding-agent-credential-isolation-broker-2026</link>
-            <guid>https://friday-go.icu/ai/coding-agent-credential-isolation-broker-2026</guid>
-            <pubDate>Wed, 18 Nov 2026 07:30:00 GMT</pubDate>
-            <description><![CDATA[coding agent 跑在一次性 VM 上很方便，但凭证怎么办？把 token 拷进沙箱、ssh -A 转发私钥，都是把权限一次性交出去。本文拆解 11 月这波"agent 不碰凭证"的讨论，给出四条路线对比、Go 实现的策略化命令代理与 HTTP 凭证注入反代，并实测代理层开销。]]></description>
-            <content:encoded><![CDATA[coding agent 跑在一次性 VM 上很方便，但凭证怎么办？把 token 拷进沙箱、ssh -A 转发私钥，都是把权限一次性交出去。本文拆解 11 月这波"agent 不碰凭证"的讨论，给出四条路线对比、Go 实现的策略化命令代理与 HTTP 凭证注入反代，并实测代理层开销。]]></content:encoded>
-            <category>ai agent</category>
-            <category>golang</category>
-            <category>凭证管理</category>
-            <category>安全</category>
-            <category>mcp</category>
         </item>
     </channel>
 </rss>
